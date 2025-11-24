@@ -1,0 +1,13 @@
+IdTipoProducto,TipoProducto,Descartado
+1,Audio,False
+2,Bases,True
+3,Estucheria,False
+4,Gabinetes,False
+5,Gaming,False
+6,Grabacion,False
+7,Impresion,False
+8,Informatica,False
+9,Limpieza,False
+10,Sin Dato,True
+11,Varios,False
+12,Ergonomico,False

@@ -1,0 +1,4144 @@
+IdMunicipioIndec,MunicipioIndec
+1,Desconocido
+2,Lopez Lecube
+3,Villa Rosa
+4,Zelaya
+5,Carilo
+6,Ostende
+7,Pinamar
+8,Valeria Del Mar
+9,Barrio America Unida
+10,Guernica
+11,Azopardo
+12,Bordenave
+13,Darregueira
+14,17 De Agosto
+15,Estela
+16,Felipe Sola
+17,Villa Astolfi
+18,Puan
+19,San German
+20,Villa Castelar
+21,Villa Iris
+22,Alvarez Jonte
+23,Pipinas
+24,Punta Indio
+25,Veronica
+26,Bernal
+27,Bernal Oeste
+28,Don Bosco
+29,Ezpeleta
+30,Ezpeleta Oeste
+31,Quilmes
+32,Casalins
+33,Acevedo
+34,Fontezuela
+35,Guerrico
+36,Juan A. De La Pey=A
+37,Juan Anchorena
+38,La Violeta
+39,Manuel Ocampo
+40,Mariano Benitez
+41,Mariano H. Alfonzo
+42,Pergamino
+43,Pinzon
+44,Rancagua
+45,Villa Angelica
+46,Villa San Jose
+47,Quilmes Oeste
+48,Pila
+49,Del Viso
+50,Fatima
+51,La Lonja
+52,Los Cachorros
+53,Manzanares
+54,Manzone
+55,Maquinista F. Savio (Oeste)
+56,Pilar
+57,Presidente Derqui
+58,Roberto De Vicenzo
+59,Santa Teresa
+60,Tortuguitas
+61,Arroyo Dulce
+62,Roque Perez
+63,Arroyo Corto
+64,Colonia San Martin
+65,Dufaur
+66,Espartillar (E)
+67,Goyena
+68,Las Encadenadas
+69,Pigue
+70,Saavedra
+71,Alvarez De Toledo
+72,Cazon
+73,Del Carril
+74,Polvaredas
+75,Saladillo
+76,Carlos Beguerie
+77,Berdier
+78,Gahan
+79,Ines Indart
+80,La Invencible
+81,Salto
+82,Quenuma
+83,Salliquelo
+84,Azcuenaga
+85,Culullu
+86,Franklin
+87,San Andres De Giles
+88,Solis
+89,Villa Espil
+90,Villa Ruiz
+91,San Mauricio
+92,San Francisco Solano
+93,Villa La Florida
+94,El Paraiso
+95,Las Bahamas
+96,Perez Millan
+97,Ramallo
+98,Villa General Savio
+99,Villa Ramallo
+100,Rauch
+101,America
+102,Fortin Olavarria
+103,Gonzalez Moreno
+104,Mira Pampa
+105,Roosevelt
+106,Pellegrini
+107,Sansinena
+108,Sundblad
+109,La Beba
+110,Las Carabelas
+111,Los Indios
+112,Rafael Obligado
+113,Roberto Cano
+114,Rojas
+115,Barrio Las Margaritas
+116,Rojas
+117,Villa Parque Cecir
+118,Estacion Sol De Mayo
+119,Villa Manuel Pomar
+120,Abbott
+121,Santa Elena
+122,Vivorata
+123,Barrio Santa Rosa
+124,Barrios Lisandro De La Torre Y Santa Marta
+125,Marcos Paz
+126,Goldney
+127,Gowland
+128,Mercedes
+129,Tomas Jofre
+130,Libertad
+131,Mariano Acosta
+132,Merlo
+133,Pontevedra
+134,San Antonio De Padua
+135,Santa Clara Del Mar
+136,San Miguel Del Monte
+137,Zenon Videla Dorna
+138,Balneario Sauce Grande
+139,Monte Hermoso
+140,Cuartel V
+141,Francisco Alvarez
+142,La Reja
+143,Moreno
+144,Paso Del Rey
+145,Trujui
+146,Castelar
+147,El Palomar
+148,Haedo
+149,Moron
+150,Los Polvorines
+151,Torres
+152,Atalaya
+153,General Mansilla
+154,Los Naranjos
+155,Magdalena
+156,Roberto J. Payro
+157,Vieytes
+158,Las Armas
+159,Maipu
+160,Santo Domingo
+161,Area De Promocion El Triangulo
+162,Grand Bourg
+163,Ingeniero Adolfo Sourdeaux
+164,Ingeniero Pablo Nogues
+165,Villa Sarmiento
+166,Tortuguitas
+167,Villa De Mayo
+168,Coronel Vidal
+169,General Piran
+170,La Armonia
+171,Mar Chiquita
+172,La Baliza
+173,La Caleta
+174,Mar De Cobo
+175,Atlantida
+176,Camet Norte
+177,Frente Mar
+178,Playa Dorada
+179,Juan A. Pradere
+180,Colonia Hinojo
+181,Hinojo
+182,Villa Laguna La Brava
+183,Recalde
+184,Santa Luisa
+185,Sierra Chica
+186,Sierras Bayas
+187,Villa Arrieta
+188,Villa Alfredo Fortabat
+189,Villa La Serrania
+190,Bahia San Blas
+191,Cardenal Cagliero
+192,Carmen De Patagones
+193,Jose B. Casas
+194,Hinojo
+195,Stroeder
+196,Villalonga
+197,Capitan Castro
+198,Chiclana
+199,Francisco Madero
+200,Inocencio Sosa
+201,Juan Jose Paso
+202,Magdala
+203,Mones Cazon
+204,Nueva Plata
+205,Pehuajo
+206,San Bernardo
+207,Bocayuva
+208,De Bary
+209,12 De Octubre
+210,Jose Juan Almeyra
+211,Las Marianas
+212,Navarro
+213,Villa Moll
+214,Claraz
+215,Energia
+216,Juan N. Fernandez
+217,Necochea
+218,Quequen
+219,Costa Bonita
+220,Nicanor Olivera
+221,Ramon Santamarina
+222,Alfredo Demarchi
+223,Carlos Maria Naon
+224,Duggan
+225,Dudignac
+226,La Aurora
+227,Manuel B. Gonnet
+228,Marcelino Ugarte
+229,Morea
+230,Norumbega
+231,9 De Julio
+232,Patricios
+233,Villa General Fournier
+234,Blancagrande
+235,Colonia Nievas
+236,Colonia San Miguel
+237,Espigas
+238,Carhue
+239,Avellaneda
+240,Crucesita
+241,Dock Sud
+242,Gerli
+243,Pineyro
+244,Sarandi
+245,Villa Dominico
+246,Retiro
+247,San Nicolas
+248,San Telmo
+249,Recoleta
+250,Juan E. Barra
+251,Vasquez
+252,Ciudad De Buenos Aires
+253,Area Cinturon Ecologico
+254,Colonia San Miguel Arcangel
+255,Delfin Huergo
+256,Espartillar
+257,Esteban Agustin Gascon
+258,La Pala
+259,Maza
+260,Rivera
+261,Boca
+262,Nueva Pompeya
+263,Parque Patricios
+264,Almagro
+265,Boedo
+266,Caballito
+267,Flores
+268,Country Club El Casco
+269,Villa Adelina
+270,Villa Martelli
+271,Mar Azul
+272,Mar De Las Pampas
+273,Villa Gesell
+274,Argerich
+275,Colonia San Adolfo
+276,Country Los Medanos
+277,Hilario Ascasubi
+278,Juan Couste
+279,Mayor Buratovich
+280,Medanos
+281,Pedro Luro
+282,Teniente Origone
+283,Parque Chacabuco
+284,Escalada
+285,Lima
+286,Zarate
+287,Barrio Saavedra
+288,Zarate
+289,Villa Margarita
+290,Yutuyaco
+291,Adolfo Gonzales Chaves
+292,De La Garma
+293,Ministro Rivadavia
+294,Rafael Calzada
+295,San Francisco Solano
+296,San Jose
+297,Arrecifes
+298,Adrogue
+299,Burzaco
+300,Claypole
+301,Don Orione
+302,Glew
+303,Jose Marmol
+304,Longchamps
+305,Malvinas Argentinas
+306,Udaquiola
+307,Villa Crespo
+308,Baradero
+309,Irineo Portela
+310,Santa Coloma
+311,Villa Alsina
+312,Villa Ortiz
+313,Todd
+314,Viy=A
+315,Barker
+316,Benito Juarez
+317,Lopez
+318,Tedin Uriburu
+319,Villa Cacique
+320,Berazategui
+321,Berazategui Oeste
+322,San Agustin
+323,Barrio Ruta 24 Kilometro 10
+324,Coronel Segui
+325,Alberti
+326,Paternal
+327,Villa General Mitre
+328,Villa Lugano
+329,Villa Riachuelo
+330,Villa Soldati
+331,Liniers
+332,Mataderos
+333,Constitucion
+334,Monserrat
+335,Puerto Madero
+336,Velez Sarsfield
+337,Versalles
+338,Villa Luro
+339,Villa Real
+340,Villa Del Parque
+341,Villa Devoto
+342,Vicente Lopez
+343,Villa Santa Rita
+344,Coghlan
+345,Saavedra
+346,Villa Pueyrredon
+347,Villa Urquiza
+348,Belgrano
+349,Balvanera
+350,San Cristobal
+351,Barracas
+352,Parque Avellaneda
+353,Floresta
+354,Monte Castro
+355,Villa Maria
+356,Tandil
+357,Ingeniero Moneta
+358,Obligado
+359,Pueblo Doyle
+360,Rio Tala
+361,San Pedro
+362,Santa Lucia
+363,Alejandro Korn
+364,San Vicente
+365,Domselaar
+366,General Rivas
+367,Suipacha
+368,De La Canal
+369,Gardey
+370,Maria Ignacia
+371,Gobernador Castro
+372,Crotto
+373,Tapalque
+374,Velloso
+375,Benavidez
+376,Dique Lujan
+377,Don Torcuato Este
+378,Don Torcuato Oeste
+379,El Talar
+380,General Pacheco
+381,Los Troncos Del Talar
+382,Ricardo Rojas
+383,Rincon De Milberg
+384,Tigre
+385,General Conesa
+386,Bella Vista
+387,San Antonio De Areco
+388,Villa Lia
+389,Balneario San Cayetano
+390,Ochandio
+391,San Cayetano
+392,San Fernando
+393,Victoria
+394,Virreyes
+395,Acassuso
+396,Beccar
+397,Boulogne Sur Mer
+398,Martinez
+399,San Isidro
+400,Villa Adelina
+401,Chasico
+402,Campo De Mayo
+403,Muniz
+404,San Miguel
+405,Conesa
+406,Erezcano
+407,General Rojo
+408,La Emilia
+409,Villa Campi
+410,Villa Canto
+411,Villa Riccio
+412,Campos Salles
+413,San Nicolas De Los Arroyos
+414,Villa Esperanza
+415,Ernestina
+416,Jose Ingenieros
+417,Loma Hermosa
+418,Martin Coronado
+419,11 De Septiembre
+420,Pablo Podesta
+421,Remedios De Escalada
+422,Saenz Pena
+423,Santos Lugares
+424,Villa Bosch (Est. Juan Maria Bosch)
+425,Villa Raffo
+426,Ingeniero Thompson
+427,Tres Lomas
+428,Agustin Mosconi
+429,Del Valle
+430,El Libertador
+431,Gobernador Ugarte
+432,Lucas Monteverde
+433,Norberto De La Riestra
+434,Pedernales
+435,San Enrique
+436,Valdes
+437,25 De Mayo
+438,Carapachay
+439,Florida
+440,Florida Oeste
+441,La Lucila
+442,Munro
+443,Olivos
+444,Dunamar
+445,Saldungaray
+446,Sierra De La Ventana
+447,Tornquist
+448,Tres Picos
+449,Villa Serrana La Gruta
+450,Villa Ventana
+451,Berutti
+452,Girodias
+453,La Carreta
+454,30 De Agosto
+455,Trenque Lauquen
+456,Tronge
+457,Balneario Orense
+458,Claromeco
+459,Olavarria
+460,Copetonas
+461,Lin Calel
+462,Micaela Cascallares
+463,Orense
+464,Reta
+465,San Francisco De Bellocq
+466,San Mayol
+467,Tres Arroyos
+468,Villa Rodriguez
+469,Caseros
+470,Churruca
+471,Ciudad Jardin Lomas Del Palomar
+472,Ciudadela
+473,Barrio San Cayetano
+474,D'Orbigny
+475,Huanguelen
+476,Pasman
+477,San Jose
+478,Santa Maria
+479,Santa Trinidad
+480,Villa La Arcadia
+481,Castilla
+482,Chacabuco
+483,Los Angeles
+484,O'Higgins
+485,Rawson
+486,Barrio Lomas Altas
+487,Chascomus
+488,Cura Malal
+489,Laguna Vitel
+490,Manuel J. Cobo
+491,Villa Parque Girado
+492,Benitez
+493,Chivilcoy
+494,Emilio Ayarza
+495,Gorostiaga
+496,La Rica
+497,Moquehua
+498,Ramon Biaus
+499,San Sebastian
+500,Andant
+501,Arboledas
+502,Daireaux
+503,Coronel Dorrego
+504,Cerro De La Gloria (Canal 15)
+505,Colon
+506,El Arbolito
+507,Pearson
+508,Sarasa
+509,Bajo Hondo
+510,Balneario Pehuen Co
+511,Pago Chico
+512,Punta Alta
+513,Punta Alta
+514,Villa Del Mar
+515,Villa General Arias
+516,Aparicio
+517,Balneario Marisol
+518,La Larga
+519,El Perdido
+520,Faro
+521,Irene
+522,Oriente
+523,La Ruta
+524,San Roman
+525,Coronel Pringles
+526,El Divisorio
+527,El Pensamiento
+528,Indio Rico
+529,Lartigau
+530,Olivera
+531,Coronel Suarez
+532,El Tropezon
+533,Canning
+534,Carlos Spegazzini
+535,Jose Maria Ezeiza
+536,La Union
+537,Tristan Suarez
+538,Bosques
+539,Estanislao Severo Zeballos
+540,Florencio Varela
+541,Gobernador Julio A. Costa
+542,Ingeniero Juan Allan
+543,Villa Brown
+544,Villa San Luis
+545,Villa Santa Rosa
+546,Villa Vatteone
+547,Aeropuerto Internacional Ezeiza
+548,La Capilla
+549,Blaquier
+550,Florentino Ameghino
+551,Porvenir
+552,Centinela Del Mar
+553,Comandante Nicanor Otamendi
+554,Mar Del Sur
+555,Mechongue
+556,Miramar
+557,General Alvear
+558,Arribey=Os
+559,Ascension
+560,Estacion Arenales
+561,Ferre
+562,Maquinista F. Savio Este
+563,Salazar
+564,Dolores
+565,Sevigne
+566,Dique No 1
+567,Ensenada
+568,Isla Santiago (Oeste)
+569,Punta Lara
+570,Villa Catela
+571,Belen De Escobar
+572,El Cazador
+573,Garin
+574,Ingeniero Maschwitz
+575,Loma Verde
+576,Matheu
+577,Centro Guerrero
+578,Canning
+579,El Jaguel
+580,Luis Guillon
+581,Monte Grande
+582,9 De Abril
+583,Arroyo De La Cruz
+584,Capilla Del Sey=Or
+585,Diego Gaynor
+586,Los Cardales
+587,Parada Orlando
+588,El Remanso
+589,Parada Robles
+590,Pavon
+591,Villa Arguello
+592,Ramos Otero
+593,Villa Ortuzar
+594,El Pato
+595,Guillermo Enrique Hudson
+596,Juan Maria Gutierrez
+597,Pereyra
+598,Platanos
+599,Ranelagh
+600,Villa Espana
+601,Barrio Banco Provincia
+602,Barrio El Carmen (Este)
+603,Barrio Universitario
+604,Berisso
+605,Los Talas
+606,Napaleofu
+607,Villa Dolores
+608,Villa Independencia
+609,Villa Nueva
+610,Villa Portena
+611,Villa Progreso
+612,Villa San Carlos
+613,Villa Zula
+614,Hale
+615,Juan F. Ibarra
+616,Paula
+617,Pirovano
+618,San Carlos De Bolivar
+619,Urdampilleta
+620,Villa Lynch Pueyrredon
+621,Carlos Tomas Sourigues
+622,Azul
+623,Cachari
+624,Chillar
+625,16 De Julio
+626,Wilde
+627,Ayacucho
+628,La Constancia
+629,Solanet
+630,Colegiales
+631,Nunez
+632,Palermo
+633,Agronomia
+634,Chacarita
+635,Parque Chas
+636,Asamblea
+637,Ariel
+638,Mechita
+639,Pla
+640,Villa Grisolia
+641,Bahia Blanca
+642,Grunbein
+643,Ingeniero White
+644,Villa Bordeau
+645,Villa Espora
+646,Cabildo
+647,General Daniel Cerri
+648,Balcarce
+649,Los Pinos
+650,La Sofia
+651,Cay=Uelas
+652,Gobernador Udaondo
+653,Barrio Belgrano
+654,Maximo Paz
+655,Santa Rosa
+656,Uribelarrea
+657,Vicente Casares
+658,Capitan Sarmiento
+659,La Luisa
+660,Bellocq
+661,Cadret
+662,Carlos Casares
+663,Colonia Mauricio
+664,Hortensia
+665,Barrio El Taladro
+666,Mauricio Hirsch
+667,Moctezuma
+668,Ordoqui
+669,Santo Tomas
+670,Smith
+671,Carlos Tejedor
+672,Colonia Sere
+673,Curaru
+674,Timote
+675,Tres Algarrobos
+676,Carmen De Areco
+677,Pueblo Gouin
+678,Tres Sargentos
+679,Castelli
+680,Campos De Roca
+681,Bragado
+682,Comodoro Py
+683,General O'Brien
+684,Irala
+685,La Limpia
+686,Maximo Fernandez
+687,Mechita
+688,Olascoaga
+689,Warnes
+690,Altamirano
+691,Barrio El Mirador
+692,Barrio Las Golondrinas
+693,Barrio Los Bosquecitos
+694,Barrio Parque Las Acacias
+695,Cascadas
+696,Coronel Brandsen
+697,Club De Campo Las Malvinas
+698,Gomez
+699,Jeppener
+700,Oliden
+701,Posada De Los Lagos
+702,Samborombon
+703,Alto Los Cardales
+704,Barrio Los Pioneros
+705,Campana
+706,Chacras Del Rio Lujan
+707,Lomas Del Rio Lujan
+708,Alejandro Petion
+709,City Bell
+710,Lanus Oeste
+711,Monte Chingolo
+712,Remedios Escalada De San Martin
+713,Valentin Alsina
+714,Country Club El Rodeo
+715,Ignacio Correas
+716,Abasto
+717,Angel Etcheverry
+718,Arana
+719,Arturo Segui
+720,Barrio El Carmen (Oeste)
+721,Barrio Gambier
+722,Barrio Las Malvinas
+723,Barrio Las Quintas
+724,Lanus Este
+725,El Retiro
+726,Joaquin Gorina
+727,Jose Hernandez
+728,Jose Melchor Romero
+729,La Cumbre
+730,La Plata
+731,Lisandro Olmos
+732,Los Hornos
+733,Manuel B. Gonnet
+734,Ringuelet
+735,Rufino De Elizalde
+736,Tolosa
+737,Transradio
+738,Villa Elisa
+739,Gonzalez Catan
+740,Laplacette
+741,Morse
+742,Saforcada
+743,Las Toninas
+744,Aguas Verdes
+745,Lucila Del Mar
+746,Mar De Ajo
+747,Mar De Ajo Norte
+748,San Bernardo
+749,San Clemente Del Tuyu
+750,Mar Del Tuyu
+751,Santa Teresita
+752,Aldo Bonzi
+753,Ciudad Evita
+754,Villa Elvira
+755,Gregorio De Laferrere
+756,Isidro Casanova
+757,La Tablada
+758,Lomas Del Mirador
+759,Rafael Castillo
+760,Ramos Mejia
+761,San Justo
+762,Tapiales
+763,20 De Junio
+764,Villa Eduardo Madero
+765,Villa Luzuriaga
+766,Virrey Del Pino
+767,Gerli
+768,Temperley
+769,Arenas Verdes
+770,Licenciado Matienzo
+771,Loberia
+772,Pieres
+773,San Manuel
+774,Tamangueyu
+775,Antonio Carboni
+776,Elvira
+777,Laguna De Lobos
+778,Lobos
+779,Salvador Maria
+780,Banfield
+781,Llavallol
+782,Lomas De Zamora
+783,Triunvirato
+784,Turdera
+785,Villa Centenario
+786,Villa Fiorito
+787,Carlos Keen
+788,Club De Campo Los Puentes
+789,Lujan
+790,Barrio Las Casuarinas
+791,Cortines
+792,Lezica Y Torrezuri
+793,Lujan
+794,Villa Flandria Norte (Pueblo Nuevo)
+795,Villa Flandria Sur (Est. Jauregui)
+796,Country Club Las Praderas
+797,Open Door
+798,Fortin Acha
+799,Villa Garibaldi
+800,Villa Montoro
+801,Villa Parque Sicardi
+802,Lomas De Copello
+803,Barrio Ruta Sol
+804,Laprida
+805,Pueblo Nuevo
+806,Pueblo San Jorge
+807,Coronel Boerr
+808,El Trigo
+809,Las Flores
+810,Pardo
+811,Alberdi Viejo
+812,El Dorado
+813,La Angelita
+814,Juan Bautista Alberdi
+815,Leandro N. Alem
+816,Vedia
+817,Arenaza
+818,Bayauca
+819,Bermudez
+820,Carlos Salas
+821,Coronel Martinez De Hoz
+822,El Triunfo
+823,Las Toscas
+824,Lincoln
+825,Pasteur
+826,Roberts
+827,Villa General Antonio J. De Sucre
+828,Villa Maria Irene De Los Remedios De Escalada
+829,Villa Maipu
+830,Villa Lynch
+831,Villa Libertad
+832,Villa Juan Martin De Pueyrredon
+833,Villa Jose Leon Suarez
+834,Villa Gregoria Matorras
+835,Villa Granaderos De San Martin
+836,Villa Godoy Cruz
+837,Villa General Juan G. Las Heras
+838,Villa General Jose Tomas Guido
+839,Villa General Eugenio Necochea
+840,Villa Marques Alejandro Maria De Aguado
+841,Villa Coronel Jose M. Zapiola
+842,Villa Chacabuco
+843,Villa Bernardo Monteagudo
+844,Villa Ballester
+845,Villa Ayacucho
+846,Ciudad Jardin El Libertador
+847,Ciudad Del Libertador General San Martin
+848,Billinghurst
+849,Barrio Parque General San Martin
+850,General Rodrguez
+851,C.C. Bosque Real
+852,Coronel Charlone
+853,Casbas
+854,Arroyo Venado
+855,Villa Sauze
+856,Villa Saboya
+857,Santa Regina
+858,Santa Eleodora
+859,Piedritas
+860,Pichincha
+861,Massey
+862,General Villegas
+863,Emilio V. Bunge
+864,Barrio Ruta 24 Km. 10
+865,Cay=Ada Seca
+866,Banderalo
+867,Zavalia
+868,San Emilio
+869,Los Toldos
+870,La Delfina
+871,Baigorrita
+872,Villa Yapeyu
+873,Villa San Andres
+874,Villa Parque San Lorenzo
+875,Villa Parque Presidente Figueroa Alcorta
+876,Libano
+877,Villanueva
+878,Ranchos
+879,Loma Verde
+880,Barrio Rio Salado
+881,Pavon
+882,General Lavalle
+883,Villars
+884,Plomer
+885,La Choza
+886,General Las Heras
+887,General Hornos
+888,Pontaut
+889,Colonia San Ricardo
+890,Las Martinetas
+891,La Colina
+892,General La Madrid
+893,General Juan Madariaga
+894,Barrio Kennedy
+895,Labarden
+896,General Guido
+897,Gorchs
+898,General Belgrano
+899,La Trinidad
+900,General Arenales
+901,Estacion Chapadmalal
+902,Barrio Morabo
+903,General Rodriguez
+904,Sierra De Los Padres
+905,Barrio El Coyunco
+906,Barrio Colinas Verdes
+907,Sierra De Los Padres
+908,Barrio El Casal
+909,Punta Mogotes
+910,Mar Del Plata
+911,Estacion Camet
+912,Camet
+913,Junin
+914,El Marquesado
+915,Chapadmalal
+916,Batan
+917,Barrio Santa Paula
+918,Barrio La Gloria
+919,Barrio El Boqueron
+920,Villa Roth
+921,Villa Francia
+922,Gunther
+923,Germania
+924,General Pinto
+925,La Agraria
+926,Garre
+927,Guamini
+928,Laguna Alsina
+929,Henderson
+930,Herrera Vegas
+931,Hurlingham
+932,Villa Santos Tesei
+933,William C. Morris
+934,Ituzaingo Centro
+935,Villa Gobernador Udaondo
+936,Del Viso
+937,Jose C. Paz
+938,Tortuguitas
+939,Agustin Roca
+940,Agustina
+941,Balneario Laguna De Gomez
+942,Fortin Tiburcio
+943,Ituzaingo Sur
+944,Colonia Del Valle
+945,Colonia Nueva Coneta
+946,Concepcion
+947,Coneta
+948,El Banado
+949,Huillapima
+950,Los Angeles
+951,Los Angeles Norte
+952,Los Angeles Sur
+953,Las Juntas
+954,Miraflores
+955,Chumbicha
+956,Capayan
+957,Balde De La Punta
+958,Adolfo E. Carranza
+959,Villa Vil
+960,Puerta De San Jose
+961,Puerta De Corral Quemado
+962,Los Nacimientos
+963,Londres
+964,Sumalao
+965,Vilisman
+966,Santa Rosa
+967,Villa Dolores
+968,Santa Cruz
+969,La Falda De San Antonio
+970,La Carrera
+971,El Hueco
+972,Pomancillo Oeste
+973,Pomancillo Este
+974,Collagasta
+975,San Martin
+976,Tapso
+977,Los Corrales
+978,Infanzon
+979,Guayamba
+980,El Alto
+981,San Fernando Del Valle De Catamarca
+982,El Pantanillo
+983,San Pedro
+984,San Pablo
+985,Los Talas
+986,Choya
+987,Chaquiago
+988,Andalgala
+989,Amanao
+990,La Majada
+991,La Candelaria
+992,Anquincila
+993,Ancasti
+994,Singuil
+995,Los Varela
+996,Buena Vista
+997,Los Castillos
+998,Las Juntas
+999,Las Chacritas
+1000,La Puerta
+1001,Huaycama
+1002,El Rodeo
+1003,El Bolson
+1004,Colpes
+1005,Chuchucaruana
+1006,El Penon
+1007,Jacipunco
+1008,Hualfin
+1009,Farallon Negro
+1010,El Durazno
+1011,Corral Quemado
+1012,Condor Huasi
+1013,Belen
+1014,Barranca Larga
+1015,Los Nacimientos
+1016,La Puntilla
+1017,Antofalla
+1018,Antofagasta De La Sierra
+1019,La Aguada
+1020,El Potrero
+1021,La Mesada
+1022,El Lindero
+1023,Alto De Las Juntas
+1024,Aconquija
+1025,El Alamito
+1026,San Miguel
+1027,Monte Potrero
+1028,Palo Labrado
+1029,San Antonio
+1030,Villa De Balcozna
+1031,Apoyaco
+1032,Colana
+1033,Colpes
+1034,El Pajonal
+1035,Joyango
+1036,Mutquin
+1037,Poman
+1038,Rincon
+1039,Las Lajas
+1040,Saujil
+1041,Sijan
+1042,Andalhuala
+1043,Caspichango
+1044,Chanar Punco
+1045,Lampacito
+1046,Medanitos
+1047,El Cajon
+1048,El Desmonte
+1049,El Puesto
+1050,Famatanca
+1051,Las Esquinas
+1052,San Antonio
+1053,San Jose
+1054,Villa Las Pirquitas
+1055,Casa De Piedra
+1056,El Aybal
+1057,El Banado
+1058,El Divisadero
+1059,El Quimilo
+1060,Esquiu
+1061,Icano
+1062,La Dorada
+1063,La Guardia
+1064,San Jose Banda
+1065,Las Palmitas
+1066,Quiros
+1067,Ramblones
+1068,Recreo
+1069,San Antonio
+1070,Amadores
+1071,El Rosario
+1072,La Bajada
+1073,La Higuera
+1074,La Merced
+1075,La Vina
+1076,Palo Blanco
+1077,Copacabana
+1078,La Puntilla
+1079,Cordobita
+1080,Costa De Reyes
+1081,El Pueblito
+1082,El Puesto
+1083,El Salado
+1084,Fiambala
+1085,La Ramadita
+1086,Pampa Blanca
+1087,Los Balverdis
+1088,Medanitos
+1089,Cerro Negro
+1090,Punta Del Agua
+1091,Saujil
+1092,Taton
+1093,Tinogasta
+1094,El Portezuelo
+1095,Huaycama
+1096,Las Tejas
+1097,El Banado
+1098,Polcos
+1099,Pozo Del Mistol
+1100,San Isidro
+1101,Santa Maria
+1102,Fuerte Quemado
+1103,La Hoyada
+1104,La Loma
+1105,El Cerrito
+1106,Las Mojarras
+1107,Loro Huasi
+1108,Punta De Balasto
+1109,Casa De Piedra
+1110,La Puntilla
+1111,Palo Seco
+1112,San Jose Norte
+1113,San Jose Villa
+1114,La Tercena
+1115,Yapes
+1116,Alijilan
+1117,Banado De Ovanta
+1118,Las Canas
+1119,Lavalle
+1120,Los Altos
+1121,Manantiales
+1122,San Pedro
+1123,Anillaco
+1124,Antinaco
+1125,Banda De Lucero
+1126,La Cumbrecita
+1127,Las Bajadas
+1128,Las Caleras
+1129,Los Condores
+1130,Los Molinos
+1131,Los Molinos
+1132,Villa San Miguel
+1133,Los Reartes
+1134,Mattaldi
+1135,Nicolas Bruzzone
+1136,Onagoity
+1137,Pincen
+1138,Ranqueles
+1139,Santa Magdalena
+1140,Villa Huidobro
+1141,Villa Sarmiento
+1142,Villa De Soto
+1143,Del Campillo
+1144,Estacion Lecueder
+1145,Hipolito Bouchard
+1146,Huinca Renanco
+1147,Italo
+1148,La Batea
+1149,La Higuera
+1150,Las Canadas
+1151,Las Playas
+1152,Los Chanaritos
+1153,Media Naranja
+1154,Paso Viejo
+1155,San Marcos Sierra
+1156,Serrezuela
+1157,La Cruz
+1158,Villa Nueva
+1159,Villa Oeste
+1160,Avellaneda
+1161,Canada De Rio Pinto
+1162,Chuna
+1163,Copacabana
+1164,Dean Funes
+1165,Esquina Del Alambre
+1166,Los Pozos
+1167,Olivares De San Nicolas
+1168,Quilino
+1169,San Pedro De Toyos
+1170,Villa Gutierrez
+1171,Villa Quilino
+1172,Alejandro Roca
+1173,Arroyo Algodon
+1174,Bengolea
+1175,Carnerillo
+1176,Charras
+1177,El Rastreador
+1178,General Cabrera
+1179,General Deheza
+1180,Huanchillas
+1181,La Carlota
+1182,Los Cisnes
+1183,Olaeta
+1184,Pacheco De Melo
+1185,Paso Del Durazno
+1186,Santa Eufemia
+1187,Ucacha
+1188,Villa Reduccion
+1189,Villa Maria
+1190,Arias
+1191,Camilo Aldao
+1192,Capitan General Bernardo O`Higgins
+1193,Cavanagh
+1194,Colonia Barge
+1195,Colonia Italiana
+1196,Colonia Veinticinco
+1197,Corral De Bustos
+1198,Cruz Alta
+1199,General Baldissera
+1200,General Roca
+1201,Guatimozin
+1202,Inriville
+1203,Isla Verde
+1204,Leones
+1205,Assunta
+1206,Marcos Juarez
+1207,Monte Buey
+1208,Saira
+1209,Saladillo
+1210,Villa Elisa
+1211,Cienaga Del Coro
+1212,El Chacho
+1213,Estancia De Guadalupe
+1214,Guasapampa
+1215,La Playa
+1216,San Carlos Minas
+1217,Talaini
+1218,Tosno
+1219,Chancani
+1220,Las Palmas
+1221,Alejo Ledesma
+1222,Salsacate
+1223,San Geronimo
+1224,Tala Canada
+1225,Taninga
+1226,Villa De Pocho
+1227,General Levalle
+1228,La Cesira
+1229,Laboulaye
+1230,Leguizamon
+1231,Melo
+1232,Rio Bamba
+1233,Rosales
+1234,San Joaquin
+1235,Serrano
+1236,Villa Rossi
+1237,Los Surgentes
+1238,Bialet Masse
+1239,Bialet Masse
+1240,San Roque Del Lago
+1241,Cabalango
+1242,Capilla Del Monte
+1243,Casa Grande
+1244,Charbonier
+1245,Cosquin
+1246,Cuesta Blanca
+1247,Estancia Vieja
+1248,Huerta Grande
+1249,La Cumbre
+1250,La Falda
+1251,Las Jarillas
+1252,Los Cocos
+1253,Los Talares
+1254,Mayu Sumaj
+1255,Quebrada De Luna
+1256,San Antonio De Arredondo
+1257,San Esteban
+1258,San Roque
+1259,Santa Maria De Punilla
+1260,Tala Huasi
+1261,Tanti
+1262,Valle Hermoso
+1263,Villa Carlos Paz
+1264,Villa Flor Serrana
+1265,Villa Giardino
+1266,Villa Lago Azul
+1267,Villa Parque Siquiman
+1268,Villa Rio Icho Cruz
+1269,Barrio Santa Isabel
+1270,Villa Santa Cruz Del Lago
+1271,Achiras
+1272,Adelia Maria
+1273,Alcira
+1274,Alpa Corral
+1275,Berrotaran
+1276,Bulnes
+1277,Chajan
+1278,Chucul
+1279,Coronel Baigorria
+1280,Coronel Moldes
+1281,Elena
+1282,La Carolina
+1283,La Cautiva
+1284,La Gilda
+1285,Mallin
+1286,Las Albahacas
+1287,Las Higueras
+1288,Las Penas
+1289,Las Vertientes
+1290,Malena
+1291,Monte De Los Gauchos
+1292,Paso Del Durazno
+1293,Rio Cuarto
+1294,Sampacho
+1295,San Basilio
+1296,Santa Catalina
+1297,Suco
+1298,Tosquitas
+1299,Vicuna Mackenna
+1300,Villa El Chacay
+1301,Villa San Jose
+1302,Washington
+1303,Atahona
+1304,Canada De Machado
+1305,Capilla De Los Remedios
+1306,Chalacea
+1307,Colonia Las Cuatro Esquinas
+1308,Diego De Rojas
+1309,El Alcalde
+1310,El Crispin
+1311,Esquina
+1312,Kilometro 658
+1313,La Para
+1314,La Posta
+1315,La Puerta
+1316,La Quinta
+1317,Las Acequias
+1318,Las Saladas
+1319,Maquinista Gallini
+1320,Monte Del Rosario
+1321,Montecristo
+1322,Obispo Trejo
+1323,Piquillin
+1324,Plaza De Mercedes
+1325,Pueblo Comechingones
+1326,Rio Primero
+1327,Sagrada Familia
+1328,Santa Rosa De Rio Primero
+1329,Villa Fontana
+1330,Cerro Colorado
+1331,Chanar Viejo
+1332,Eufrasio Loza
+1333,Villa Santa Eugenia
+1334,La Rinconada
+1335,Los Hoyos
+1336,Puesto De Castro
+1337,Rayo Cortado
+1338,San Pedro De Gutemberg
+1339,Santa Elena
+1340,Sebastian Elcano
+1341,Villa Candelaria Norte
+1342,Villa De Maria
+1343,Calchin
+1344,Calchin Oeste
+1345,Capilla Del Carmen
+1346,Carrilobo
+1347,Colazo
+1348,Colonia Videla
+1349,Las Gramillas
+1350,Impira
+1351,Laguna Larga
+1352,Las Junturas
+1353,Los Chanaritos
+1354,Luque
+1355,Manfredi
+1356,Matorrales
+1357,Oncativo
+1358,Pilar
+1359,Pozo Del Molle
+1360,Rincon
+1361,Rio Segundo
+1362,Santiago Temple
+1363,Villa Del Rosario
+1364,Ambul
+1365,Gutemberg
+1366,El Huayco
+1367,La Cortadera
+1368,Las Calles
+1369,Las Oscuras
+1370,Las Rabonas
+1371,Los Callejones
+1372,Mina Clavero
+1373,Mussi
+1374,Nono
+1375,Panaholma
+1376,San Huberto
+1377,San Lorenzo
+1378,San Martin
+1379,San Pedro
+1380,San Vicente
+1381,Costasacate
+1382,Tasna
+1383,Villa Cura Brochero
+1384,Villa Sarmiento
+1385,Conlara
+1386,Cruz Cana
+1387,Dos Arroyos
+1388,El Pantanillo
+1389,La Paz
+1390,La Poblacion
+1391,La Ramada
+1392,La Travesia
+1393,Las Chacras
+1394,Las Tapias
+1395,Loma Bola
+1396,Los Cerrillos
+1397,Arroyo Los Patos
+1398,Los Molles
+1399,Luyaba
+1400,Quebracho Ladeado
+1401,Quebrada De Los Pozos
+1402,San Javier Y Yacanto
+1403,San Jose
+1404,Villa De Las Rosas
+1405,Alto Resbaloso - El Barrial
+1406,El Pueblito
+1407,El Valle
+1408,Las Chacras
+1409,Villa De Las Rosas
+1410,Villa Dolores
+1411,Villa La Vina
+1412,Alicia
+1413,Sauce Arriba
+1414,Arroyito
+1415,Balnearia
+1416,Brinckmann
+1417,Colonia Anita
+1418,Colonia 10 De Julio
+1419,Colonia Las Pichanas
+1420,Colonia Marina
+1421,Colonia Prosperidad
+1422,Colonia San Bartolome
+1423,Colonia San Pedro
+1424,Colonia Santa Maria
+1425,Colonia Valtelina
+1426,Colonia Vignaud
+1427,Devoto
+1428,El Aranado
+1429,Los Hornillos
+1430,El Fuertecito
+1431,El Tio
+1432,Estacion Luxardo
+1433,Colonia Iturraspe
+1434,Freyre
+1435,La Francia
+1436,La Paquita
+1437,La Tordilla
+1438,Las Varas
+1439,Las Varillas
+1440,Marull
+1441,Miramar
+1442,Morteros
+1443,Plaza Luxardo
+1444,Plaza San Francisco
+1445,Altos De Chipion
+1446,Quebracho Herrado
+1447,Sacanta
+1448,San Francisco
+1449,Saturnino Maria Laspiur
+1450,Seeber
+1451,Toro Pujio
+1452,Transito
+1453,Villa Concepcion Del Tio
+1454,Villa Del Transito
+1455,Villa San Esteban
+1456,Alta Gracia
+1457,Anisacate
+1458,Barrio Gilbert
+1459,Barrio Gilbert (1Deg De Mayo)
+1460,Tejas Tres
+1461,El Fortin
+1462,Campos Del Virrey
+1463,Caseros Centro
+1464,Causana
+1465,Costa Azul
+1466,Despenaderos
+1467,Dique Chico
+1468,El Potrerillo
+1469,Falda Del Canete
+1470,Falda Del Carmen
+1471,Jose De La Quintana
+1472,La Boca Del Rio
+1473,La Carbonada
+1474,La Paisanita
+1475,La Perla
+1476,La Rancherita
+1477,Portena
+1478,Los Cedros - Las Quintas
+1479,Barrio Las Quintas
+1480,Los Cedros
+1481,Lozada
+1482,Malagueno
+1483,Milenica
+1484,Monte Ralo
+1485,Potrero De Garay
+1486,Rafael Garcia
+1487,San Clemente
+1488,San Nicolas
+1489,San Nicolas
+1490,Tierra Alta
+1491,Socavones
+1492,Toledo
+1493,Bouwer
+1494,Valle De Anisacate
+1495,Villa Ciudad De America (Loteo Diego De
+1496,Barrio Villa Del Parque
+1497,Villa Ciudad De America
+1498,Villa Del Prado
+1499,Villa Del Prado
+1500,La Donosa
+1501,Villa La Bolsa
+1502,Villa Los Aromos
+1503,Villa Parque Santa Ana
+1504,Mi Valle
+1505,Villa Parque Santa Ana
+1506,Villa San Isidro - Jose De La Quintana
+1507,Villa Sierras De Oro
+1508,Yocsina
+1509,La Serranita
+1510,Chuna Huasi
+1511,Pozo Nuevo
+1512,San Francisco Del Chanar
+1513,Almafuerte
+1514,Colonia Almada
+1515,Corralito
+1516,Dalmacio Velez
+1517,General Fotheringham
+1518,Hernando
+1519,James Craik
+1520,Las Isletillas
+1521,Las Perdices
+1522,Los Zorros
+1523,Oliva
+1524,Pampayasta Norte
+1525,Valle Alegre
+1526,Punta Del Agua
+1527,Rio Tercero
+1528,Tancacha
+1529,Villa Ascasubi
+1530,Candelaria Sur
+1531,Canada De Luque
+1532,Capilla De Siton
+1533,La Pampa
+1534,Las Penas
+1535,Los Mistoles
+1536,Santa Catalina
+1537,Sarmiento
+1538,Simbolar
+1539,Sinsacate
+1540,Villa Del Totoral
+1541,Caminiaga
+1542,El Rodeo
+1543,El Tuscal
+1544,Las Arrias
+1545,Lucio V. Mansilla
+1546,Rosario Del Saladillo
+1547,San Jose De La Dormida
+1548,San Jose De Las Salinas
+1549,San Pedro Norte
+1550,Villa Tulumba
+1551,Aldea Santa Maria
+1552,Alto Alegre
+1553,Ana Zumaran
+1554,Ballesteros
+1555,Ballesteros Sur
+1556,Bell Ville
+1557,Pampayasta Sur
+1558,Canals
+1559,Chilibroste
+1560,Cintra
+1561,Colonia Bismarck
+1562,Colonia Bremen
+1563,Idiazabal
+1564,Justiniano Posse
+1565,Laborde
+1566,Monte Lena
+1567,Monte Maiz
+1568,Morrison
+1569,Noetinger
+1570,Ordonez
+1571,Pascanas
+1572,Pueblo Italiano
+1573,Churqui Canada
+1574,Villa Allende
+1575,Villa Cerro Azul
+1576,Villa El Fachinal - Parque Norte - Guina
+1577,Guinazu Norte
+1578,Parque Norte
+1579,1 De Agosto
+1580,Almirante Brown
+1581,Ciudad De Los Ninos
+1582,Villa Pastora
+1583,Villa Los Llanos
+1584,Juarez Celman
+1585,Villa Los Llanos
+1586,Alto De Los Quebrachos
+1587,Banado De Soto
+1588,La Granja
+1589,Benjamin Gould
+1590,Rio Ceballos
+1591,Saldan
+1592,Salsipuedes
+1593,El Pueblito
+1594,Salsipuedes
+1595,Santa Elena
+1596,Dumesnil
+1597,La Calera
+1598,Ramon J. Carcano
+1599,San Antonio De Litin
+1600,San Marcos
+1601,San Severo
+1602,Viamonte
+1603,Villa Los Patos
+1604,Wenceslao Escalante
+1605,Unquillo
+1606,Corral Quemado
+1607,Country Chacras De La Villa - Country Sa
+1608,Country Chacras De La Villa
+1609,Country San Isidro
+1610,El Manzano
+1611,Estacion Colonia Tirolesa
+1612,General Paz
+1613,Jesus Maria
+1614,La Morada
+1615,La Puerta
+1616,Las Corzuelas
+1617,Los Molles
+1618,Malvinas Argentinas
+1619,Mendiolaza
+1620,Mi Granja
+1621,Pajas Blancas
+1622,Villa Quillinzo
+1623,Villa Rumipal
+1624,Villa Yacanto
+1625,Cordoba
+1626,Jardin Arenales
+1627,La Floresta
+1628,Cordoba
+1629,Agua De Oro
+1630,El Diquecito
+1631,Barrio Nuevo Rio Ceballos
+1632,Canteras El Sauce
+1633,Casa Bamba
+1634,Colonia Caroya
+1635,Colonia Tirolesa
+1636,Colonia Vicente Aguero
+1637,Villa Corazon De Maria
+1638,Santa Rosa De Calamuchita
+1639,Santa Monica
+1640,Santa Rosa De Calamuchita
+1641,San Ignacio (Loteo Velez Crespo)
+1642,Segunda Usina
+1643,Solar De Los Molinos
+1644,Villa Alpina
+1645,Villa Amancay
+1646,La Calera
+1647,Villa Ciudad Parque Los Reartes
+1648,Villa Ciudad Parques Los Reartes (1Deg Seccion)
+1649,Villa Ciudad Parque Los Reartes (3Deg Seccion)
+1650,Villa Del Dique
+1651,Villa El Tala
+1652,Villa General Belgrano
+1653,Villa La Rivera
+1654,Villa Valeria
+1655,Canteras Quilpo
+1656,Cruz De Cana
+1657,Cruz Del Eje
+1658,El Brete
+1659,El Rincon
+1660,Guanaco Muerto
+1661,La Banda
+1662,Villa Berna
+1663,Villa Ciudad Parque Los Reartes (1A.Secc
+1664,Ascochinga
+1665,Lutti
+1666,Parque Calmayo
+1667,Rio De Los Sauces
+1668,San Agustin
+1669,San Ignacio (Loteo San Javier)
+1670,Arroyo Cabral
+1671,Ausonia
+1672,Chazon
+1673,Etruria
+1674,La Laguna
+1675,La Palestina
+1676,La Playosa
+1677,Las Mojarras
+1678,Luca
+1679,Pasco
+1680,Sanabria
+1681,Silvio Pellico
+1682,Ticino
+1683,Tio Pujio
+1684,Villa Albertina
+1685,Tuclame
+1686,Embalse
+1687,El Durazno
+1688,El Corcovado - El Torreon
+1689,Capilla Vieja
+1690,Canada Del Sauce
+1691,Arroyo San Antonio
+1692,Amboy
+1693,Tinoco
+1694,Gobernador Igr.Valentin Virasoro
+1695,Santo Tome
+1696,Garruchos
+1697,Sauce
+1698,San Lorenzo
+1699,Itati
+1700,Goya
+1701,Ingenio Primer Correntino
+1702,Colonia Liebig'S
+1703,Ituzaingo
+1704,San Antonio
+1705,Ramada Paso
+1706,Monte Caseros
+1707,Mocoreta
+1708,Juan Pujol
+1709,Tabay
+1710,Villa Olivari
+1711,Cruz De Los Milagros
+1712,San Miguel
+1713,San Carlos
+1714,Villa Cordoba
+1715,Felipe Yofre
+1716,Mburucuya
+1717,Yatayti Calle
+1718,Parada Pucheta
+1719,Bonpland
+1720,Gobernador Juan E. Martinez
+1721,Colonia Pando
+1722,Chavarria
+1723,Santa Lucia
+1724,Lavalle
+1725,Paso De Los Libres
+1726,Parada Acuna
+1727,Parada Labougle
+1728,Saladas
+1729,Tapebicua
+1730,Colonia Libertad
+1731,Mercedes
+1732,Mariano I. Loza
+1733,Jose R. Gomez
+1734,San Cosme
+1735,Santa Ana
+1736,San Luis Del Palmar
+1737,Colonia Carlos Pellegrini
+1738,Guaviravi
+1739,La Cruz
+1740,Yapeyu
+1741,Estacion Libertad
+1742,Loreto
+1743,San Roque
+1744,Pedro R. Fernandez
+1745,9 De Julio
+1746,Paso De La Patria
+1747,Ita Ibate
+1748,Estacion Torrent
+1749,Alvear
+1750,Pueblo Libertador
+1751,Esquina
+1752,Empedrado
+1753,El Sombrero
+1754,Perugorria
+1755,Curuzu Cuatia
+1756,Cazadores Correntinos
+1757,Tatacua
+1758,Bella Vista
+1759,Colonia Carolina
+1760,Palmar Grande
+1761,Nuestra Senora Del Rosario De Caa Cati
+1762,Lomas De Vallejos
+1763,San Cayetano
+1764,Concepcion
+1765,Santa Rosa
+1766,Beron De Astrada
+1767,Yahape
+1768,Corrientes
+1769,Laguna Brava
+1770,Riachuelo
+1771,Los Frentones
+1772,Concepcion Del Bermejo
+1773,Lapachito
+1774,Capitan Solari
+1775,Villa Berthet
+1776,Villa Rio Bermejito
+1777,Nueva Pompeya
+1778,Pampa Del Infierno
+1779,Presidencia De La Plaza
+1780,San Bernardo
+1781,La Tigra
+1782,La Sabana
+1783,Horquilla
+1784,Haumonia
+1785,Cote Lai
+1786,Ciervo Petiso
+1787,General Jose De San Martin
+1788,La Eduvigis
+1789,Laguna Limpia
+1790,Juan Jose Castelli
+1791,Fuerte Esperanza
+1792,Fortin Lavalle
+1793,El Sauzalito
+1794,Puerto Tirol
+1795,Laguna Blanca
+1796,Estacion General Obligado
+1797,Samuhu
+1798,Venados Grandes
+1799,Corzuela
+1800,La Escondida
+1801,La Verde
+1802,Colonia Benitez
+1803,Margarita Belen
+1804,Chorotis
+1805,Santa Sylvina
+1806,La Clotilde
+1807,Napalpi
+1808,Machagai
+1809,Colonia Aborigen
+1810,Barrio De Los Pescadores
+1811,Hermoso Campo
+1812,Presidencia Roca
+1813,Itin
+1814,Las Brenas
+1815,Makalle
+1816,El Espinillo
+1817,El Sauzal
+1818,Tres Isletas
+1819,Coronel Du Graty
+1820,Enrique Urien
+1821,Selvas Del Rio De Oro
+1822,La Leonesa
+1823,Puerto Bermejo Nuevo
+1824,Las Palmas
+1825,Colonias Unidas
+1826,Las Garcitas
+1827,Charadai
+1828,Puerto Bermejo Viejo
+1829,Puerto Eva Peron
+1830,Miraflores
+1831,Colonia Elisa
+1832,Ingeniero Barbet
+1833,General Vedia
+1834,Isla Del Cerrito
+1835,Rio Muerto
+1836,Taco Pozo
+1837,Villa Angela
+1838,Quitilipi
+1839,Villa El Palmar
+1840,Barranqueras
+1841,Basail
+1842,Colonia Baranda
+1843,Fontana
+1844,Puerto Vilelas
+1845,Resistencia
+1846,Presidencia Roque Saenz Pena
+1847,Colonia Popular
+1848,Napenay
+1849,Fortin Las Chunas
+1850,Campo Largo
+1851,Avia Terai
+1852,Zaparinqui
+1853,Wichi
+1854,Charata
+1855,Gancedo
+1856,General Capdevila
+1857,General Pinedo
+1858,Meson De Fierro
+1859,Pampa Landriel
+1860,Pampa Almiron
+1861,Pampa Del Indio
+1862,El Mirasol
+1863,Gan Gan
+1864,Rio Pico
+1865,Jose De San Martin
+1866,Gobernador Costa
+1867,Frontera De Rio Pico
+1868,Sarmiento
+1869,Buen Pasto
+1870,Playa Union
+1871,Playa Magagna
+1872,Paso De Indios
+1873,Los Altares
+1874,Cerro Condor
+1875,Las Plumas
+1876,Telsen
+1877,Blancuntre
+1878,28 De Julio
+1879,Gaiman
+1880,Dolavon
+1881,Dique Florentino Ameghino
+1882,Villa Futalaufquen
+1883,Trevelin
+1884,Rio Mayo
+1885,Lago Blanco
+1886,Facundo
+1887,Doctor Ricardo Rojas
+1888,Alto Rio Senguer
+1889,Aldea Beleiro
+1890,Aldea Apeleg
+1891,Trelew
+1892,Rawson
+1893,Km. 3 - General Mosconi
+1894,Km. 11 - Cuarteles
+1895,Km. 8 - Don Bosco
+1896,Km. 5 - Presidente Ortiz
+1897,Comodoro Rivadavia
+1898,Barrio Villa S.U.P.E.
+1899,Barrio 25 De Mayo
+1900,Tecka
+1901,Paso Del Sapo
+1902,Colan Conhue
+1903,Carrenleufu
+1904,Aldea Epulef
+1905,Yala Laubat
+1906,Lagunita Salada
+1907,Gastre
+1908,El Escorial
+1909,Barrio Gasoducto
+1910,Barrio Ciudadela
+1911,Barrio Castelli
+1912,Barrio Caleta Olivares
+1913,Barrio Caleta Cordova
+1914,Acceso Norte
+1915,Bahia Bustamante
+1916,Los Cipreses
+1917,Lago Rosario
+1918,Esquel
+1919,Corcovado
+1920,Aldea Escolar
+1921,Garayalde
+1922,Camarones
+1923,Rada Tilly
+1924,Diadema Argentina
+1925,Cushamen Centro
+1926,Costa De Chubut
+1927,Cholila
+1928,Buenos Aires Chico
+1929,Reserva Area Protegida El Doradillo
+1930,Quinta El Mirador
+1931,Puerto Piramide
+1932,Barrio Sarmiento
+1933,Barrio Saavedra
+1934,Barrio Rodriguez Pena
+1935,Barrio Restinga Ali
+1936,Barrio Prospero Palazzo
+1937,Barrio Militar - Aeropuerto Militar
+1938,Barrio Manantial Rosales
+1939,Barrio Laprida
+1940,Barrio Guemes
+1941,Astra
+1942,Leleque
+1943,Lago Puelo
+1944,Lago Epuyen
+1945,Gualjaina
+1946,Fofo Cahuel
+1947,Epuyen
+1948,El Maiten
+1949,El Hoyo
+1950,Puerto Madryn
+1951,Arroyo Verde
+1952,Pueblo Moreno
+1953,Cerrito
+1954,Gilbert
+1955,General Almada
+1956,Faustino M. Parera
+1957,Estacion Escrina
+1958,Enrique Carbo
+1959,Aldea San Juan
+1960,Aldea San Antonio
+1961,Lucas Gonzalez
+1962,Hernandez
+1963,Febre
+1964,Don Cristobal
+1965,Betbeder
+1966,Aranguren
+1967,Sir Leonard
+1968,Pueblo General San Martin
+1969,Pueblo Brugo
+1970,Piedras Blancas
+1971,La Paz
+1972,El Solar
+1973,Colonia Avigdor
+1974,Bovril
+1975,Alcaraz
+1976,Villa Paranacito
+1977,Hasenkamp
+1978,El Ramblon
+1979,El Pingo
+1980,El Palenque
+1981,Crespo
+1982,Colonia Crespo
+1983,Colonia Avellaneda
+1984,Estacion Arroyo Cle
+1985,Durazno
+1986,Aldea Santa Rosa
+1987,Aldea Santa Maria
+1988,Aldea San Rafael
+1989,Aldea San Juan
+1990,Aldea Maria Luisa
+1991,Xx De Setiembre
+1992,Nogoya
+1993,Tezanos Pinto
+1994,Tabossi
+1995,Sosa
+1996,Segui
+1997,Sauce Pinto
+1998,Sauce Montrull
+1999,San Benito
+2000,Pronunciamiento
+2001,1 De Mayo
+2002,Pueblo Bellocq
+2003,Parana
+2004,Oro Verde
+2005,Maria Grande
+2006,Las Tunas
+2007,La Picada
+2008,Hernandarias
+2009,Rosario Del Tala
+2010,Macia
+2011,Las Guachas
+2012,Guardamonte
+2013,Gobernador Sola
+2014,Gobernador Mansilla
+2015,Gobernador Echague
+2016,Ingeniero Miguel Sajaroff
+2017,Estacion Raices
+2018,Altamirano Sur
+2019,San Salvador
+2020,General Campos
+2021,Villa Urquiza
+2022,Villa Gobernador Luis F. Etchevehere
+2023,Villa Fontana
+2024,Viale
+2025,Molino Doll
+2026,Antelo
+2027,Villa San Marcial
+2028,Villa San Justo
+2029,Villa Mantero
+2030,Santa Anita
+2031,Rocamora
+2032,Santa Elena
+2033,San Gustavo
+2034,Federal
+2035,El Cimarron
+2036,Conscripto Bernardi
+2037,Villa Del Rosario
+2038,Santa Ana
+2039,San Ramon
+2040,San Pedro
+2041,Medanos
+2042,Ibicuy
+2043,Ceibas
+2044,Urdinarrain
+2045,Pueblo General Belgrano
+2046,Pastor Britos
+2047,Larroque
+2048,Libaros
+2049,Las Moscas
+2050,Herrera
+2051,Concepcion Del Uruguay
+2052,Colonia Elia
+2053,Caseros
+2054,Basavilbaso
+2055,Villaguay
+2056,Villa Dominguez
+2057,Villa Clara
+2058,Paso De La Laguna
+2059,Jubileo
+2060,Irazusta
+2061,Gualeguaychu
+2062,Paraje La Virgen
+2063,La Jaula
+2064,La Juanita
+2065,General Ramirez
+2066,General Racedo
+2067,General Alvear
+2068,Estacion Camps
+2069,Puerto Ruiz
+2070,Gualeguay
+2071,General Galarza
+2072,Estacion Lazo
+2073,Aldea Asuncion
+2074,San Victor
+2075,San Jose De Feliciano
+2076,Victoria
+2077,Sauce De Luna
+2078,Nueva Vizcaya
+2079,Aldea Brasilera
+2080,Puerto Yerua
+2081,Pedernal
+2082,Nueva Escocia
+2083,Los Charruas
+2084,La Criolla
+2085,Estancia Grande
+2086,San Jaime De La Frontera
+2087,Los Conquistadores
+2088,Federacion
+2089,Colonia Pena
+2090,Colonia Alemana
+2091,Chajari
+2092,Villa Libertador San Martin
+2093,Estacion Puiggari
+2094,Puerto Las Cuevas
+2095,Clodomiro Ledesma
+2096,Calabacilla
+2097,Villa Elisa
+2098,Ubajay
+2099,San Jose
+2100,El Colorado
+2101,El Brillante
+2102,Strobel
+2103,Diamante
+2104,Colonia Ensayo
+2105,Aldea Valle Maria
+2106,Aldea Spatzenkutter
+2107,Aldea San Francisco
+2108,Aldea Salto
+2109,Aldea Protestante
+2110,Aldea Grapschental
+2111,Estacion Yuqueri
+2112,Estacion Yerua
+2113,Villa Zorraquin
+2114,Villa Adela
+2115,Las Tejas
+2116,Concordia
+2117,Benito Legeren
+2118,Colonia General Roca
+2119,Colonia Ayui
+2120,Pueblo Liebig'S
+2121,Pueblo Cazes
+2122,La Clarita
+2123,Hocker
+2124,Hambis
+2125,Colonia Hugues
+2126,Colon
+2127,Arroyo Baru
+2128,Subteniente Perin
+2129,Pozo De Maza
+2130,Lamadrid
+2131,Los Chiriguanos
+2132,La Rinconada
+2133,Guadalcazar
+2134,La Soledad
+2135,Laguna Yema
+2136,Bartolome De Las Casas
+2137,Ingeniero Guillermo N. Juarez
+2138,Tatane
+2139,Villa Escolar
+2140,San Francisco De Laishi
+2141,Herradura
+2142,General Lucio V Mansilla
+2143,Banco Payagua
+2144,Pozo Del Mortero
+2145,San Martin Ii
+2146,Pozo Del Tigre
+2147,San Martin I
+2148,Las Lomitas
+2149,Juan G. Bazan
+2150,Ibarreta
+2151,Posta Cambio Zalazar
+2152,Riacho He-He
+2153,Puerto Pilcomayo
+2154,Palma Sola
+2155,Laguna Naick-Neck
+2156,Laguna Blanca
+2157,Clorinda
+2158,Villa Del Carmen
+2159,Riacho Negro
+2160,Estanislao Del Campo
+2161,Fortin Cabo 1Deg Lugones
+2162,Fortin Sargento 1Deg Leyes
+2163,Villa General Manuel Belgrano
+2164,Buena Vista
+2165,El Espinillo
+2166,Laguna Gallo
+2167,Mision Tacaagle
+2168,Porton Negro
+2169,Tres Lagunas
+2170,Vaca Perdida
+2171,Colonia Pastoril
+2172,Formosa
+2173,Gran Guardia
+2174,Mariano Boedo
+2175,Mojon De Fierro
+2176,San Hilario
+2177,Palo Santo
+2178,El Colorado
+2179,Villa General Guemes
+2180,Pirane
+2181,Siete Palmas
+2182,El Potrillo
+2183,Villa Kilometro 213
+2184,Comunidad Aborigen Bartolome De Las Casas
+2185,Colonia Sarmiento
+2186,Comandante Fontana
+2187,El Recreo
+2188,Bartolome De Las Casas
+2189,General Mosconi
+2190,El Quebracho
+2191,Colonia Campo Villafane
+2192,La Toma
+2193,Quera
+2194,Rinconadillas
+2195,San Francisco De Alfarcito
+2196,Santa Ana De La Puna
+2197,Santuario De Tres Pozos
+2198,Humahuaca
+2199,Palca De Aparzo
+2200,Palca De Varas
+2201,Rodero
+2202,Tres Cruces
+2203,Uquia
+2204,Bananal
+2205,Bermejito
+2206,Caimancito
+2207,Calilegua
+2208,Manantiales
+2209,Fraile Pintado
+2210,Libertad
+2211,Libertador General San Martin
+2212,Libertador General San Martin
+2213,Pueblo Ledesma
+2214,Maiz Negro
+2215,Paulina
+2216,Yuto
+2217,Carahunco
+2218,Centro Forestal
+2219,Palpala
+2220,Rio Blanco
+2221,Casa Colorada
+2222,Coyaguaima
+2223,Lagunillas De Farallon
+2224,Yala
+2225,Loma Blanca
+2226,Nuevo Pirquitas
+2227,Orosmayo
+2228,Rinconada
+2229,El Ceibal
+2230,Los Alisos
+2231,Loteo Navea
+2232,Nuestra Se?Ora Del Rosario
+2233,San Antonio
+2234,Arrayanal
+2235,Arroyo Colorado
+2236,Don Emilio
+2237,El Acheral
+2238,El Puesto
+2239,El Quemado
+2240,Chalican
+2241,La Esperanza
+2242,La Manga
+2243,La Mendieta
+2244,Miraflores
+2245,Palos Blancos
+2246,Parapeti
+2247,Piedritas
+2248,Rodeito
+2249,Rosario De Rio Grande
+2250,San Antonio
+2251,San Lucas
+2252,San Pedro
+2253,Sauzal
+2254,El Fuerte
+2255,El Piquete
+2256,Barrio La Union
+2257,Barrio El Milagro
+2258,Pila Pardo
+2259,Fleming
+2260,Aguas Calientes
+2261,Tusaquillas
+2262,Tambillos
+2263,Juella
+2264,Yavi Chico
+2265,San Jose
+2266,Pumahuasi
+2267,Llulluchayoc
+2268,La Quiaca
+2269,La Intermedia
+2270,El Condor
+2271,Yoscaba
+2272,Barrios
+2273,Valle Grande
+2274,Valle Colorado
+2275,Santa Ana
+2276,San Francisco
+2277,Pampichuela
+2278,Caspala
+2279,Volcan
+2280,Tumbaya
+2281,Purmamarca
+2282,Puerta De Colorados
+2283,El Moreno
+2284,Barcena
+2285,Tilcara
+2286,Maimara
+2287,El Talar
+2288,Huacalera
+2289,Yacoraite
+2290,Colonia San Jose
+2291,Susques
+2292,San Juan De Quillaques
+2293,Puesto Sey
+2294,Pastos Chicos
+2295,Olaroz Chico
+2296,Olacapato
+2297,Mina Providencia
+2298,Jama
+2299,Huancar
+2300,El Toro
+2301,Coranzuli
+2302,Catua
+2303,La Esperanza
+2304,Santa Catalina
+2305,San Juan De Oros
+2306,Paicone
+2307,Oratorio
+2308,Misarrumi
+2309,La Cienega
+2310,El Angosto
+2311,Cusi Cusi
+2312,Cieneguillas
+2313,Cienega
+2314,Casira
+2315,Vinalito
+2316,Santa Clara
+2317,Puente Lavayen
+2318,Palma Sola
+2319,Liviara
+2320,Agua De Castilla
+2321,Abralaite
+2322,Abra Pampa
+2323,Abdon Castro Tolay
+2324,San Isidro
+2325,Cangrejillos
+2326,Perico
+2327,Puesto Viejo
+2328,San Vicente
+2329,Los Lapachos
+2330,Pampa Blanca
+2331,Monterrico
+2332,Casabindo
+2333,Cochinoca
+2334,La Redonda
+2335,El Carmen
+2336,Puesto Del Marquez
+2337,El Aguilar
+2338,Cianzo
+2339,Coctaca
+2340,Quebralena
+2341,San Pablo De Reyes
+2342,Los Nogales
+2343,Aparzo
+2344,San Salvador De Jujuy
+2345,Ocloyas
+2346,Lozano
+2347,Leon
+2348,La Almona
+2349,Guerrero
+2350,San Juancito
+2351,Tesorero
+2352,Hipolito Yrigoyen
+2353,Quehue
+2354,General Acha
+2355,Colonia Baron
+2356,Metileo
+2357,Trenel
+2358,Ataliva Roca
+2359,Chacharramendi
+2360,Colonia Santa Maria
+2361,Toay
+2362,Arata
+2363,Naico
+2364,Embajador Martini
+2365,Unanue
+2366,Ojeda
+2367,Realico
+2368,Falucho
+2369,Villa Mirasol
+2370,Relmo
+2371,Quemu Quemu
+2372,Miguel Cane
+2373,Coronel Hilario Lagos
+2374,Colonia San Jose
+2375,25 De Mayo
+2376,Cachirulo
+2377,Caleufu
+2378,Ingeniero Foster
+2379,La Maruja
+2380,Parera
+2381,Pichi Huinca
+2382,Quetrequen
+2383,Rancul
+2384,Adolfo Van Praet
+2385,Ingeniero Luiggi
+2386,Alta Italia
+2387,Cuchillo Co
+2388,Damian Maisonave
+2389,Vertiz
+2390,Algarrobo Del Aguila
+2391,La Humada
+2392,Alpachiri
+2393,General Manuel J. Campos
+2394,Guatrache
+2395,Peru
+2396,Santa Teresa
+2397,Abramo
+2398,Bernasconi
+2399,General San Martin
+2400,Hucal
+2401,Jacinto Arauz
+2402,Santa Rosa
+2403,La Reforma
+2404,Limay Mahuida
+2405,Carro Quemado
+2406,Loventue
+2407,Luan Toro
+2408,Telen
+2409,Victorica
+2410,Agustoni
+2411,Dorila
+2412,General Pico
+2413,Speluzzi
+2414,Trebolares
+2415,Casa De Piedra
+2416,Puelen
+2417,Bernardo Larroude
+2418,Ceballos
+2419,Intendente Alvear
+2420,Sarah
+2421,La Gloria
+2422,Lonquimay
+2423,Uriburu
+2424,Conhelo
+2425,Eduardo Castex
+2426,Mauricio Mayer
+2427,Monte Nievas
+2428,Doblas
+2429,Macachin
+2430,Miguel Riglos
+2431,Rolon
+2432,Tomas M. Anchorena
+2433,Anzoategui
+2434,La Adela
+2435,Anguil
+2436,Catrilo
+2437,Winifreda
+2438,Gobernador Duval
+2439,Puelches
+2440,Santa Isabel
+2441,Rucanelo
+2442,Angulos
+2443,San Pedro
+2444,Antinaco
+2445,Sanogasta
+2446,Tilimuqui
+2447,Vichigasta
+2448,Alto Carrizal
+2449,Miranda
+2450,Nonogasta
+2451,San Nicolas
+2452,Santa Florentina
+2453,Estacion Mazan
+2454,Colonia Catinzaco
+2455,San Miguel
+2456,Los Sarmientos
+2457,La Puntilla
+2458,Malligasta
+2459,Colonia Vichigasta
+2460,Guanchin
+2461,Colonia Malligasta
+2462,Banado De Los Pantanos
+2463,San Antonio
+2464,Arauco
+2465,Machigasta
+2466,Los Palacios
+2467,Guandacol
+2468,Santa Clara
+2469,Aicuna
+2470,Santa Vera Cruz
+2471,Pinchas
+2472,Los Molinos
+2473,Chuquis
+2474,Anjullon
+2475,Anillaco
+2476,Aminga
+2477,La Rioja
+2478,Villa Mazan
+2479,Termas De Santa Teresita
+2480,Aimogasta
+2481,Alpasinche
+2482,Salicas
+2483,San Blas
+2484,Shaqui
+2485,Suriyaco
+2486,Tuyubil
+2487,Villa Sanagasta
+2488,Nacate
+2489,Los Robles
+2490,Chanar
+2491,Castro Barros
+2492,Tama
+2493,Punta De Los Llanos
+2494,Santo Domingo
+2495,Santa Cruz
+2496,Plaza Vieja
+2497,Las Talas
+2498,Cuipan
+2499,Chaupihuasi
+2500,Andolucas
+2501,Amuschina
+2502,Bajo Carrizal
+2503,Desiderio Tello
+2504,Chepes
+2505,Patquia
+2506,Amana
+2507,Villa San Jose De Vinchina
+2508,Jague
+2509,Ulapes
+2510,Santa Rita De Catuna
+2511,Olpas
+2512,Milagro
+2513,Olta
+2514,Malanzan
+2515,Colonia Anguinan
+2516,Portezuelo
+2517,San Antonio
+2518,Villa Castelli
+2519,Ambil
+2520,Loma Blanca
+2521,Colonia Ortiz De Ocampo
+2522,Chilecito
+2523,Anguinan
+2524,Polco
+2525,Chamical
+2526,Villa Union
+2527,Banda Florida
+2528,Pagancillo
+2529,Pituil
+2530,La Cuadra
+2531,Famatina
+2532,Chanarmuyo
+2533,Campanas
+2534,La Puntilla
+2535,Lujan De Cuyo
+2536,Chacras De Coria
+2537,Carrodilla
+2538,Villa El Refugio
+2539,Punta De Vacas
+2540,Piedras Blancas
+2541,Las Vegas
+2542,Las Compuertas
+2543,Los Manantiales
+2544,Las Carditas
+2545,El Salto
+2546,El Carmelo
+2547,El Carrizal
+2548,Costa Flores
+2549,Cacheuta
+2550,Rodeo Del Medio
+2551,Maipu
+2552,Luzuriaga
+2553,General Gutierrez
+2554,Coquimbito
+2555,Jocoli Viejo
+2556,El Pedregal
+2557,Cruz De Piedra
+2558,Barrio Jesus De Nazaret
+2559,Barrancas
+2560,Ugarteche
+2561,Potrerillos
+2562,Perdriel
+2563,Barrio Adina I Y Ii
+2564,Vistalba
+2565,Mayor Drummond
+2566,Los Arboles
+2567,La Libertad
+2568,La Florida
+2569,Cuadro Ortega
+2570,La Esperanza
+2571,Valle Del Sol
+2572,El Mirador
+2573,Barrio Rivadavia
+2574,Barrio Cooperativa Los Campamentos
+2575,Andrade
+2576,Malargue
+2577,Las Lenas
+2578,Agua Escondida
+2579,Villa Teresa
+2580,San Roque
+2581,Russell
+2582,Barrio Emanuel
+2583,Barrio Chivilcoy
+2584,Alto Verde
+2585,San Carlos
+2586,Pareditas
+2587,Fray Luis Beltran
+2588,Eugenio Bustos
+2589,Chilecito
+2590,Barrio El Cepillo
+2591,Barrio Carrasco
+2592,Santa Maria De Oro
+2593,Rivadavia
+2594,Reduccion De Abajo
+2595,Mundo Nuevo
+2596,Medrano
+2597,Los Campamentos
+2598,Barrio Intendencia
+2599,Barrio Empleados De Comercio
+2600,Barrio El Nevado
+2601,Barrio Campos El Toledano
+2602,Tres Portenas
+2603,La Central
+2604,Palmira
+2605,Nueva California
+2606,Montecaseros
+2607,El Ramblon
+2608,El Espino
+2609,Chivilcoy
+2610,Chapanay
+2611,Barrio Ntra. Sra. De Fatima
+2612,Barrio Los Charabones
+2613,Barrio La Estacion
+2614,Rama Caida
+2615,Punta Del Agua
+2616,Pobre Diablo
+2617,Monte Coman
+2618,Los Reyunos
+2619,La Consulta
+2620,La Llave Nueva
+2621,Jaime Prats
+2622,Goudge
+2623,El Tropezon
+2624,El Sosneado
+2625,El Nihuil
+2626,Barrio Primavera
+2627,Barrio Las Rosas
+2628,Barrio Echeverria
+2629,Capitan Montoya
+2630,Colonia Las Rosas
+2631,Campo Los Andes
+2632,Barrio San Cayetano
+2633,Santa Rosa
+2634,Las Catitas
+2635,Ciudad De San Martin
+2636,Barrio Molina Cabrera
+2637,Barrio Maria Auxiliadora
+2638,Barrio 12 De Octubre
+2639,Villa Atuel Norte
+2640,Villa Atuel
+2641,25 De Mayo
+2642,San Rafael
+2643,Cuadro Nacional
+2644,Salto De Las Rosas
+2645,Real Del Padre
+2646,Villa Bastias
+2647,Las Malvinas
+2648,San Jose
+2649,La Arboleda
+2650,El Zampal
+2651,El Peral
+2652,Cordon Del Plata
+2653,Barrio Belgrano Norte
+2654,Vista Flores
+2655,Tunuyan
+2656,Los Sauces
+2657,El Manzano
+2658,Rodeo De La Cruz
+2659,Pedro Molina
+2660,Guaymallen
+2661,Las Canas
+2662,Jesus Nazareno
+2663,General Belgrano
+2664,El Sauce
+2665,Dorrego
+2666,Capilla Del Rosario
+2667,Buena Nueva
+2668,Bermejo
+2669,Colonia Segovia
+2670,Villa Marini
+2671,Villa Hipodromo
+2672,Presidente Sarmiento
+2673,Las Tortugas
+2674,La Dormida
+2675,Ingeniero Giagnoni
+2676,Puente De Hierro
+2677,Los Corralitos
+2678,La Primavera
+2679,Villa Nueva
+2680,4A. Seccion
+2681,San Francisco Del Monte
+2682,Tupungato
+2683,El Borbollon
+2684,El Algarrobal
+2685,Las Heras
+2686,Capdevila
+2687,Las Cuevas
+2688,San Francisco Del Monte
+2689,Blanco Encalada
+2690,Villa Antigua
+2691,La Paz
+2692,Desaguadero
+2693,Rodriguez Pena
+2694,Phillips
+2695,Medrano
+2696,Los Barriales
+2697,La Colonia
+2698,Junin
+2699,Barrio La Pega
+2700,Barrio La Palmera
+2701,Barrio Jocoli Ii
+2702,Barrio Alto Del Olvido
+2703,Uspallata
+2704,San Jose
+2705,Puente Del Inca
+2706,Polvaredas
+2707,Los Penitentes
+2708,Sierras De Encalada
+2709,Panquehua
+2710,La Cieneguita
+2711,El Zapallar
+2712,El Resguardo
+2713,El Plumerillo
+2714,El Challao
+2715,Barrio Perdriel Iv
+2716,Agrelo
+2717,Villa Tulumaya
+2718,3 De Mayo
+2719,Las Violetas
+2720,Jocoli
+2721,Jocoli
+2722,Ingeniero Gustavo Andre
+2723,Barrio La Esperanza
+2724,El Vergel
+2725,El Paramillo
+2726,Costa De Araujo
+2727,Barrio Virgen Del Rosario
+2728,Barrio Los Olivos
+2729,Barrio Los Jarilleros
+2730,Barrio Lagunas De Bartoluzzi
+2731,Gobernador Benegas
+2732,Godoy Cruz
+2733,Los Compartos
+2734,General Alvear
+2735,Carmensa
+2736,Bowen
+2737,11A. Seccion
+2738,10A. Seccion
+2739,9A. Seccion
+2740,8A. Seccion
+2741,7A. Seccion
+2742,6A. Seccion
+2743,5A. Seccion
+2744,3A. Seccion
+2745,2A. Seccion
+2746,1A. Seccion
+2747,Dos Arroyos
+2748,Gobernador Lopez
+2749,Leandro N. Alem
+2750,Olegario V. Andrade
+2751,Villa Libertad
+2752,Capiovi
+2753,Capiovicino
+2754,El Alcazar
+2755,Garuhape
+2756,Mbopicua
+2757,Villa Roulet
+2758,Villa Parodi
+2759,Alberdi
+2760,Barrio Escuela 461
+2761,Barrio Escuela 633
+2762,Campo Ramon
+2763,Campo Viera
+2764,El Salto
+2765,General Alvear
+2766,Guarani
+2767,Los Helechos
+2768,Obera
+2769,Panambi
+2770,Panambi Kilometro 8
+2771,Panambi Kilometro 15
+2772,San Martin
+2773,Puerto Leoni
+2774,Barrio Tungoil
+2775,Colonia Polana
+2776,Corpus
+2777,Domingo Savio
+2778,General Urquiza
+2779,Gobernador Roca
+2780,Helvecia
+2781,Hipolito Yrigoyen
+2782,Jardin America
+2783,Oasis
+2784,Roca Chica
+2785,San Ignacio
+2786,Santo Pipo
+2787,Florentino Ameghino
+2788,Itacaruare
+2789,Taruma
+2790,San Javier
+2791,Cruce Caballero
+2792,Paraiso
+2793,Pinalito Sur
+2794,San Pedro
+2795,Tobuna
+2796,Alba Posse
+2797,Colonia Alicia
+2798,Alicia Baja
+2799,Colonia Aurora
+2800,San Francisco De Asis
+2801,Santa Rita
+2802,25 De Mayo
+2803,Villa Bonita
+2804,Colonia Victoria
+2805,Pindapoy
+2806,Rincon De Azara
+2807,San Jose
+2808,Almirante Brown
+2809,La Corita
+2810,Mojon Grande
+2811,Bernardo De Irigoyen
+2812,Santa Maria
+2813,Concepcion De La Sierra
+2814,Dos De Mayo Nucleo I
+2815,Campo Grande
+2816,Aristobulo Del Valle
+2817,Tres Capones
+2818,Villa Cooperativa
+2819,Puerto Piray
+2820,Piray Kilometro 18
+2821,Montecarlo
+2822,Laharrague
+2823,Caraguatay
+2824,Bario Ita
+2825,Barrio Guatambu
+2826,Barrio Cuatro Bocas
+2827,Villa Urrutia
+2828,Villa Akerman
+2829,San Miguel
+2830,San Gotardo
+2831,San Alberto
+2832,Ruiz De Montoya
+2833,Puerto Rico
+2834,Posadas
+2835,Puerto Iguazu
+2836,Libertad
+2837,Esperanza
+2838,San Vicente
+2839,Fracran
+2840,El Soberbio
+2841,San Antonio
+2842,Puerto Deseado
+2843,Puerto Andresito
+2844,Pinalito Norte
+2845,Cerro Azul
+2846,Caa - Yari
+2847,Arroyo Del Medio
+2848,Almafuerte
+2849,Wanda
+2850,Kilometro 17 (Ruta 8)
+2851,Valle Hermoso
+2852,Santiago De Liniers
+2853,Puerto Pinares
+2854,Puerto Mado
+2855,Pueblo Nuevo
+2856,9 De Julio Kilometro 20
+2857,9 De Julio
+2858,Nueva Delicia
+2859,Maria Magdalena
+2860,Eldorado
+2861,Barra Concepcion
+2862,Nemesio Parma
+2863,Garupa
+2864,Barrio Nuevo Garupa
+2865,Santa Ana
+2866,Puerto Santa Ana
+2867,Profundidad
+2868,Martires
+2869,Loreto
+2870,Cerro Cora
+2871,Candelaria
+2872,Integracion
+2873,Dos Hermanas
+2874,Caburei
+2875,1 De Mayo
+2876,Pueblo Illia
+2877,Salto Encantado
+2878,Barrio Del Lago
+2879,Bonpland
+2880,Apostoles
+2881,Azara
+2882,Barrio Rural
+2883,Estacion Apostoles
+2884,Nucleo I
+2885,Nucleo Ii
+2886,Dos De Mayo Nucleo Iii
+2887,Bajada Del Agrio
+2888,El Sauce
+2889,Plottier
+2890,Picun Leufu
+2891,El Huecu
+2892,Buta Ranquil
+2893,Barrancas
+2894,Taquimilan
+2895,Copahue
+2896,El Cholar
+2897,Caviahue
+2898,Villa La Angostura
+2899,Villa Traful
+2900,Andacollo
+2901,Villa Pehuenia
+2902,Las Ovejas
+2903,Los Miches
+2904,La Buitrera
+2905,Las Lajas
+2906,Quili Malal
+2907,Chos Malal
+2908,Vista Alegre Sur
+2909,Vista Alegre Norte
+2910,Villa El Chocon
+2911,Senillosa
+2912,Plaza Huincul
+2913,11 De Octubre
+2914,Neuquen
+2915,Centenario
+2916,Loncopue
+2917,Chorriaca
+2918,Lago Meliquina
+2919,San Martin De Los Andes
+2920,Junin De Los Andes
+2921,Villa Del Curi Leuvu
+2922,Tricao Malal
+2923,Arroyito
+2924,Mari Menuco
+2925,El Chocon
+2926,Cutral Co
+2927,Santo Tomas
+2928,Barrio Ruca Luhe
+2929,Las Coloradas
+2930,Piedra Del Aguila
+2931,Anelo
+2932,Alumine
+2933,Moquehue
+2934,Aguada San Roque
+2935,San Patricio Del Chanar
+2936,Manzano Amargo
+2937,Varvarco
+2938,Villa Del Nahueve
+2939,Paso Aguerre
+2940,Mariano Moreno
+2941,Los Catutos
+2942,Covunco Centro
+2943,Ramon M. Castro
+2944,Zapala
+2945,Huinganco
+2946,Octavio Pico
+2947,Rincon De Los Sauces
+2948,El Cuy
+2949,Barrio La Ribera - Barrio Apycar
+2950,Barrio La Herradura
+2951,Barrio La Defensa
+2952,Barrio La Costa
+2953,Barrio La Costa
+2954,Barrio La Barda
+2955,Barrio Isla 10
+2956,Barrio Guerrico
+2957,Barrio Frontera
+2958,Colonia Fatima
+2959,Barrio Emergente
+2960,Barrio El Petroleo
+2961,Barrio El Maruchito
+2962,Barrio El Labrador
+2963,Barrio Destacamento
+2964,Barrio Costa Oeste
+2965,Santa Lucia
+2966,Tres Luces
+2967,Barrio Tres Luces
+2968,Barrio Puente De Madera
+2969,Barrio Puente 83
+2970,Barrio Goretti
+2971,Barrio El Treinta
+2972,Barrio Porvenir
+2973,Barrio Pinar
+2974,Barrio Norte
+2975,Barrio Mosconi
+2976,Barrio Mono Azul
+2977,Barrio Maria Elvira
+2978,Barrio Mar Del Plata
+2979,Barrio Luisillo
+2980,Barrio Las Angustias
+2981,General Roca
+2982,General Fernandez Oro
+2983,General Enrique Godoy
+2984,Ferri
+2985,Contralmirante Cordero
+2986,Cipolletti
+2987,Barrio La Lor
+2988,Cipolletti
+2989,Cinco Saltos
+2990,Barrio Presidente Peron
+2991,Cinco Saltos
+2992,Chichinales
+2993,Cervantes
+2994,Catriel
+2995,Barrio Union
+2996,Barrio Santa Rita
+2997,Prahuaniyeu
+2998,Ministro Ramos Mexia
+2999,Cona Niyeu
+3000,Comico
+3001,Villa San Isidro
+3002,Villa Regina
+3003,Villa Manzano
+3004,Villa Del Parque
+3005,Villa Alberdi
+3006,Sargento Vidal
+3007,Peninsula Ruca Co
+3008,Paso Cordova
+3009,Mainque
+3010,Ingeniero Otto Krause
+3011,Ingeniero Luis A. Huergo
+3012,Barrio Pino Azul
+3013,Comallo
+3014,Canadon Chileno
+3015,Salto Andersen
+3016,Rio Colorado
+3017,Pichi Mahuida
+3018,Juventud Unida
+3019,Colonia Julia Y Echarren
+3020,Barrio Esperanza
+3021,Rio Chico
+3022,Ojos De Agua
+3023,Norquinco
+3024,Mamuel Choique
+3025,Las Bayas
+3026,Yaminue
+3027,Treneta
+3028,Villa Llanquin
+3029,Pilquiniyeu Del Limay
+3030,Pilcaniyeu
+3031,Nirihuau
+3032,Laguna Blanca
+3033,El Bolson
+3034,Barrio Costa Linda
+3035,Barrio Costa Este
+3036,Barrio Chacra Monte
+3037,Barrio Canale
+3038,Barrio Calle Ciega N? 6
+3039,Barrio Calle Ciega N? 10
+3040,Barrio Blanco
+3041,Barda Del Medio
+3042,Bajo San Cayetano
+3043,Allen
+3044,Valle Azul
+3045,Paso Cordova
+3046,Naupa Huen
+3047,Mencue
+3048,Las Perlas
+3049,Saco Viejo
+3050,Punta Colorada
+3051,Puerto San Antonio Este
+3052,Playas Doradas
+3053,Las Grutas
+3054,Estacion Empalme
+3055,Valcheta
+3056,Sierra Paileman
+3057,Nahuel Niyeu
+3058,Arroyo Ventana
+3059,Dina Huapi
+3060,Sierra Colorada
+3061,Arroyo Los Berros
+3062,Aguada Cecilio
+3063,Sierra Grande
+3064,San Antonio Oeste
+3065,Loteo Costa De Rio
+3066,Cerro Policia
+3067,Aguada Guzman
+3068,Barrio Planta Compresora De Gas
+3069,General Conesa
+3070,Barrio Colonia Conesa
+3071,Villa Mascardi
+3072,Villa Los Coihues
+3073,Villa Catedral
+3074,Villa Llao Llao
+3075,Villa Campanario
+3076,San Carlos De Bariloche
+3077,San Carlos De Bariloche
+3078,Rio Villegas
+3079,Mallin Ahogado
+3080,El Foyel
+3081,Colonia Suiza
+3082,Barrio El Pilar
+3083,Villa Arelauquen
+3084,Pomona
+3085,Luis Beltran
+3086,Lamarque
+3087,Darwin
+3088,Coronel Belisle
+3089,Choele Choel
+3090,Chimpay
+3091,Chelforo
+3092,Barrio Union
+3093,Viedma
+3094,San Javier
+3095,Pozo Salado
+3096,Pilquiniyeu
+3097,Mina Santa Teresita
+3098,Maquinchao
+3099,Los Menucos
+3100,Ingeniero Jacobacci
+3101,El Cain
+3102,Colan Conue
+3103,Clemente Onelli
+3104,Aguada De Guerra
+3105,La Loberia
+3106,Guardia Mitre
+3107,El Juncal
+3108,El Condor
+3109,Bahia Creek
+3110,Apolinario Saravia
+3111,Ceibalito
+3112,Centro 25 De Junio
+3113,Coronel Mollinedo
+3114,Guachipas
+3115,Yacuy
+3116,La Vina
+3117,Coronel Moldes
+3118,Cabra Corral
+3119,Ampascachi
+3120,La Poma
+3121,Cobres
+3122,La Candelaria
+3123,El Tala
+3124,Lumbreras
+3125,El Tunal
+3126,El Galpon
+3127,Tolar Grande
+3128,Santa Rosa De Los Pastos Grandes
+3129,San Antonio De Los Cobres
+3130,Santa Rosa
+3131,Santa Maria
+3132,Rivadavia
+3133,Pluma De Pato
+3134,Los Blancos
+3135,La Union
+3136,Hito 1
+3137,Coronel Juan Sola
+3138,Capitan Juan Page
+3139,Alto De La Sierra
+3140,Urundel
+3141,San Ramon De La Nueva Oran
+3142,Pichanal
+3143,Hipolito Yrigoyen
+3144,El Tabacal
+3145,La Mision
+3146,Acoyte
+3147,San Carlos
+3148,El Barrial
+3149,Animana
+3150,Angastaco
+3151,Rosario De Lerma
+3152,La Silleta
+3153,La Merced Del Encon
+3154,Campo Quijano
+3155,San Felipe
+3156,Rosario De La Frontera
+3157,El Potrero
+3158,El Naranjo
+3159,Copo Quile
+3160,Antilla
+3161,Santa Victoria Este
+3162,San Marcos
+3163,Santa Victoria
+3164,Nazareno
+3165,Poscaya
+3166,Campo La Cruz
+3167,Los Toldos
+3168,San Jose De Metan
+3169,Metan Viejo
+3170,Rio Piedras
+3171,San Jose De Orquera
+3172,La Puerta
+3173,Las Lajitas
+3174,Barrio San Rafael
+3175,Atocha
+3176,Cobos
+3177,Campo Santo
+3178,El Carril
+3179,Chicoana
+3180,Barrio Santa Teresita
+3181,Barrio La Rotonda
+3182,La Maroma
+3183,Villa Los Alamos
+3184,Barrio Los Pinares
+3185,Barrio Los Olmos
+3186,Barrio El Congreso
+3187,Barrio Las Tunas
+3188,Villa Los Alamos
+3189,San Agustin
+3190,La Caldera
+3191,La Merced
+3192,Cerrillos
+3193,Villa San Lorenzo
+3194,Salta
+3195,Cc La Almudena
+3196,El Jardin
+3197,Vaqueros
+3198,Colonia Santa Rosa
+3199,Pueblo Viejo
+3200,Isla De Canas
+3201,Iruya
+3202,Aguaray
+3203,Campamento Vespucio
+3204,La Cienaga
+3205,Las Costas
+3206,Barrio El Milagro
+3207,Mision Chaquena
+3208,Hickman
+3209,Recaredo
+3210,Olacapato
+3211,Talapampa
+3212,Embarcacion
+3213,Embarcacion
+3214,Mision Tierras Fiscales
+3215,General Ballivian
+3216,Campichuelo
+3217,Campo Duran
+3218,Capiazuti
+3219,Carboncito
+3220,Coronel Cornejo
+3221,Dragones
+3222,General Guemes
+3223,El Bordo
+3224,General Mosconi
+3225,General Mosconi
+3226,Cc El Tipal
+3227,Salta
+3228,Tranquitas
+3229,Tobantirenda
+3230,Mision El Cruce
+3231,Barrio El Jardin De San Martin
+3232,Mision Kilometro 6
+3233,Pacara
+3234,Padre Lozano
+3235,Piquirenda
+3236,Profesor Salvador Mazza
+3237,Tartagal
+3238,El Quebrachal
+3239,Joaquin V. Gonzalez
+3240,General Pizarro
+3241,Gaona
+3242,Coronel Olleros
+3243,Colonia Santa Rosa
+3244,Tolombom
+3245,Cafayate
+3246,Payogasta
+3247,Cachi
+3248,Tolloche
+3249,Rio Del Valle
+3250,Piquete Cabado
+3251,Nuestra Senora De Talavera
+3252,Macapillo
+3253,Luis Burela
+3254,Aguas Blancas
+3255,Molinos
+3256,Seclantas
+3257,Barrio Sadop
+3258,Villa El Salvador
+3259,Villa Dominguito
+3260,Dos Acequias
+3261,San Isidro
+3262,Rivadavia
+3263,Villa Barboza
+3264,Villa Nacusi
+3265,Villa Centenario
+3266,Bella Vista
+3267,Iglesia
+3268,Las Flores
+3269,Pismanta
+3270,Rodeo
+3271,Tudcum
+3272,El Medano
+3273,Gran China
+3274,Huaco
+3275,Mogna
+3276,Niquivil
+3277,El Fiscal
+3278,La Falda
+3279,Pampa Vieja
+3280,San Isidro
+3281,San Jose De Jachal
+3282,Tamberias
+3283,San Juan
+3284,Bermejo
+3285,Barrio Justo P. Castro Iv
+3286,Caucete
+3287,El Rincon
+3288,Las Talas
+3289,Los Medanos
+3290,Marayes
+3291,Pie De Palo
+3292,Vallecito
+3293,Villa Independencia
+3294,Chimbas
+3295,El Mogote
+3296,Villa Paula Albarracin
+3297,Angualasto
+3298,Villa Ampacama
+3299,Villa General San Martin
+3300,El Rincon
+3301,Campo Afuera
+3302,Villa Pituil
+3303,Calingasta
+3304,Barreal
+3305,Villa Sefair (Talacasto)
+3306,Las Tapias
+3307,Villa El Salvador
+3308,Villa Don Bosco
+3309,Villa San Martin
+3310,Alto De Sierra
+3311,Colonia Gutierrez
+3312,Santa Lucia
+3313,Canada Honda
+3314,Tamberias
+3315,Villa Malvinas Argentinas
+3316,Villa Mercedes
+3317,Colonia Fiorito
+3318,Las Chacritas
+3319,9 De Julio
+3320,Barrio Municipal
+3321,Barrio Ruta 40
+3322,Carpinteria
+3323,Las Piedritas
+3324,Quinto Cuartel
+3325,La Rinconada
+3326,Villa Aberastain
+3327,Guanacache
+3328,Villa Tacu
+3329,Villa Basilio Nievas
+3330,Divisadero
+3331,Villa Ibanez
+3332,Colonia Fiscal
+3333,Cienaguita
+3334,El Encon
+3335,Tupeli
+3336,Villa El Tango
+3337,Villa Santa Rosa
+3338,La Chimbera
+3339,Villa Borjas
+3340,Astica
+3341,Balde Del Rosario
+3342,Chucuma
+3343,Los Baldecitos
+3344,Villa Bolanos
+3345,Villa Krause
+3346,Villa San Agustin
+3347,Usno
+3348,Rawson
+3349,El Medanito
+3350,Las Lagunas
+3351,Los Berros
+3352,Pedernal
+3353,Punta Del Medano
+3354,Villa Media Agua
+3355,La Canada
+3356,Ciudad De La Punta
+3357,Mosmota
+3358,Potrero De Los Funes
+3359,Salinas Del Bebedero
+3360,San Jeronimo
+3361,San Luis
+3362,Zanjitas
+3363,La Vertiente
+3364,Las Aguadas
+3365,Las Chacras
+3366,Carpinteria
+3367,Cerro De Oro
+3368,Lafinur
+3369,Los Cajones
+3370,Los Molles
+3371,Merlo
+3372,Cruz De Piedra
+3373,El Chorrillo
+3374,San Roque
+3375,Las Chacras
+3376,Jarilla
+3377,Cerro Colorado
+3378,Cazador
+3379,Chosmes
+3380,Desaguadero
+3381,El Volcan
+3382,5Ta Brigada
+3383,Paso Grande
+3384,Villa De Praga
+3385,Las Lagunas
+3386,San Martin
+3387,Potrerillo
+3388,Anchorena
+3389,Arizona
+3390,Bagual
+3391,Villa Salles
+3392,Batavia
+3393,Alto Pelado
+3394,Talita
+3395,Santa Rosa Del Conlara
+3396,Alto Pencoso
+3397,Balde
+3398,Beazley
+3399,La Ribera
+3400,Villa Mercedes
+3401,San Jose Del Morro
+3402,Nacion Ranquel
+3403,Lavaisse
+3404,San Pablo
+3405,Tilisarao
+3406,Villa Del Carmen
+3407,Villa Larca
+3408,Juan Jorba
+3409,Juan Llerena
+3410,Union
+3411,Nueva Galia
+3412,Fortuna
+3413,La Maroma
+3414,Los Overos
+3415,Martin De Loyola
+3416,Nahuel Mapa
+3417,Navia
+3418,Fortin El Patria
+3419,Buena Esperanza
+3420,Candelaria
+3421,Leandro N. Alem
+3422,Lujan
+3423,Quines
+3424,San Francisco Del Monte De Oro
+3425,La Calera
+3426,La Florida
+3427,La Toma
+3428,Riocito
+3429,Rio Grande
+3430,Saladillo
+3431,Concaran
+3432,Cortaderas
+3433,Naschel
+3434,Papagayos
+3435,Renca
+3436,Nogoli
+3437,Villa De La Quebrada
+3438,La Bajada
+3439,Fraga
+3440,Estancia Grande
+3441,Villa Mercedes
+3442,Justo Daract
+3443,La Punilla
+3444,Villa Reynolds
+3445,Country Club Los Caldenes
+3446,Carolina
+3447,Villa General Roca
+3448,El Trapiche
+3449,Puerto Santa Cruz
+3450,Koluel Kaike
+3451,Caleta Olivia
+3452,Bajo Caracoles
+3453,Puerto San Julian
+3454,Perito Moreno
+3455,Los Antiguos
+3456,Tres Lagos
+3457,Yacimientos Rio Turbio
+3458,El Chalten
+3459,El Calafate
+3460,Gobernador Gregores
+3461,Hipolito Yrigoyen
+3462,Comandante Luis Piedrabuena
+3463,Jaramillo
+3464,Fitz Roy
+3465,Canadon Seco
+3466,Puerto Deseado
+3467,Tellier
+3468,Pico Truncado
+3469,Las Heras
+3470,Julia Dufour
+3471,El Turbio
+3472,Mina 3
+3473,Rio Gallegos
+3474,Rospentek
+3475,28 De Noviembre
+3476,Godeken
+3477,Chanar Ladeado
+3478,Chabas
+3479,Casilda
+3480,Bigand
+3481,Beravebu
+3482,Arteaga
+3483,Arequito
+3484,Tortugas
+3485,Montes De Oca
+3486,Godoy
+3487,General Gelly
+3488,Firmat
+3489,Empalme Villa Constitucion
+3490,Cepeda
+3491,Canada Rica
+3492,Maximo Paz
+3493,La Vanguardia
+3494,Juncal
+3495,Juan B. Molina
+3496,Susana
+3497,Sunchales
+3498,Santa Clara De Saguier
+3499,San Vicente
+3500,San Antonio
+3501,Ramona
+3502,Rafaela
+3503,Pueblo Marini
+3504,Presidente Roca
+3505,Estacion Presidente Roca
+3506,Pavon Arriba
+3507,Los Molinos
+3508,Maria Teresa
+3509,Maggiolo
+3510,Lazzarino
+3511,Labordeboy
+3512,La Chispa
+3513,Hughes
+3514,Firmat
+3515,Elortondo
+3516,Diego De Alvear
+3517,Christophersen
+3518,Chovet
+3519,Chapuy
+3520,Carreras
+3521,Carmen
+3522,El Rabon
+3523,El Araza
+3524,Berna
+3525,Avellaneda
+3526,Arroyo Ceibal
+3527,Wheelwright
+3528,Villa Canas
+3529,Venado Tuerto
+3530,Teodelina
+3531,Santa Isabel
+3532,Sancti Spiritu
+3533,San Gregorio
+3534,San Francisco De Santa Fe
+3535,San Eduardo
+3536,Rufino
+3537,Murphy
+3538,Villa Ana
+3539,Tacuarendi
+3540,San Antonio De Obligado
+3541,Reconquista
+3542,Puerto Reconquista
+3543,Paraje San Manuel
+3544,Malabrigo
+3545,Los Laureles
+3546,Las Toscas
+3547,Las Garzas
+3548,Lanteri
+3549,La Sarita
+3550,La Isleta
+3551,Ingeniero Chanourdie
+3552,Guadalupe Norte
+3553,Florencia
+3554,Totoras
+3555,Serodino
+3556,Salto Grande
+3557,Pueblo Andino
+3558,Oliveros
+3559,Lucio V. Lopez
+3560,Larguia
+3561,Correa
+3562,Colonia Medici
+3563,Classon
+3564,Carrizales
+3565,Canada De Gomez
+3566,Bustinza
+3567,Barrio Cicarelli
+3568,Villa Ocampo
+3569,Villa Guillermina
+3570,Paraje Chaco Chico
+3571,Nelson
+3572,Monte Vera
+3573,Llambi Campbell
+3574,Laguna Paiva
+3575,Emilia
+3576,Candioti
+3577,Campo Andino
+3578,Cabal
+3579,Rincon Norte
+3580,Arroyo Leyes
+3581,Arroyo Aguiar
+3582,Angel Gallardo
+3583,Villa La Rivera - Pueblo Andino
+3584,Villa La Rivera - Oliveros
+3585,Villa Eloisa
+3586,Franck
+3587,Felicia
+3588,Esperanza
+3589,Empalme San Carlos
+3590,Elisa
+3591,Cululu
+3592,Cavour
+3593,Villa Laura
+3594,Villa Adelina
+3595,Sauce Viejo
+3596,Santo Tome
+3597,Santa Fe
+3598,San Jose Del Rincon
+3599,Rincon Potrero
+3600,Recreo
+3601,Paraje La Costa
+3602,San Carlos Centro
+3603,San Agustin
+3604,Sa Pereyra
+3605,Providencia
+3606,Progreso
+3607,Plaza Matilde
+3608,Pilar
+3609,Nuevo Torino
+3610,Matilde
+3611,Maria Luisa
+3612,Las Tunas
+3613,La Pelada
+3614,Jacinto L. Arauz
+3615,Humboldt
+3616,Hipatia
+3617,Grutly
+3618,Santa Margarita
+3619,San Bernardo
+3620,Pozo Borrado
+3621,Montefiore
+3622,Logrono
+3623,Gregoria Perez De Denis
+3624,Gato Colorado
+3625,Esteban Rams
+3626,Sarmiento
+3627,Santo Domingo
+3628,Santa Clara De Buena Vista
+3629,San Mariano
+3630,San Jeronimo Norte
+3631,San Jeronimo Del Sauce
+3632,San Carlos Sud
+3633,San Carlos Norte
+3634,Funes
+3635,Fighiera
+3636,El Caramelo
+3637,Cuatro Esquinas
+3638,Coronel Rodolfo S. Dominguez
+3639,Coronel Bogado
+3640,Carmen Del Sauce
+3641,Arroyo Seco
+3642,Arminda
+3643,Arbilla
+3644,Alvear
+3645,Alvarez
+3646,Albarellos
+3647,Acebal
+3648,Villa Minetti
+3649,Tostado
+3650,Villa Del Plata
+3651,Villa Amelia
+3652,Soldini
+3653,Rosario
+3654,Puerto Arroyo Seco
+3655,Pueblo Uranga
+3656,Pueblo Munoz
+3657,Pueblo Esther
+3658,Pinero
+3659,Perez
+3660,Monte Flores
+3661,Los Muchachos - La Alborada
+3662,Kilometro 101
+3663,Ibarlucea
+3664,Granadero Baigorria
+3665,General Lagos
+3666,La Cabral
+3667,Huanqueros
+3668,Hersilia
+3669,Curupayti
+3670,Constanza
+3671,Colonia Rosa
+3672,Colonia Bossi
+3673,Colonia Ana
+3674,Ceres
+3675,Capivara
+3676,Balneario La Verde
+3677,Arrufo
+3678,Ambrosetti
+3679,Aguara Grande
+3680,Zavalla
+3681,Villa Gobernador Galvez
+3682,Alejandra
+3683,Villa Trinidad
+3684,Villa Saralegui
+3685,Suardi
+3686,Soledad
+3687,Santurce
+3688,San Guillermo
+3689,San Cristobal
+3690,Palacios
+3691,Nanducita
+3692,Monigotes
+3693,Moises Ville
+3694,Las Palmeras
+3695,Las Avispas
+3696,La Rubia
+3697,La Lucila
+3698,Diaz
+3699,Desvio Arijon
+3700,Coronda
+3701,Centeno
+3702,Casalegno
+3703,Bernardo De Irigoyen
+3704,Barrio El Pacaa - Barrio Comipini
+3705,Barrio Caima
+3706,Barrancas
+3707,Balneario Monje
+3708,Arocena
+3709,San Javier
+3710,Romang
+3711,La Brava
+3712,Colonia Duran
+3713,Cacique Ariacaiquin
+3714,Cayastacito
+3715,Angeloni
+3716,San Genaro Norte
+3717,San Genaro
+3718,San Fabian
+3719,San Eugenio
+3720,Puerto Aragon
+3721,Monje
+3722,Maciel
+3723,Lopez
+3724,Loma Alta
+3725,Larrechea
+3726,Irigoyen
+3727,Gessler
+3728,Galvez
+3729,Gaboto
+3730,Aldao
+3731,Videla
+3732,Vera Y Pintado
+3733,Silva
+3734,San Martin Norte
+3735,San Justo
+3736,San Bernardo
+3737,Ramayon
+3738,Pedro Gomez Cello
+3739,Nare
+3740,Marcelino Escalada
+3741,La Penca Y Caraguata
+3742,La Criolla
+3743,Gobernador Crespo
+3744,Esther
+3745,Colonia Dolores
+3746,Canada Rosquin
+3747,Villa Mugueta
+3748,Villa Elvira
+3749,Timbues
+3750,San Lorenzo
+3751,San Jeronimo Sud
+3752,Roldan
+3753,Ricardone
+3754,Pujato
+3755,Puerto General San Martin
+3756,Luis Palacios
+3757,Fuentes
+3758,Fray Luis Beltran
+3759,Coronel Arnold
+3760,Carcarana
+3761,Capitan Bermudez
+3762,Traill
+3763,Sastre
+3764,San Martin De Las Escobas
+3765,San Jorge
+3766,Piamonte
+3767,Maria Susana
+3768,Los Cardos
+3769,Las Petacas
+3770,Las Bandurrias
+3771,Landeta
+3772,El Trebol
+3773,Crispi
+3774,Colonia Belgrano
+3775,Castelar
+3776,Casas
+3777,Carlos Pellegrini
+3778,Tartagal
+3779,Pueblo Santa Lucia
+3780,Armstrong
+3781,Colonia Raquel
+3782,Colonia Margarita
+3783,Colonia Cello
+3784,Colonia Bicha
+3785,Castellanos
+3786,La Gallareta
+3787,Kilometro 115
+3788,Intiyaco
+3789,Golondrina
+3790,Garabato
+3791,Fortin Olmos
+3792,Colmena
+3793,Canada Ombu
+3794,Calchaqui
+3795,Wildermuth
+3796,Aldao
+3797,Villada
+3798,Sanford
+3799,San Jose De La Esquina
+3800,Los Quirquinchos
+3801,Plaza Saguier
+3802,Plaza Clucellas
+3803,Vera
+3804,Toba
+3805,Pozo De Los Indios
+3806,Paraje 29
+3807,Margarita
+3808,Los Amores
+3809,Las Rosas
+3810,Las Parejas
+3811,Bouquet
+3812,Eusebia Y Carolina
+3813,Estacion Saguier
+3814,Estacion Clucellas
+3815,Esmeralda
+3816,Egusquiza
+3817,Coronel Fraga
+3818,Zenon Pereyra
+3819,Virginia
+3820,Nueva Lehmann
+3821,Maria Juana
+3822,Bella Italia
+3823,Bauer Y Sigel
+3824,Barrios Acapulco Y Veracruz
+3825,Aurelia
+3826,Ataliva
+3827,Angelica
+3828,Bombal
+3829,Barrio Mitre
+3830,Barrio Arroyo Del Medio
+3831,Alcorta
+3832,Canada Del Ucle
+3833,Cafferata
+3834,Villa San Jose
+3835,Villa Josefina
+3836,Vila
+3837,Tacural
+3838,Lehmann
+3839,Josefina
+3840,Humberto Primo
+3841,Garibaldi
+3842,Frontera
+3843,Eustolia
+3844,Amenabar
+3845,Aaron Castellanos
+3846,Santa Rosa De Calchines
+3847,Saladero Mariano Cabal
+3848,Los Zapallos
+3849,Helvecia
+3850,Cayasta
+3851,Villa Constitucion
+3852,Theobald
+3853,Stephenson
+3854,Sargento Cabral
+3855,Santa Teresa
+3856,Rueda
+3857,Peyrano
+3858,Miguel Torres
+3859,Melincue
+3860,Los Nogales
+3861,Pavon
+3862,Morales
+3863,Maquito
+3864,Maco
+3865,Los Cardozos
+3866,El Zanjon
+3867,El Mojon
+3868,El Dean
+3869,Guardia Escolta
+3870,Fortin Inca
+3871,Cuatro Bocas
+3872,Campo Gallo
+3873,Villa General Mitre
+3874,Malbran
+3875,Casares
+3876,Argentina
+3877,La Darsena
+3878,La Banda
+3879,La Aurora
+3880,Huyamampa
+3881,Ancajan
+3882,Urutau
+3883,Vaca Huanuna
+3884,Minerva
+3885,La Invernada
+3886,La Canada
+3887,Villa Mailin
+3888,Real Sayana
+3889,Lugones
+3890,Icano
+3891,San Pedro
+3892,Puesto De San Antonio
+3893,Los Quiroga
+3894,San Jose Del Boqueron
+3895,Pampa De Los Guanacos
+3896,Nueva Esperanza
+3897,Monte Quemado
+3898,Los Tigres
+3899,Los Pirpintos
+3900,Kilometro 30
+3901,El Crucero
+3902,Colonia San Juan
+3903,Caspi Corral
+3904,Bandera Bajada
+3905,Villa La Punta
+3906,Tapso
+3907,Isca Yacu Semaul
+3908,San Pedro
+3909,Laprida
+3910,El Rincon
+3911,El Charco
+3912,El Bobadal
+3913,El Arenal
+3914,San Pedro
+3915,Lavalle
+3916,Tomas Young
+3917,Los Juries
+3918,La Nena
+3919,Estacion Tacanitas
+3920,Libertad
+3921,Las Tinajas
+3922,Frias
+3923,Averias
+3924,Anatuya
+3925,Villa Figueroa
+3926,Aerolito
+3927,Villa Union
+3928,Villa San Martin
+3929,Yuchan
+3930,Vilelas
+3931,Suncho Corral
+3932,Matara
+3933,El Cuadrado
+3934,El Colorado
+3935,San Pedro
+3936,Pozo Hondo
+3937,Ramirez De Velazco
+3938,Santo Domingo
+3939,Isca Yacu
+3940,Lilo Viejo
+3941,Gramilla
+3942,Las Delicias
+3943,El Mojon
+3944,Villa Ojo De Agua
+3945,Sol De Julio
+3946,El 49
+3947,Weisburd
+3948,Tintina
+3949,Roversi
+3950,Quimili
+3951,Pueblo Pablo Torelo
+3952,Patay
+3953,Villa Gimenez
+3954,Termas De Rio Hondo
+3955,Hernan Mejia Miraval
+3956,Hasse
+3957,Alhuampa
+3958,Mansupa
+3959,Los Nunez
+3960,Los Miranda
+3961,La Nueva Donosa
+3962,Gramilla
+3963,El Charco
+3964,Colonia Tinco
+3965,Chauchillas
+3966,Chanar Pozo De Abajo
+3967,Sumampa Viejo
+3968,Sumampa
+3969,Estacion Robles
+3970,Brea Pozo
+3971,Rapelli
+3972,Pozo Betbeder
+3973,Nueva Esperanza
+3974,Vilmer
+3975,Ingeniero Forres
+3976,Fernandez
+3977,Colonia El Simbolar
+3978,Beltran
+3979,Selva
+3980,Palo Negro
+3981,Colonia Alpina
+3982,Vinara
+3983,Villa Turistica Del Embalse
+3984,Villa Rio Hondo
+3985,Sauzal
+3986,Rodeo De Valdez
+3987,Pozuelos
+3988,Villa Silipica
+3989,Sumamao
+3990,Simbol
+3991,Nueva Francia
+3992,Arraga
+3993,Garza
+3994,Villa Nueva
+3995,Estacion Taboada
+3996,Villa Salavina
+3997,Los Telares
+3998,Chilca Juliana
+3999,Clodomira
+4000,Chaupi Pozo
+4001,Canada Escobar
+4002,Ardiles
+4003,Antaje
+4004,Abra Grande
+4005,Bandera
+4006,Tramo 20
+4007,Tramo 16
+4008,Simbolar
+4009,Estacion La Punta
+4010,Choya
+4011,Villa Atamisqui
+4012,Medellin
+4013,Estacion Atamisqui
+4014,Santos Lugares
+4015,Sachayoj
+4016,Donadeu
+4017,Coronel Manuel L. Rico
+4018,La Firmeza
+4019,El Cabure
+4020,Yanda
+4021,Vuelta De La Barranca
+4022,Santiago Del Estero
+4023,Santa Maria
+4024,Herrera
+4025,Colonia Dora
+4026,Los Soria
+4027,Choromoro
+4028,San Pedro De Colalao
+4029,Villa De Trancas
+4030,Barrio San Jose Iii
+4031,Country Jockey Club
+4032,Barrio San Jose Iii
+4033,Diag. Norte - Luz Y Fuerza - Los Pocitos
+4034,El Cadillal
+4035,Taco Ralo
+4036,Tafi Viejo
+4037,Graneros
+4038,Lamadrid
+4039,Villa Belgrano
+4040,Juan Bautista Alberdi
+4041,La Cocha
+4042,El Paraiso
+4043,Villa Recaste
+4044,Ex Ingenio Esperanza
+4045,Ex Ingenio Lujan
+4046,Los Puestos
+4047,Manuel Garcia Fernandez
+4048,La Florida
+4049,Las Cejas
+4050,Ex Ingenio Los Ralos
+4051,El Manantial
+4052,Villa Tercera
+4053,Barrio San Felipe
+4054,Barrio Araujo
+4055,La Reduccion
+4056,Ingenio San Pablo
+4057,Lules
+4058,San Roque
+4059,San Jose De La Cocha
+4060,Concepcion
+4061,Iltico
+4062,Pueblo Independencia
+4063,Rio Seco
+4064,Barrio Casa Rosada
+4065,Campo De Herrera
+4066,Ex Ingenio Nueva Baviera
+4067,Famailla
+4068,Ingenio Fronterita
+4069,Aguilares
+4070,Ingenio Santa Barbara
+4071,Los Sarmientos
+4072,Rio Chico
+4073,Santa Ana
+4074,Villa Clodomiro Hileret
+4075,Villa Fiad - Ingenio Leales
+4076,Bella Vista
+4077,Estacion Araoz
+4078,Nueva Trinidad
+4079,Santa Cruz
+4080,Pala Pala
+4081,Rio Colorado
+4082,Santa Rosa De Leales
+4083,Barrio Lomas De Tafi
+4084,Villa De Leales
+4085,Tafi Del Valle
+4086,Barrio El Cruce
+4087,Barrio Parada 14
+4088,Barrio Mutual San Martin
+4089,Barrio U.T.A. Ii
+4090,Acheral
+4091,Villa Chicligasta
+4092,Capitan Caceres
+4093,Monteros
+4094,Villa Las Flores
+4095,Villa Mariano Moreno - El Colmenar
+4096,Santa Lucia
+4097,Sargento Moya
+4098,Soldado Maldonado
+4099,Teniente Berdina
+4100,Villa Quinteros
+4101,Pacara
+4102,Ranchillos
+4103,San Andres
+4104,Alpachiri
+4105,Alto Verde
+4106,Arcadia
+4107,Garmendia
+4108,La Ramada
+4109,Macomitas
+4110,La Trinidad
+4111,Medina
+4112,Villa Benjamin Araoz
+4113,Villa Burruyacu
+4114,Villa Padre Monti
+4115,Alderetes
+4116,El Corte
+4117,San Miguel De Tucuman
+4118,Atahona
+4119,Monteagudo
+4120,Ex Ingenio San Jose
+4121,Yerba Buena - Marcos Paz
+4122,Simoca
+4123,7 De Abril
+4124,Amaicha Del Valle
+4125,Colalao Del Valle
+4126,El Mollar
+4127,Los Gutierrez
+4128,Banda Del Rio Sali
+4129,Barrio Aeropuerto
+4130,Lastenia
+4131,Colombres
+4132,Colonia Mayo - Barrio La Milagrosa
+4133,El Bracho
+4134,Ingenio La Florida
+4135,Barrio San Jorge
+4136,El Chanar
+4137,El Naranjo
+4138,Piedrabuena
+4139,Villa Carmela
+4140,Ushuaia
+4141,Tolhuin
+4142,Rio Grande
+4143,Laguna Escondida

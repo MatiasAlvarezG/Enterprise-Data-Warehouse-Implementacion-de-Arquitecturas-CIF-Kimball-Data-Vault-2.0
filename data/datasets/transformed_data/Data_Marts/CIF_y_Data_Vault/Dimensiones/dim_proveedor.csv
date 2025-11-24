@@ -1,0 +1,15 @@
+ProveedorSk,ProveedorNk,Nombre,Tipo_Sociedad,Sociedad_Completa,Direccion,Localidad,Provincia,Pais,Partido,Municipio,MunicipioIndec,Latitud,Longitud,HashVal
+1,1,Desconocido,Desconocido,Desconocido,Bereguestein 36,Avellaneda,Buenos Aires,Argentina,Avellaneda,Avellaneda,Avellaneda,90.0,-180.0,e1bfd4ab0fc9ea5fa95686c8d875d0e4289077c420f314cd93c452ddc2a22aa7
+2,2,San Cirano,Desconocido,Desconocido,Alberti 965,Coronel Brandsen,Buenos Aires,Argentina,Brandsen,Brandsen,Coronel Brandsen,90.0,-180.0,fbb2e53eb819decde783dbebd806cf6ab7608a580e35c38b241701b8a0a12e02
+3,3,Bell S.A.,SA,Sociedad Anonima,Moreno 331,Campana,Buenos Aires,Argentina,Campana,Campana,Campana,90.0,-180.0,4be3a1e76e483d5ce3d246ae7e54f94626b762305192fbe2d94569efb5df38c2
+4,4,Rivero Insumos,Desconocido,Desconocido,Presidente Peron 3872,Lanus,Buenos Aires,Argentina,Lanus,Lanus,Valentin Alsina,90.0,-180.0,afe185ac91452700f2e42932b6cc45e7e802ba98416187a7a6eb2940b4cc5d9a
+5,5,Laprida Computacion,Desconocido,Desconocido,Avenida Pedro Pereyra 1339,Laprida,Buenos Aires,Argentina,Laprida,Laprida,Laprida,90.0,-180.0,4f0ab04e8ab3f6b4a56d489e97a34a271d10d508b0f87463b1f0989f46469400
+6,6,Importadora Mann Kloss,Desconocido,Desconocido,Lope De Vega 2102,Ciudad Autonoma De Buenos Aires,Buenos Aires,Argentina,Comuna 10,Capital Federal,Floresta,90.0,-180.0,946086fe7784f4ad672c0d94406c3d071edd2e2c6d4d8830c1d3894c5889063b
+7,7,Fletes Y Logistica,Desconocido,Desconocido,Santa Rosa 1564,Cordoba,Cordoba,Argentina,Capital,Cordoba,Cordoba,90.0,-180.0,ab0ecf689300474f68007f107bb498b300100e51dc14d66ff3a1faba36bbe884
+8,8,Desconocido,Desconocido,Desconocido,Santa Rosa 1564,Cordoba,Cordoba,Argentina,Capital,Cordoba,Cordoba,90.0,-180.0,a81dd4e0f23f5991d854910143a6c8f22e582ccf655d2f9b2563f6547d840f99
+9,9,Via Chile Containers,Desconocido,Desconocido,Juan Bautista Justo 415,Mendoza,Mendoza,Argentina,Capital,Capital,1A. Seccion,90.0,-180.0,d74bf6cc466e476d7332d1bbf69a920b8eb0ce02e7c689e384d13908e9b98154
+10,10,Full Toner,Desconocido,Desconocido,Cordoba 246,Mendoza,Mendoza,Argentina,Capital,Capital,1A. Seccion,90.0,-180.0,30195baff1c953804da61acbfeaf9d0a59748eeb4cf787bd25ac001b01ca6288
+11,11,Via Chile Containers,Desconocido,Desconocido,Vicealte O Connor 847,San Carlos De Bariloche,Rio Negro,Argentina,Bariloche,San Carlos De Bariloche,San Carlos De Bariloche,90.0,-180.0,0b6e08621db4d81217e21c30e9a60408ce8b2c14f8a8f3aa95a6243e6425cac8
+12,12,Central Rosario Srl,SRL,Sociedad De Responsabilidad Limitada,San Martin 4816,Rosario,Santa Fe,Argentina,Rosario,Desconocido,Rosario,90.0,-180.0,1fee44fb554d832458c1f33533be9c6ccd8583cf7928a5c67403f8fc02a0dfa5
+13,13,Maria Rivarola,Desconocido,Desconocido,Santiago Del Estero 1020,San Miguel De Tucuman,Tucuman,Argentina,Capital,Municipalidad De San Miguel De Tucuman,San Miguel De Tucuman,90.0,-180.0,dcccc5e1c0d00cdb7a74702967cdcc6b88a507ab4212bd4b0d51b5630dd7ac89
+14,14,Rio Full Net,Desconocido,Desconocido,Belgrano 244,Monteros,Tucuman,Argentina,Monteros,Municipalidad De Monteros,Monteros,90.0,-180.0,cf4692d7a3b9a1f99d1f17612dfcc06c8d433b320f79d5eb826d61411e041425

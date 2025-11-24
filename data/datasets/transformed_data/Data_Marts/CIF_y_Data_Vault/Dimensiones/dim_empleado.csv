@@ -1,0 +1,268 @@
+EmpleadoSk,EmpleadoNk,Nombre_y_Apellido,Apellido,Nombre,Sucursal,Numero_Sucursal,Sucursal_Completa,Sector,Cargo,Salario,Sigue_Trabajando,HashVal
+1,1968,Jeronimo Burgos,Burgos,Jeronimo,Caseros,1,Caseros 1,Administracion,Administrativo,32000.0,1,cba4f6ffd9fa3bb435ebd7beb4c76ea0dd9de83d945622839c6f720a05ac3e41
+2,1674,Estefania Villegas,Villegas,Estefania,Caseros,1,Caseros 1,Administracion,Vendedor,32000.0,1,e0b3f89575752fbf98787d520e034cd0a285a3395c2978ff44557d8a945b95c7
+3,1516,Guillermo Fernandez,Fernandez,Guillermo,Caseros,1,Caseros 1,Administracion,Vendedor,45000.0,1,37222ae7ba91f5b722faf014f7779b2ef5c41bf89857d626c61de3305215f036
+4,1330,Eliana Ramirez,Ramirez,Eliana,Caseros,1,Caseros 1,Administracion,Vendedor,32000.0,1,ad719d014bc07edaeac4562025d11f27ac5c110c1dafa3bf60f85bccf2b63471
+5,1657,Jose Carmona,Carmona,Jose,Caseros,1,Caseros 1,Administracion,Vendedor,32000.0,1,cfec7b5ca58b2811940f2677898712582f9997ba06f4f4ba20aea2e0476c49cc
+6,1573,Marcela De Santis,De Santis,Marcela,Caseros,1,Caseros 1,Administracion,Auxiliar Administrativo,15000.0,1,c18ab7c28572413f9f3585e44c33b9742966a858a958654d7153f616be054fb6
+7,1658,Daniela Franco,Franco,Daniela,Caseros,1,Caseros 1,Administracion,Vendedor,32000.0,1,db01ae40081fc8b52f6706ce2c1f7f950ce00afbf9de2561084aad0295e15c9b
+8,1078,Rafael Cortes,Cortes,Rafael,Caseros,1,Caseros 1,Diseno,Administrativo,42000.0,1,a2e22016329f72ec4ddb9b66d7f2285e46d84d4b64196371ae8b7b5bc81711e3
+9,1695,Camilo Berrio,Berrio,Camilo,Cabildo,1,Cabildo 1,Diseno,Vendedor,32000.0,1,552b232d97b53b34b8728ddfe76b107d6514e0080689cafbc264b797c09f2db1
+10,1285,Francisco Arias,Arias,Francisco,Cabildo,1,Cabildo 1,Diseno,Vendedor,32000.0,1,7cd1605677f270adb97219ecba830629fb2dcc4f5b7ca88c18ca0161f7af918a
+11,1284,Antonio Merizalde,Merizalde,Antonio,Cabildo,1,Cabildo 1,Diseno,Vendedor,32000.0,1,6189d9a692976de365428a6e41dc1104c199dff09a63dbed8afcbeb7ba5adeb6
+12,1517,Karen Restrepo,Restrepo,Karen,Cabildo,1,Cabildo 1,Diseno,Auxiliar Administrativo,15000.0,1,3575e09b3ef8a0ab34c72ec7d125958a5fa4324dd6943d46971a9e2542e31cdc
+13,8648,David Lemus,Lemus,David,Cabildo,1,Cabildo 1,Diseno,Vendedor,32000.0,1,a86873c87c35bb4df1f7b6b2fc5c7b077d1d6ffca97125393459ceac3a184172
+14,1056,Javier Santana,Santana,Javier,Cabildo,1,Cabildo 1,Comunicacion,Administrativo,56000.0,1,12727e1725bec654c65d7639fcfff8f85bb7086317f437578295401725e62b3f
+15,1977,Virginia Saldarriaga,Saldarriaga,Virginia,Cabildo,1,Cabildo 1,Comunicacion,Vendedor,42000.0,1,2f1d7f95a561e13961e7972ce2cd905da5f657ac7011c415bf14c0f6bf281318
+16,1725,Sergio Posada,Posada,Sergio,Cabildo,1,Cabildo 1,Comunicacion,Vendedor,56000.0,1,ba320ec5d359a2881bcaa5345f8f875df6ec8d20a982e33e7469963581e76b77
+17,1675,Jorge Zea,Zea,Jorge,Cabildo,1,Cabildo 1,Comunicacion,Vendedor,65000.0,1,c1b1c8b5453aa0d4ccfaa2678f782271aca73677d90db33cb15d8e41b21c4384
+18,7696,Mariana Diaz,Diaz,Mariana,Cabildo,1,Cabildo 1,Comunicacion,Vendedor,32000.0,1,6ba94646af53674d258d3a127d0ade4cd3ece95024b4ff7ea91adb16d02cec06
+19,1723,Esteban Giraldo,Giraldo,Esteban,Cabildo,1,Cabildo 1,Ventas,Auxiliar Administrativo,13500.0,1,ce02394920aada5a9a3765568e96b6152e4aaf768cdc0f85fed0798fc3d87511
+20,1076,Jorge Idarraga,Idarraga,Jorge,Moron,1,Moron 1,Ventas,Auxiliar Administrativo,12000.0,1,1c4a1f88b04af4f6d7aab6f7ab84ee713ed21971998e0415e19c2995b98af065
+21,1816,Alejandro Simanca,Simanca,Alejandro,Moron,1,Moron 1,Ventas,Auxiliar Administrativo,16000.0,1,3e525d9301a2b47479d319b63acd11077e4eee5bb783f6b4144c33309e2f8f02
+22,1154,Angelica Pulgarin,Pulgarin,Angelica,Moron,1,Moron 1,Ventas,Administrativo,41000.0,1,a4882531752749a2d139a696596f61c0d2833d283f558e68934f0395b9df0aa6
+23,1294,Brenda Aguirre,Aguirre,Brenda,Moron,1,Moron 1,Ventas,Vendedor,32000.0,1,79cddd95dbcf94d3858fa773d116e82f1bb9860e49fc7e0fc9898428a43d913b
+24,1428,Gloria Tamayo,Tamayo,Gloria,Moron,1,Moron 1,Ventas,Vendedor,32000.0,1,3e94c86bd0b78676e6ad744271327a8db9366fac5695a0fbbf9fe9094c14a893
+25,1814,Andrea Carmona,Carmona,Andrea,Moron,1,Moron 1,Ventas,Vendedor,32000.0,1,f39a2d546bad80ac9be7af15fb70a4794576a37931825a7790975bcbb50f0d12
+26,1978,Lucero Diaz,Diaz,Lucero,Moron,1,Moron 1,Ventas,Vendedor,32000.0,1,5d05bbbfa9446211cba10c8d4cf0e5bcf39da96624c244abfd9b6cb5a3ee9e73
+27,1531,Angela Alzate,Alzate,Angela,Moron,1,Moron 1,Ventas,Tecnico,28000.0,1,f0a7c704916b30752fb1fe31853f6d4233bab10b90a70e16c3cf165f5b26d331
+28,1931,Felipe Arango,Arango,Felipe,Moron,1,Moron 1,Administracion,Administrativo,25600.0,1,3916b9425a6a013f1dc8b8d2664e4977ab3deed14920fc6b24a6844888b97f84
+29,1932,Elena Garces,Garces,Elena,Moron,1,Moron 1,Administracion,Administrativo,24000.0,1,e1d3d40e40b5ce5e33707cd4dfd169cc6a65738fb9d255c869dee23c66eaa59f
+30,1291,Carmen Uribe,Uribe,Carmen,Moron,1,Moron 1,Administracion,Auxiliar Administrativo,13500.0,1,830651015db40fc649b18b3b66a4b3b8244528a34bae5ba9e9d17270efc94a2e
+31,1530,Daniel Ospina,Ospina,Daniel,Moron,1,Moron 1,Administracion,Vendedor,14600.0,1,cbfb67a3f3a2e6f2b6858355249d24a7f77b99e51f2d3e86bd68bc128711fdda
+32,1152,Alberto Pelaez,Pelaez,Alberto,Moron,1,Moron 1,Administracion,Vendedor,13500.0,1,3eac4266e74d77849ef107ca4b1511c64736a3a8cf1fad84e6d5849eac36c908
+33,1079,Elena Perez,Perez,Elena,Palermo ,1,Palermo  1,Administracion,Vendedor,13500.0,1,21e2f5d861019c5021ba3df8b18c537e77d3f1e7c0576ef6eed948fa64c1fe74
+34,1676,Sebastian Carmona,Carmona,Sebastian,Palermo ,1,Palermo  1,Administracion,Vendedor,15000.0,1,6afd1b7cb1d155cb53d8cfc31e1e053d37cfca5af2c36d6163461297eed0c284
+35,1290,Oscar Cifuentes,Cifuentes,Oscar,Palermo ,1,Palermo  1,Administracion,Vendedor,13500.0,1,d3eaf9fdf4e6fe285ebfb7f311b0022131a22e333153e240e22cfec8965b9e5b
+36,1961,Santiago Jaramillo,Jaramillo,Santiago,Palermo ,1,Palermo  1,Administracion,Vendedor,13500.0,1,05414c5a8be54e661a651baa0b924c98d49cca3158727feba4aa5046ab6fbebd
+37,4054,Luis Melano,Melano,Luis,Palermo ,1,Palermo  1,Administracion,Vendedor,13500.0,1,df557f44f2a1a20ad2e2cb02ba8249d83e6c2aabb686dac8c4ded196448995ba
+38,1368,Jose Mendez,Mendez,Jose,Palermo ,1,Palermo  1,Administracion,Vendedor,12800.0,1,ee41b4881cd71382fc79e408dbf4dc176057f34ca2034cd5c558a537d481de26
+39,1153,Tomas Ramirez,Ramirez,Tomas,Palermo ,1,Palermo  1,Administracion,Tecnico,13500.0,1,c422acde56858a322fa63a57fa274dedb08dca232ee11c79b713e9fff5966742
+40,1960,Felipe Girando,Girando,Felipe,Palermo ,1,Palermo  1,Administracion,Auxiliar Administrativo,13500.0,1,6ae219bd6a5385da623979f6ea666686b7e483bacd8c468bdd42ae24f41f7ccf
+41,1908,Patricia Diez,Diez,Patricia,Palermo ,1,Palermo  1,Administracion,Administrativo,56000.0,1,902286620455307d13d1dbcd7e43cad244477ada8411e311a0176756973245eb
+42,1011,Luisa Sierra,Sierra,Luisa,Castelar,1,Castelar 1,Administracion,Vendedor,27000.0,1,7ce4918f391027db90f7de1330de1d178ab6ed512a05bd2889463d2e4f805b0c
+43,1359,Sara Vallejo,Vallejo,Sara,Castelar,1,Castelar 1,Diseno,Vendedor,23000.0,1,6bf267d129fe16423e580fca3f9e374dc4ae3213d29eed1993545937a270a3c2
+44,1724,Alexandra Guerrero,Guerrero,Alexandra,Castelar,1,Castelar 1,Diseno,Vendedor,23000.0,1,8647b55636faf94f5f34f7619228c02d76f3bb12797d51896e2d2664ecf848ab
+45,1923,Lisa Guerra,Guerra,Lisa,Castelar,1,Castelar 1,Diseno,Vendedor,23000.0,1,d883a06934c299ef6313f40590ddb143a1968e677e659eaa56d73659cc39cd88
+46,1794,Ana Maria Rodriguez,Rodriguez,Ana Maria,Castelar,1,Castelar 1,Diseno,Vendedor,23000.0,1,266309e20badf4753c5735d851d2728ad31a92b1a4614d665b3c6d6e8a1b3e2b
+47,1558,Sofia Marulanda,Marulanda,Sofia,Castelar,1,Castelar 1,Diseno,Vendedor,23000.0,1,98517d6b6f9d18af101d172148e3ffa5da5b6c79f21120ca90828265b9fc2676
+48,1949,Paula Palacio,Palacio,Paula,Castelar,1,Castelar 1,Diseno,Vendedor,41000.0,1,dc6be2de471d326e84bff37126cf17b108dcfa352ed2f112bfe723090ce90da5
+49,1311,Jesus Bermudez,Bermudez,Jesus,Castelar,1,Castelar 1,Diseno,Vendedor,38000.0,1,3696196b025fc4cd2280e3d000818947d14bf8e5173c7b0bfa1b6a0981545373
+50,1906,Roberta Toledo,Toledo,Roberta,Castelar,1,Castelar 1,Diseno,Auxiliar Administrativo,13500.0,1,10bed64ecbbfb49b5f8b90468951c4c835e09d56903a01fbdc637c421356766f
+51,1656,Tatiana Arango,Arango,Tatiana,Castelar,1,Castelar 1,Diseno,Administrativo,25000.0,1,74cbf31bad7dd41a7484157f3787ae91b7c4354611c039a72106f26846d4e795
+52,1907,Melina Acevedo,Acevedo,Melina,Castelar,1,Castelar 1,Diseno,Administrativo,26000.0,1,097a24934574b428bf48a5341463b0e917662a2b298659ac4c84b9f3c3babe52
+53,6103,Cristina Cock,Cock,Cristina,Palermo ,2,Palermo  2,Diseno,Administrativo,29600.0,1,caf403a17d605be1997e6221453bb03c44415010acdbb9750a380fcf446219b2
+54,1301,Manuela Casadiegos,Casadiegos,Manuela,Palermo ,2,Palermo  2,Diseno,Auxiliar Administrativo,13500.0,1,24dbc9c79e3722b5a2d193f28558808779cb20670697d5728ba8a34940bbe220
+55,1292,Isabel Salamanca,Salamanca,Isabel,Palermo ,2,Palermo  2,Diseno,Administrativo,43500.0,1,a0d23a8d0054a14c9f1324f57bc5ad778cec0eb1d12787d20b1cc59cdc41d998
+56,1167,Juan Arango,Arango,Juan,Palermo ,2,Palermo  2,Diseno,Administrativo,56000.0,1,8f9f7516ea77ee31e6d74d88cdc1faf0bb3b12b1670d9a309464fd4007f83f5c
+57,1950,Luisa Granda,Granda,Luisa,Palermo ,2,Palermo  2,Diseno,Vendedor,49000.0,1,34a732e9d16cd67cb378fe01c492b1c4c475665c58b2b2c30a37cb5ea17d935a
+58,1792,Monica Arango,Arango,Monica,Palermo ,2,Palermo  2,Diseno,Tecnico,20000.0,1,018d5e1b6aa70c7113895b06fc564209d59a605923339c34a31add5fe9d5d473
+59,5797,Federico Arroyave,Arroyave,Federico,Palermo ,2,Palermo  2,Diseno,Tecnico,13000.0,1,26e0372e6df7f93eb1b7477eae8891c2b2951618c196017fb327421b341427db
+60,1067,Dalia Lemos,Lemos,Dalia,Palermo ,2,Palermo  2,Diseno,Tecnico,11000.0,1,65518ae3fc85dd5603ef63b4ef68af16e9fbdd054b9b93e09f1d3a15e6bef79d
+61,1976,Ana Jaramillo,Jaramillo,Ana,Palermo ,2,Palermo  2,Ventas,Auxiliar Administrativo,13500.0,1,3d4eb6bf03f1386ad5a8fec704d85a645bdd91fe19f9e7a5313c050b714a858d
+62,1168,Maria Lema,Lema,Maria,Palermo ,2,Palermo  2,Ventas,Auxiliar Administrativo,13500.0,1,1f1831854c3be2c138160237d1d841e0ca314a68f3c12400dec22dd7dd52b799
+63,1815,Diana Caro,Caro,Diana,Palermo ,2,Palermo  2,Ventas,Administrativo,56000.0,1,ca724742603c36f60539328bcd52bc98dd2bd4d280a26b109390bb5e692b4638
+64,1068,Amalia Vergara,Vergara,Amalia,Palermo ,2,Palermo  2,Ventas,Vendedor,32000.0,1,d1788692d8f7ec53378433432c65c07967393e966537f7eb777403cdab33fe3a
+65,1012,Julian Duque,Duque,Julian,Palermo ,2,Palermo  2,Ventas,Vendedor,24000.0,1,d2a9b614e21ee0b92bc4f2699f0ffe106270ae4168706a7265a0faf12db54bb9
+66,6638,Maritza Munoz,Munoz,Maritza,Corrientes,1,Corrientes 1,Ventas,Vendedor,32000.0,1,91f92642422775cbaa8b6022f46ad751331cd4ca76880295d7e38dd7b3214b38
+67,1556,Andres Pelaez,Pelaez,Andres,Corrientes,1,Corrientes 1,Ventas,Vendedor,32000.0,1,f2a14aa433fe4cbe883ca576e0d24055a80ebb96581aa322dd7cb9ccbc526782
+68,1933,Miguel Sanchez,Sanchez,Miguel,Corrientes,1,Corrientes 1,Ventas,Vendedor,32000.0,1,520b99557221647f7a4fe88b432f27a85c05b6afc19f4a021e8e954f22d53ba2
+69,1333,Carolina Cano,Cano,Carolina,Corrientes,1,Corrientes 1,Ventas,Vendedor,32000.0,1,599f546cdd5eeca334803f3afdc959789bdcfe58ff83030cbdb01da9a04fb6d5
+70,1510,Jessica Marquez,Marquez,Jessica,Corrientes,1,Corrientes 1,Ventas,Vendedor,48000.0,1,ed2533ec2cb87fcfe00f9fdbabcfb95e400ca9e362e695429c5828237715f612
+71,1574,Samuel Rico,Rico,Samuel,Corrientes,1,Corrientes 1,Ventas,Vendedor,32000.0,1,33f45860b50c1ee88d2f45990255037be2eff99c3c4f26eb20a4996687a4c0d4
+72,1360,Gustavo Mendez,Mendez,Gustavo,Corrientes,1,Corrientes 1,Ventas,Vendedor,40000.0,1,56e17ec00bf264d07aa4be8e625cea42badffb98cfbee914f8830ebc76132de0
+73,1293,Karina Jimenez,Jimenez,Karina,Corrientes,1,Corrientes 1,Ventas,Tecnico,17000.0,1,4c1f6bec15943df1762678e6c0e6f3b38da7e9ee1b4e7543a238847f87030895
+74,1329,Julieth Osorio,Osorio,Julieth,Almagro,1,Almagro 1,Ventas,Vendedor,35000.0,1,8c975b13b7c33e93268183120fbf659f39adb6cdc467c397c551796fd4ef51df
+75,1572,Lina Villamizar,Villamizar,Lina,Almagro,1,Almagro 1,Ventas,Vendedor,36000.0,1,f8aff33bd5257bb881c178b8136eae7d47be5508061638cf7fc539775c352de5
+76,1300,Carlos Gomez,Gomez,Carlos,Almagro,1,Almagro 1,Ventas,Administrativo,23000.0,1,4b27a603fd159c07c69d1c86b0301a08f6abfc3d75ebe3513a676b703f942ed0
+77,1557,Simon Gracia,Gracia,Simon,Almagro,1,Almagro 1,Ventas,Auxiliar Administrativo,13900.0,1,2774accbcfe80ffdfa63e6d9fae557b66aed2a5edc79f46f577d075dc282e426
+78,1169,Monica Castro,Castro,Monica,Almagro,1,Almagro 1,Ventas,Administrativo,57000.0,1,70231397de103ff7807dfac3c4441a6f87e1ebc40be47a9ca352472b9c4fc23b
+79,1758,Melisa Uribe,Uribe,Melisa,Almagro,1,Almagro 1,Ventas,Tecnico,19000.0,1,b2a5ea2401ec7c0909c4f84ddee5adae76fd15a088e7976c6fb79f12e522cf47
+80,1310,Alejandra Florez,Florez,Alejandra,Almagro,1,Almagro 1,Ventas,Tecnico,13500.0,1,8a1a259dbe8478b3c8f2103a9dfce6f8134ce86fe2176c0f1cecab534a48786d
+81,1041,Amalia Gutierrez,Gutierrez,Amalia,Almagro,1,Almagro 1,Ventas,Vendedor,49000.0,1,e1116e9bf08833e55c3a208fbfec12a84bb4052ade9f14770546eb1f007c0204
+82,1361,Raquel Medina,Medina,Raquel,Caballito,1,Caballito 1,Ventas,Vendedor,29400.0,1,eddacc065f00b7d5b9067a34e68b799f93385a1ddd9b70d1af9ae6e09bc519ca
+83,1793,Gonzalo Betancur,Betancur,Gonzalo,Caballito,1,Caballito 1,Administracion,Vendedor,13500.0,1,6a95f08849475f5ec86eabd4664280d7964f626f88ad244bddd53001b33d3a66
+84,7892,Isabella Marquez,Marquez,Isabella,Caballito,1,Caballito 1,Administracion,Administrativo,56000.0,1,a9df8954832f87432cd0e15238790c3db12686a2d9d22532f5842e4514089186
+85,1969,Karla Molina,Molina,Karla,Caballito,1,Caballito 1,Administracion,Auxiliar Tecnico,9800.0,1,57a9b8f6b1cba0b04baa88519fdf46496a365355c899d8116e50fda2d6164105
+86,1962,Hilda Rodriguez,Rodriguez,Hilda,Caballito,1,Caballito 1,Administracion,Vendedor,29000.0,1,3cdc1b6df4d1fd1dbf0cc342571fb5974b9aad693aad49e9e47553fd4c0b1183
+87,1967,Victoria Hincapie,Hincapie,Victoria,Caballito,1,Caballito 1,Administracion,Vendedor,46000.0,1,e69aef830dd40315f256797e6f2e8fc6a20946617b9db24bea82d3611a6c9eb5
+88,1426,Pablo Rojas,Rojas,Pablo,Caballito,1,Caballito 1,Administracion,Vendedor,56000.0,1,278aa11b1c12fa0a09a4f7d9c389f35c48fdffbb07a7a95300d56b41e59917a1
+89,1509,Pamela Serna,Serna,Pamela,Caballito,1,Caballito 1,Ventas,Auxiliar Administrativo,13500.0,1,b46da0d062539c4470a73ce7dc0002e2015a66fc3b38849963a166ea9720fea6
+90,1673,Stepania Zapata,Zapata,Stepania,San Justo,1,San Justo 1,Ventas,Vendedor,13500.0,1,d70c8f07c50864f1d6865117764698458f63fe8848622bdb56e4ef53249a06cd
+91,1352,Manuel Toro,Toro,Manuel,San Justo,1,San Justo 1,Ventas,Vendedor,19800.0,1,34920ef98913d4cdf9868607af253a9e57f667c353ec2bd29652fe4458f0f237
+92,1922,Barbara Henao,Henao,Barbara,San Justo,1,San Justo 1,Ventas,Vendedor,21000.0,1,c00df02bae6d76e90ee3e78338af194634a9b391068aabbea6fee81fdda94128
+93,1518,Leonardo Vasquez,Vasquez,Leonardo,San Justo,1,San Justo 1,Ventas,Vendedor,26000.0,1,0dae400afe578eb7cc84e24e39a51b88a3aa07438fe2a0b37b60a7092a4c0f39
+94,1331,Juliana Castrillon,Castrillon,Juliana,San Justo,1,San Justo 1,Ventas,Vendedor,31000.0,1,52acd6473ba3ac8506bffb5058ade39ba07140b8ce7af085d09a7c74ddccfd03
+95,1303,Dinara Lopez,Lopez,Dinara,San Justo,1,San Justo 1,Ventas,Administrativo,56000.0,1,49f2d5245ca42f90632f4e4cf0e1f862ab776c8af5989aecf928f46441173a0a
+96,1302,Elisa Mota,Mota,Elisa,San Justo,1,San Justo 1,Ventas,Vendedor,38000.0,1,f91d20d3fd80a3bea2e18289614649f21f7c0a8cbf570c4fcf7cb3e3bcb3737e
+97,1334,Alicia Perez,Perez,Alicia,San Justo,1,San Justo 1,Ventas,Auxiliar Administrativo,13500.0,1,9223fb59c29beccd960f24abf76dce52394a35b463f8f38ef51ddb5cf002b295
+98,1975,Carlos Posada,Posada,Carlos,Flores,1,Flores 1,Derecho,Vendedor,32000.0,1,2f3cebe6c6c85b1f09fb9d5df8a8845f8bc8257669180fcfed643571ad4e6903
+99,1759,Mauricio Arango,Arango,Mauricio,Flores,1,Flores 1,Derecho,Vendedor,47000.0,1,0177b3d929a23f485fb58b91b92a9049ea5673ef1f53b9dd9a3b0ac206b38d0a
+100,1055,Adriana Hoyos,Hoyos,Adriana,Flores,1,Flores 1,Derecho,Vendedor,32000.0,1,d2600f92f5a416b5643e3b7c25d5c6848af03bedc20183af50fad41b76d489cf
+101,1054,Miguel Suarez,Suarez,Miguel,Flores,1,Flores 1,Derecho,Vendedor,41000.0,1,e3d05d2961aa560d86ad19d0aea4d91c0de56cb334c973ca169269049ec2c7cd
+102,1075,Natalia Aristizabal,Aristizabal,Natalia,Flores,1,Flores 1,Derecho,Vendedor,32000.0,1,0a2f3b890fc1f7845bc7eef6bdc8fe7a7135057fc48e5c6e5ce0ed6c43b5bcd8
+103,1966,Camila Dominguez,Dominguez,Camila,Flores,1,Flores 1,Derecho,Vendedor,39000.0,1,01baf6cb2791f68c981e1870235386218d1776af9723bac0477ae2bd3f54eebc
+104,1354,Susana Ruiz,Ruiz,Susana,Flores,1,Flores 1,Derecho,Administrativo,32000.0,1,ddfc7237accaa87ac78793fa1f73877023fd7148f5e68c6257e6563a765bb4b7
+105,1696,Cathy Higuita,Higuita,Cathy,Flores,1,Flores 1,Derecho,Vendedor,32000.0,1,1ce5308084681e05839b7ee59323b47cad0e2b497a96992cfe8ebd20e9940bc3
+106,1299,Catalina Osorio,Osorio,Catalina,Flores,1,Flores 1,Derecho,Vendedor,32000.0,1,ecb45fe1ebbdafc8cfbd6a45e98071ed73710c15ce45456a6c2c713ca887d465
+107,1529,Mariana Gomez,Gomez,Mariana,Flores,1,Flores 1,Publicidad,Vendedor,32000.0,1,f421b18afe063d7a33ad4d395063ca03473bb83e9905325ed3311e3ad7db2da4
+108,1080,Jacobo Bustos,Bustos,Jacobo,Flores,1,Flores 1,Publicidad,Vendedor,37000.0,1,881f4a1451c1940785a6ab7304ffd5faa3665e8a56ae93d8c2adebe79c3505fc
+109,1353,Gabriel Rodas,Rodas,Gabriel,Flores,1,Flores 1,Publicidad,Vendedor,36000.0,1,1d818dc86818840a817ba3b7e1513f6b3733479c7704fb166d7193bbb2970886
+110,1369,Sandra Cano,Cano,Sandra,Flores,1,Flores 1,Publicidad,Administrativo,42000.0,1,8230e436c4160ef6a857b9aaada003336a6278a7d570390ebd354590d6e22b88
+111,1370,Evelyn Diaz,Diaz,Evelyn,Alberdi,1,Alberdi 1,Publicidad,Vendedor,36000.0,1,bc1501e6cdfe3dc731754dde1221da0ba70e9468936435a76dd0b78aafb6a9eb
+112,1677,Juan Hernandez,Hernandez,Juan,Alberdi,1,Alberdi 1,Publicidad,Vendedor,37000.0,1,25666aa458cf9f52c509d094892ffb8e50c686cd27008f1ecf9f326f1ff613d0
+113,1427,David Jaramillo,Jaramillo,David,Alberdi,1,Alberdi 1,Publicidad,Vendedor,34000.0,1,17d273677826ae8578e77b4f5ebc81e9d27a9f17babb927c7e71012a96646f5f
+114,2806,Jeronimo Duque,Duque,Jeronimo,Alberdi,1,Alberdi 1,Administracion,Administrativo,32000.0,1,2060c4af375e67f2547b9c9c3ab76639eeb9bd363bfe3f2e7b16da34dce79475
+115,2731,Estefania Munoz,Munoz,Estefania,Alberdi,1,Alberdi 1,Administracion,Vendedor,32000.0,1,7aa0128d12b2cfad49cbcff449e0e5102ea535e95b4c4769aa7b6cd2625665e2
+116,2024,Guillermo Pelaez,Pelaez,Guillermo,Alberdi,1,Alberdi 1,Administracion,Vendedor,45000.0,1,bc1318ba8318771c163c7fdb0a8f57e4ce33dbee4cc08fd09e7b87961aaad81c
+117,2630,Eliana Sanchez,Sanchez,Eliana,Alberdi,1,Alberdi 1,Administracion,Vendedor,32000.0,1,a0bd3eb29d9d45dcf8392023516c5e1be171315df64c7773125a2d0f85a72059
+118,2486,Jose Cano,Cano,Jose,Deposito,1,Deposito 1,Administracion,Vendedor,32000.0,1,2e1ba223fb876c110a76889511603b99ada71afbebadcecd89babd05b0735328
+119,2988,Marcela Marquez,Marquez,Marcela,Deposito,1,Deposito 1,Administracion,Auxiliar Administrativo,15000.0,1,037a196d89acf72f840f2e3165ed4b3266e750a6d4e9ce223e28b58a91573111
+120,2768,Daniela Rico,Rico,Daniela,Deposito,1,Deposito 1,Administracion,Vendedor,32000.0,1,37188cf1afce3363711398f791912fc3a8e980db65f7c2ee7f5f8de31b77a62f
+121,2212,Rafael Mendez,Mendez,Rafael,Deposito,1,Deposito 1,Diseno,Administrativo,42000.0,1,9b48d6f33746b260bef0326aa59836ea5444da3476d0a1a0c92f8847e7358f36
+122,2075,Camilo Jimenez,Jimenez,Camilo,Deposito,1,Deposito 1,Diseno,Vendedor,32000.0,1,4199faf363ac6925b64431dd0f8b94c8c34296196beafe919b36b5dcb5639844
+123,2779,Francisco Osorio,Osorio,Francisco,Velez,1,Velez 1,Diseno,Vendedor,32000.0,1,0608ffa6a1958081dcdd452c5c74de286e5ca6ee0f46e62449a9c500c4097d4e
+124,2468,Antonio Zerra,Zerra,Antonio,Velez,1,Velez 1,Diseno,Vendedor,32000.0,1,43f7638e2cdf216724c4ce938dd3cf043ea38deb4e55f3e9871714def4bed329
+125,2762,Karen Gomez,Gomez,Karen,Velez,1,Velez 1,Diseno,Auxiliar Administrativo,15000.0,1,8110dd0afdb3aae62c24c16d5e5d2555c98a3159ce398f7566166cf3cc1b5eae
+126,2351,David Gracia,Gracia,David,Velez,1,Velez 1,Diseno,Vendedor,32000.0,1,4f8d849ef354e1ba8b8716ec05cfb2e65975a7f03fe07446e39bd67ec56891a0
+127,2557,Javier Castro,Castro,Javier,Velez,1,Velez 1,Comunicacion,Administrativo,56000.0,1,a60d3fb84340a96b10ee527297bae01982c88668507d018f2f282577b1d505a8
+128,2508,Santiago Peppe,Peppe,Santiago,Velez,1,Velez 1,Comunicacion,Vendedor,42000.0,1,62cc198f11fa8438b1d75d127075dd37c98ef6f57382c2924530cdbe64e55d8b
+129,2411,Luis Hoyos,Hoyos,Luis,Velez,1,Velez 1,Comunicacion,Vendedor,56000.0,1,b89d80d84304968361bdc274324d01fdc2717555501a788130c007fb4603ff4f
+130,2120,Jose Suarez,Suarez,Jose,Velez,1,Velez 1,Comunicacion,Vendedor,65000.0,1,a69180df30d5465d73c3ad044fb36fbe2e3c8e2f48f12af1dffefffe9264f9c1
+131,2157,Tomas Arias,Arias,Tomas,Velez,1,Velez 1,Comunicacion,Vendedor,32000.0,1,fa3ff658ee3232bf9df30e336c32e57e2cfe506e7a78d35789d72867de506fea
+132,2580,Felipe Dominguez,Dominguez,Felipe,Vicente Lopez,1,Vicente Lopez 1,Ventas,Auxiliar Administrativo,13500.0,1,a8cbd39164668a2c05aa7e402c696d3bf67b72e15bc4360d3579baee02610aac
+133,2097,Patricia Ruiz,Ruiz,Patricia,Vicente Lopez,1,Vicente Lopez 1,Ventas,Auxiliar Administrativo,12000.0,1,bc458c31e028a969c52a60527988906e4c539d88366c5b964b62ec46daf3925e
+134,2243,Luisa Pailos,Pailos,Luisa,Vicente Lopez,1,Vicente Lopez 1,Ventas,Auxiliar Administrativo,16000.0,1,3ce071e880507105cd8609eaf5d2cb49fa6835519237b359cf5b6d24b5b5966a
+135,2467,Sara Osorio,Osorio,Sara,Vicente Lopez,1,Vicente Lopez 1,Ventas,Administrativo,41000.0,1,a2ab7f4e81b94e91b5639d27f62d59ec01634b88a3b7ed43981fea08bf4ed9c8
+136,2063,Alejandra Gomez,Gomez,Alejandra,Vicente Lopez,1,Vicente Lopez 1,Ventas,Vendedor,32000.0,1,dee5701fb75f66b55d2562b53a947d01fe5cae4915e7ec9d5629aed3bcc11879
+137,2059,Lisa Bustos,Bustos,Lisa,Vicente Lopez,1,Vicente Lopez 1,Ventas,Vendedor,32000.0,1,00a10748bc20baa6b3bd3fb6e689e9399eedb8f620703334fde87f44fa66812d
+138,2784,Ana Maria Rodas,Rodas,Ana Maria,Vicente Lopez,1,Vicente Lopez 1,Ventas,Vendedor,32000.0,1,3b7f9882db7654e7e2fa1d995988bc01dfdcf94501fff166642cd84aa1ce814a
+139,2532,Sofia Cano,Cano,Sofia,Vicente Lopez,1,Vicente Lopez 1,Ventas,Vendedor,32000.0,1,badd271f910a2f3c7ea6f7587d751111502433825d7dde1372afbc7895689202
+140,2337,Paula Diaz,Diaz,Paula,Vicente Lopez,1,Vicente Lopez 1,Ventas,Tecnico,28000.0,1,4fa51847b1c5202f13bb91c564812e1f0598d439390a917c636733909825c3e0
+141,2191,Jesus Hernandez,Hernandez,Jesus,Vicente Lopez,1,Vicente Lopez 1,Administracion,Administrativo,25600.0,1,c3528f764a8e60197e972c255d73725a7065399cec28228fe75d1d6bb42f7b7a
+142,2869,Hernan Jaramillo,Jaramillo,Hernan,San Isidro,1,San Isidro 1,Administracion,Administrativo,24000.0,1,e48f426edd32ba83c18b25bf027dab563b9c7b396fcf46db904e16e6885262c5
+143,2896,Carmen Vasquez,Vasquez,Carmen,San Isidro,1,San Isidro 1,Administracion,Auxiliar Administrativo,13500.0,1,fe09830806e08866d8b4207b45b08e5a1104f884fa01321f1d9a807de51704f5
+144,2427,Daniel Castrillon,Castrillon,Daniel,San Isidro,1,San Isidro 1,Administracion,Vendedor,14600.0,1,b9cf08b6d0320e7776565e34fdda77d207fb312bbc209af5cd3f4998d9a93dd5
+145,2786,Alberto Lopez,Lopez,Alberto,San Isidro,1,San Isidro 1,Administracion,Vendedor,13500.0,1,aa8b6ee200ed3145c584e008d6eff6cde5dec6888d9f45680d38b95e119cfcec
+146,2614,Elena Mota,Mota,Elena,San Isidro,1,San Isidro 1,Administracion,Vendedor,13500.0,1,85c2ffa1eca5bf13216d799ae3ec32c00980e9daffa484934d9223c79aab4752
+147,2599,Sebastian Perez,Perez,Sebastian,San Isidro,1,San Isidro 1,Administracion,Vendedor,15000.0,1,980ce4a5812f2c3bd894ea18b874f2f6690df11c96405ddee47e4a8e8e803924
+148,2589,Oscar Posada,Posada,Oscar,San Isidro,1,San Isidro 1,Administracion,Vendedor,13500.0,1,3a7bea361a24ff6642e595f9e38378bdd0d1d472fc2890f9c3724915741a43f6
+149,3917,Julian Burgos,Burgos,Julian,Lanus,1,Lanus 1,Administracion,Vendedor,13500.0,1,ddb26893bad2133e37cc49c92a51eb3e8a631fd11f6a5dacc6de7503af72e68f
+150,3172,Marisa Villegas,Villegas,Marisa,Lanus,1,Lanus 1,Administracion,Vendedor,13500.0,1,9cddf43d17397c04215d341a158ff2fb47e6e5b8b7ae192d6f17e5721f703352
+151,3607,Andres Fernandez,Fernandez,Andres,Lanus,1,Lanus 1,Administracion,Vendedor,12800.0,1,0e700715cb05707d1351ed96414d3aa8f90dd7fbcf8c4114e563f34e0ab552fa
+152,3728,Miguel Ramirez,Ramirez,Miguel,Lanus,1,Lanus 1,Administracion,Tecnico,13500.0,1,6c999b3c39f345e63ab2d85ebd11b4cc680b356ad8de8681c0b57236c0cfc6d6
+153,3619,Carolina Carmona,Carmona,Carolina,Lanus,1,Lanus 1,Administracion,Auxiliar Administrativo,13500.0,1,339c5c9017420d750913e09c30bda6e580b120615e300476da5ab8d2867c526a
+154,3681,Jessica De Santis,De Santis,Jessica,Lanus,1,Lanus 1,Administracion,Administrativo,56000.0,1,b45479d9a8ced96215462fb1c9a4ba0e93a7fb423a45d4a1fe935d5a182fcbe8
+155,3111,Samuel Franco,Franco,Samuel,Lanus,1,Lanus 1,Administracion,Vendedor,27000.0,1,ad1d525c052888e8d4ee71c61439be7165c54e5f79adab0d8b8372f6f415e253
+156,3558,Gustavo Cortes,Cortes,Gustavo,Lanus,1,Lanus 1,Diseno,Vendedor,23000.0,1,1a12e72395739326f43235a20301b01d39681bb75177591f313e014b002eb6d1
+157,3167,Karina Berrio,Berrio,Karina,Lanus,1,Lanus 1,Diseno,Vendedor,23000.0,1,434a60a67de84d326558aec7ca96c25bbb80620e9abfcff3b30c5d21374da3f2
+158,3712,Julieta Arias,Arias,Julieta,Avellaneda,1,Avellaneda 1,Diseno,Vendedor,23000.0,1,74a5ddabd9dfb8bec74d1b83685922f4ab88be1bc2a9cc44d495de2fcdad492a
+159,3502,Lina Merizalde,Merizalde,Lina,Avellaneda,1,Avellaneda 1,Diseno,Vendedor,23000.0,1,800549b6c1c8a247a06bf31cb98694a61be3ffb2eeb2a3d967f443f08b416226
+160,3481,Carlos Restrepo,Restrepo,Carlos,Avellaneda,1,Avellaneda 1,Diseno,Vendedor,23000.0,1,050d2e1baaf61e2ff475bb24aeb4972a812a2a0857e020e17c3b4132017c8753
+161,3664,Simon Lemus,Lemus,Simon,Avellaneda,1,Avellaneda 1,Diseno,Vendedor,41000.0,1,4a406f9b0c7ea34ba25f8fbe5ca0985ec3bcedc24211c5a1a404820b216665e7
+162,3859,Monica Santana,Santana,Monica,Avellaneda,1,Avellaneda 1,Diseno,Vendedor,38000.0,1,efa7f05603b5f997258385f6f6f0812395ba381ece0ccfe2d59feb99e2651a5c
+163,3421,Melisa Saldarriaga,Saldarriaga,Melisa,Avellaneda,1,Avellaneda 1,Diseno,Auxiliar Administrativo,13500.0,1,c372cc9fdd090900c85022e9fc6b68f4bc0a2b677e87e41414dff5d2206e69d9
+164,3850,Alejandra Posada,Posada,Alejandra,Avellaneda,1,Avellaneda 1,Diseno,Administrativo,25000.0,1,e170ffa552f18f05d296d2508b8dc8714beed20bfa7889baefc0aab12bab549e
+165,3365,Amalia Zea,Zea,Amalia,Quilmes,1,Quilmes 1,Diseno,Administrativo,26000.0,1,072766e8bde84ec5af2e8649e3d20c882250d2a53bfa113258fad6ec3a80b770
+166,3685,Raquel Diaz,Diaz,Raquel,Quilmes,1,Quilmes 1,Diseno,Administrativo,29600.0,1,e65719406a195de815e66b44bc35cfdfcfe21ce8daa6ce7b04e75d8c708fa31a
+167,3390,Gonzalo Giraldo,Giraldo,Gonzalo,Quilmes,1,Quilmes 1,Diseno,Auxiliar Administrativo,13500.0,1,f453dce7dedac073c6253fa8aaf2f70263b7987ed579e9167d231f10482e8cde
+168,5456,Santiago Idarraga,Idarraga,Santiago,Quilmes,1,Quilmes 1,Diseno,Administrativo,43500.0,1,47aac7ec5d303b6c4dbc95eb4e841f1518ed2d9b8129274daca30e54d8caeb86
+169,3195,Isabella Simanca,Simanca,Isabella,Quilmes,1,Quilmes 1,Diseno,Administrativo,56000.0,1,91f31f074828a757bedf8805b0ee39ce159330b8c12823fe5afedb1ca2cf3a47
+170,3250,Carla Pulgarin,Pulgarin,Carla,Quilmes,1,Quilmes 1,Diseno,Vendedor,49000.0,1,27f1e1497847bf64eb2bec47a59eb074924ac8a025b7d3625674aa47ab163d70
+171,3496,Hilda Aguirre,Aguirre,Hilda,Quilmes,1,Quilmes 1,Diseno,Tecnico,20000.0,1,2023fe1555253b559e4eb6cc234488e22133aeb4d462d2858470e5c6d4f68cc9
+172,3141,Victoria Tamayo,Tamayo,Victoria,La Plata,1,La Plata 1,Diseno,Tecnico,13000.0,1,cd35221a918b5172037281b7aef77d6d0c8fdd8848dbc952b08ea8f3c4caea5f
+173,3663,Pablo Carmona,Carmona,Pablo,La Plata,1,La Plata 1,Diseno,Tecnico,11000.0,1,64da026ce1a6e821c0f3b41f72dc8e5707dc5f17845ae3050f0c59984a0d0873
+174,3485,Pamela Diaz,Diaz,Pamela,La Plata,1,La Plata 1,Ventas,Auxiliar Administrativo,13500.0,1,ea3cfea2c92e3a7e0cccf8d3da2ce8228ebe39d574becab3f11616c71618840b
+175,3874,Estafania Alzate,Alzate,Estafania,La Plata,1,La Plata 1,Ventas,Auxiliar Administrativo,13500.0,1,4c56cfac690b6e9e1ed8958421be2ce9fd94f3b17cef76168c31f7b380880c12
+176,3800,Manuel Arango,Arango,Manuel,La Plata,1,La Plata 1,Ventas,Administrativo,56000.0,1,184fdce80386c5a29af609ffb9102b96f48134384d6f59cc56a30bccdc8aa23d
+177,3752,Leonardo Uribe,Uribe,Leonardo,La Plata,1,La Plata 1,Ventas,Vendedor,24000.0,1,8b6c6aa1903c4f622f7993d3225bd9527cd7ef90733bbbb86d6d24ec6c35f843
+178,3082,Juliana Ospina,Ospina,Juliana,La Plata,1,La Plata 1,Ventas,Vendedor,32000.0,1,b205f0ce3fb179272a14c7cc4aa2e226a15c39c059a2ae0614b81f6fed375bbc
+179,3186,Diana Pelaez,Pelaez,Diana,La Plata,1,La Plata 1,Ventas,Vendedor,32000.0,1,e6a70d2f83d3a9a03ecfab5f614044e479e6f67bc9876cba5e1af811ac90604d
+180,3300,Elisa Perez,Perez,Elisa,Mdq,1,Mdq 1,Ventas,Vendedor,32000.0,1,7470f062012ff13c55bd834286a20e5dccf5e0acf1297908fdbeb9ddf717cd74
+181,3363,Alicia Carmona,Carmona,Alicia,Mdq,1,Mdq 1,Ventas,Vendedor,32000.0,1,d9394f1a596ecd8bd47a17db47672830e022bb3e5a370d63969a6e10f0e45c4c
+182,3099,Carlos Cifuentes,Cifuentes,Carlos,Mdq,1,Mdq 1,Ventas,Vendedor,48000.0,1,54a8c6d9ac01a18af151c622d43e9fd22affac84b865ec8442ab47257db9ae4c
+183,3303,Mauricio Jaramillo,Jaramillo,Mauricio,Mdq,1,Mdq 1,Ventas,Vendedor,32000.0,1,2764d4e0e18e09d5c013fee9ed9b1741d9fa1ee8d836c41fd5b1dbfd26c689a7
+184,3339,Adriana Melano,Melano,Adriana,Mdq,1,Mdq 1,Ventas,Vendedor,40000.0,1,746a9e40441f4a265524bc0312c36e184f6c1c14e4a474602a68814029eb0918
+185,3849,Miguel Mendez,Mendez,Miguel,Mdq,1,Mdq 1,Ventas,Tecnico,17000.0,1,10ba71379db115c03bcacea32a473cb7132055955d9e3fd2919f5b5442657cf9
+186,3766,Natalia Ramirez,Ramirez,Natalia,Mdq,1,Mdq 1,Ventas,Vendedor,35000.0,1,959060ebab3bbde5316d0272af0bb7b28f666a15a2f38a6b956c8396bfc54a92
+187,3576,Camila Girando,Girando,Camila,Mdq,2,Mdq 2,Ventas,Vendedor,36000.0,1,d5bd3bdae5d039ce6e3d1f7cefa866bf4f2fcfed35fad8b04f3e181d7c7bdd82
+188,3430,Susana Diez,Diez,Susana,Mdq,2,Mdq 2,Ventas,Administrativo,23000.0,1,dfb62a4b73f7baee8b62a7d61aa5a8988a28ee1bda0b7a57a9441fbf65af494b
+189,3071,Cathy Sierra,Sierra,Cathy,Mdq,2,Mdq 2,Ventas,Auxiliar Administrativo,13900.0,1,bcaa14249cdf69b0211dd91197dcf74558eb825319e1c5777213718da12d6a7c
+190,3842,Catalina Vallejo,Vallejo,Catalina,Mdq,2,Mdq 2,Ventas,Administrativo,57000.0,1,b177e868d53b1e46982f6023306adfba1e2ee5efc6f6df0e8881badf0d69f66b
+191,3979,Mariana Guerrero,Guerrero,Mariana,Mdq,2,Mdq 2,Ventas,Tecnico,19000.0,1,0706fa2926727f70af147f81162ebf35e6e7c80aef20ec49a7d78f3c790988fc
+192,3622,Jacobo Guerra,Guerra,Jacobo,Mdq,2,Mdq 2,Ventas,Tecnico,13500.0,1,bd38775ff2e2794fb8565eea18f4b8be3d5c20d47ee5461e87eb1f1df5840eef
+193,3643,Gabriel Rodriguez,Rodriguez,Gabriel,Mdq,2,Mdq 2,Ventas,Vendedor,49000.0,1,f33b5782593f8eaccc5e7ced98b4d2c08477d5032dbe1abca6a35466c8111b7a
+194,3876,Sandra Marulanda,Marulanda,Sandra,Rosario,1,Rosario 1,Ventas,Vendedor,29400.0,1,12e1a963aaf70df38dba34e2eee513ae9722f733392d9bd25d762a1ab68eaf95
+195,3504,Evelyn Palacio,Palacio,Evelyn,Rosario,1,Rosario 1,Administracion,Vendedor,13500.0,1,46ebdf8987cded019e83b883cdc3fe76bf616733cf1a10eff4f8af4503670924
+196,3708,Juan Bermudez,Bermudez,Juan,Rosario,1,Rosario 1,Administracion,Auxiliar Administrativo,13500.0,1,f8b4dfae0f9cc9d3f8829265fd07df6f761a9f1d974d615db8dc02ee50921378
+197,3700,David Toledo,Toledo,David,Rosario,1,Rosario 1,Administracion,Administrativo,56000.0,1,61ab0ee8aa0aaf81f269d5c97556fe5fa0f5ae228a859bd64c4345bd6492857f
+198,3810,Santiago Diez,Diez,Santiago,Rosario,1,Rosario 1,Administracion,Auxiliar Tecnico,9800.0,1,1c33d1034b01a5e09b8e4ef7951ecf37cafdaf515be5d6d39382ae80b3488da6
+199,3166,Luis Sierra,Sierra,Luis,Rosario,1,Rosario 1,Administracion,Vendedor,29000.0,1,7f19fbb5715782ca532e6dd830dc254fd48fc26b9d9cd44fe2a972a2ee8b41c9
+200,3412,Jose Vallejo,Vallejo,Jose,Rosario,1,Rosario 1,Administracion,Vendedor,46000.0,1,3f5b3bb795eb8e6cb34787a3b78603823e91cff7562c75475da6133079bf41a8
+201,3346,Tomas Guerrero,Guerrero,Tomas,Rosario,1,Rosario 1,Administracion,Vendedor,56000.0,1,73f5c08cb241c6fe3d8ab959a3322e05f6993e979de072ba98acee8f0fd86bce
+202,3119,Felipe Guerra,Guerra,Felipe,Rosario,1,Rosario 1,Ventas,Auxiliar Administrativo,13500.0,1,4a2128ce39a45810cce5a58abcfea3c41571f6fc13f1a32930eca101d6eb2712
+203,3537,Patricia Rodriguez,Rodriguez,Patricia,Rosario,1,Rosario 1,Ventas,Vendedor,13500.0,1,2bbc4196a63a3b1cf4ea428a83ae58255aa9af570c1733416eaf47b3a434600d
+204,3603,Luisa Marulanda,Marulanda,Luisa,Rosario,1,Rosario 1,Ventas,Vendedor,19800.0,1,013499ed2698cd0e34dd5d6c1fe9407eb6f6cbe1782cf3436046b628177d7522
+205,3054,Sara Palacio,Palacio,Sara,Rosario,1,Rosario 1,Ventas,Vendedor,21000.0,1,019a66602524eb670d7c2c24ffbf50408dd40948343787872f4a516ab63892ef
+206,3751,Alejandra Bermudez,Bermudez,Alejandra,Rosario,2,Rosario 2,Ventas,Vendedor,26000.0,1,9409fe3b55c5582281f2c4bcacab9eca0954f321dbf32ea75c028c12004c94ea
+207,3855,Lisa Toledo,Toledo,Lisa,Rosario,2,Rosario 2,Ventas,Vendedor,31000.0,1,ca9822b71ac0f1eebc71b4feb5e4412479a13395e6b7111e6e2260e3712838d8
+208,3743,Ana Maria Arango,Arango,Ana Maria,Rosario,2,Rosario 2,Ventas,Administrativo,56000.0,1,ad61fb7b025e1a7775a17417fac30e653c619ffc914d815053abb17332eacb5f
+209,3919,Sofia Acevedo,Acevedo,Sofia,Rosario,2,Rosario 2,Ventas,Vendedor,38000.0,1,1a41724eb90b452a360603313da935f8782de91f5401680c9b26119531dae501
+210,3144,Paula Cock,Cock,Paula,Rosario,2,Rosario 2,Ventas,Auxiliar Administrativo,13500.0,1,ae880a8989d2b3bec1d6162fdca0aebe270c27272d52e825b403ef266274c742
+211,3595,Jesus Casadiegos,Casadiegos,Jesus,Rosario,2,Rosario 2,Derecho,Vendedor,32000.0,1,9854795fb4bf9444ae3ab78c31aa76a8f5e946bc716cbf15729a0508af2f4d96
+212,3816,Hernan Salamanca,Salamanca,Hernan,Rosario,2,Rosario 2,Derecho,Vendedor,47000.0,1,64926b764383b27c561a6fa4ba9d2f69a69a10942a0fdb3b515abf39e4a2b362
+213,3433,Carmen Arango,Arango,Carmen,Rosario,2,Rosario 2,Derecho,Vendedor,32000.0,1,2338106a8d254c3931c874eefa6f9df148fcf8b9f792248a3ea7ee404feb96bb
+214,8868,Daniel Granda,Granda,Daniel,Rosario,2,Rosario 2,Derecho,Vendedor,41000.0,1,2e7b154bee5a2b406a3e27551fb0d1b08c4524304dd7b1d30548c28a19e86985
+215,3047,Alberto Arango,Arango,Alberto,Rosario,2,Rosario 2,Derecho,Vendedor,32000.0,1,c673b4077c4245d64d62cccca55432a14705f8ae37ff73632d9f2413abcd8e99
+216,3478,Elena Arroyave,Arroyave,Elena,Cordoba Centro,1,Cordoba Centro 1,Derecho,Vendedor,39000.0,1,b546297adb0b10a5d4e43cc3ffe7edf8c313b5ad8bc445baec9b2aae84cd411e
+217,3905,Sebastian Lemos,Lemos,Sebastian,Cordoba Centro,1,Cordoba Centro 1,Derecho,Administrativo,32000.0,1,a6fed293d5ad5b274da197ed5dc2d490ed97ac3d4c786bfd634d09fe6da1eee6
+218,3287,Oscar Jaramillo,Jaramillo,Oscar,Cordoba Centro,1,Cordoba Centro 1,Derecho,Vendedor,32000.0,1,ce1d2cad3269605f4ac105986cb85e4738ffab450b79a481be70cc51e708d7e2
+219,3916,Julian Lema,Lema,Julian,Cordoba Centro,1,Cordoba Centro 1,Derecho,Vendedor,32000.0,1,0fc7caae1e9a93d297dbbcc63fc449031e6502841121ae32a558c91a207b8ab9
+220,4155,Marisa Caro,Caro,Marisa,Cordoba Centro,1,Cordoba Centro 1,Publicidad,Vendedor,32000.0,1,bd053268bf4ae00a1060486814d017b047431036a6c7e4e5c0b1c32c3bd2cac6
+221,3950,Andres Vergara,Vergara,Andres,Cordoba Centro,1,Cordoba Centro 1,Publicidad,Vendedor,37000.0,1,7da2116314ad93ebba9cc8f99ea44b9fb06a0883328dc482033bf46c34ef6d1f
+222,3599,Miguel Duque,Duque,Miguel,Cordoba Centro,1,Cordoba Centro 1,Publicidad,Vendedor,36000.0,1,8278fda2634e2f2dba049f3ff868949ff99084877968e0dc6ae86c4f607333a3
+223,3875,Carolina Munoz,Munoz,Carolina,Cordoba Centro,1,Cordoba Centro 1,Publicidad,Administrativo,42000.0,1,a21bd109ccf3f85c80d14f0e1e37cea0ad8744acfa1ddcf08317219ff518479a
+224,3110,Jessica Pelaez,Pelaez,Jessica,Cordoba Centro,1,Cordoba Centro 1,Publicidad,Vendedor,36000.0,1,03e383249e2c6a0318ac6bfa9f28cfd373d91be6e20374bb6b0852796d8cc0a6
+225,6235,Samuel Sanchez,Sanchez,Samuel,Cordoba Centro,1,Cordoba Centro 1,Publicidad,Vendedor,37000.0,1,919c491f5ebbcc8032fc7191d5e311c115e87b41a78bfd1470f16af9ffebf89b
+226,3455,Gustavo Cano,Cano,Gustavo,Cordoba Quiroz,1,Cordoba Quiroz 1,Publicidad,Vendedor,34000.0,1,540128999168bd603414e82a7ebab4cd3d6e13a3dbd40b3b29db0acbf01f8d88
+227,4464,Karina Marquez,Marquez,Karina,Cordoba Quiroz,1,Cordoba Quiroz 1,Administracion,Administrativo,32000.0,1,be7a9be46e4baef18d77c77148c829ca8a2ba6165157c89825539c5744bc2620
+228,3032,Julieta Rico,Rico,Julieta,Cordoba Quiroz,1,Cordoba Quiroz 1,Administracion,Vendedor,32000.0,1,cd343d3305f83fe6ae2d70d7520e8a1a16685b7efd00ecad973b081b123bafd0
+229,3193,Lina Mendez,Mendez,Lina,Cordoba Quiroz,1,Cordoba Quiroz 1,Administracion,Vendedor,45000.0,1,dc42f9074171b5594329530d7e00dd721ea8de84987cb5d4a4d13badf2a81d20
+230,3812,Carlos Jimenez,Jimenez,Carlos,Cordoba Quiroz,1,Cordoba Quiroz 1,Administracion,Vendedor,32000.0,1,10402de11254676805c5698eb6120d12f5f1ef73f7e2a477475fdb9222ecdf0f
+231,3118,Simon Osorio,Osorio,Simon,Cordoba Quiroz,1,Cordoba Quiroz 1,Administracion,Vendedor,32000.0,1,245b3dc91aaab08df3328483f8e078f8c6ea4cc75d891ef48491208108a9f0d2
+232,3975,Monica Villamizar,Villamizar,Monica,Cordoba Quiroz,1,Cordoba Quiroz 1,Administracion,Auxiliar Administrativo,15000.0,1,fefdf61c0aaad1f70be9c0648120bc13600a8aef91665ecc9a18e49b431fa9bf
+233,3886,Melisa Gomez,Gomez,Melisa,Cordoba Quiroz,1,Cordoba Quiroz 1,Administracion,Vendedor,32000.0,1,75000b95a7ff51add8b5f0a067dc29221f2fe5a28ee5f11ef046782f5d7c443e
+234,3714,Alejandra Gracia,Gracia,Alejandra,Cordoba Quiroz,1,Cordoba Quiroz 1,Diseno,Administrativo,42000.0,1,4bfba0f304b1b62ecab8db0f56efbb5606c971b3f7a8ab0a6ac924a9b2ca4f10
+235,3822,Amalia Castro,Castro,Amalia,Cordoba Quiroz,1,Cordoba Quiroz 1,Diseno,Vendedor,32000.0,1,a2a36885e087c3fd4f6e712fecda5be95e3b86fe39e99a03d234f27306bc0fec
+236,4625,Raquel Uribe,Uribe,Raquel,Cordoba Quiroz,1,Cordoba Quiroz 1,Diseno,Vendedor,32000.0,1,eddee2948003cac93f8b6b8ab9ff87cbb3b6214d4e1f60a1fcbc3ed5af7072cb
+237,3230,Gonzalo Florez,Florez,Gonzalo,Cordoba Quiroz,1,Cordoba Quiroz 1,Diseno,Vendedor,32000.0,1,afd0b6b87d06fb61010590d83b908943186adec26f0def2bdab0adc717fe8303
+238,3671,Santiago Gutierrez,Gutierrez,Santiago,Cordoba Quiroz,1,Cordoba Quiroz 1,Diseno,Auxiliar Administrativo,15000.0,1,766ce14e46a375e500c52012c774bc3538ec3f03cdf6b061d9abd4eeaa213d99
+239,3929,Isabella Medina,Medina,Isabella,Cerro De Las Rosas,1,Cerro De Las Rosas 1,Diseno,Vendedor,32000.0,1,5e100c92dc2a00ee23e9834f2d42e79c3effddd59e50a412519eb599d9a68ad7
+240,3175,Carla Betancur,Betancur,Carla,Cerro De Las Rosas,1,Cerro De Las Rosas 1,Comunicacion,Administrativo,56000.0,1,46a74447bce708d8ddb029b57ef4a495ebe08063794848e053213cbe312d20f4
+241,3562,Hilda Betancurt,Betancurt,Hilda,Cerro De Las Rosas,1,Cerro De Las Rosas 1,Comunicacion,Vendedor,42000.0,1,429341912af0d73cf759252d7acb192b1404ce1f35866c29fdebf775138a4787
+242,5067,Victoria Marquez,Marquez,Victoria,Cerro De Las Rosas,1,Cerro De Las Rosas 1,Comunicacion,Vendedor,56000.0,1,0c7f88c8c9e40be29449503e62e01ca464cdea5461ee2f131a3353521209216a
+243,3796,Pablo Molina,Molina,Pablo,Cerro De Las Rosas,1,Cerro De Las Rosas 1,Comunicacion,Vendedor,65000.0,1,30476d7fb90a5854cb3c8dfa582cbb8e1afabdaef360ffccd1e923a0e2596568
+244,3588,Pamela Rodriguez,Rodriguez,Pamela,Cerro De Las Rosas,1,Cerro De Las Rosas 1,Comunicacion,Vendedor,32000.0,1,b68bb1ad46a459ff8b6b8931114bb6360fe712aad9d6b59a0253f7590053e05c
+245,3667,Estafania Hincapie,Hincapie,Estafania,Cerro De Las Rosas,1,Cerro De Las Rosas 1,Ventas,Auxiliar Administrativo,13500.0,1,2fb186298dc70e29636250aaf6da99760e73ca3b553d65231e5a7da28f15a928
+246,3578,Manuel Rojas,Rojas,Manuel,Mendoza ,1,Mendoza  1,Ventas,Auxiliar Administrativo,12000.0,1,7c946a71fff5e40fc359edb67983bc054866f3ae5db8c3e8f23c04d922bb1743
+247,3076,Barbara Serna,Serna,Barbara,Mendoza ,1,Mendoza  1,Ventas,Auxiliar Administrativo,16000.0,1,c7484c17c42763ea3d4f5141c2cefc4ae4dca469c7b33478a158398484916023
+248,3877,Leonardo Zapata,Zapata,Leonardo,Mendoza ,1,Mendoza  1,Ventas,Administrativo,41000.0,1,6334b1fc138cae32ff96b0875fcd057495614abfcf4b068286a0ea00ed598988
+249,3022,Juliana Toro,Toro,Juliana,Mendoza ,1,Mendoza  1,Ventas,Vendedor,32000.0,1,99e6f504aec2777c4f1fd5d53c13329f5eecad2ce140b23306567ce83c348a99
+250,8869,Dinora Henao,Henao,Dinora,Mendoza ,1,Mendoza  1,Ventas,Vendedor,32000.0,1,5ea24b22516cc8975dc5cdf94885cea177611b5b3832e7f21c8753717dcb49e6
+251,3371,Elisa Vasquez,Vasquez,Elisa,Mendoza ,1,Mendoza  1,Ventas,Vendedor,32000.0,1,c3dacd76b8e3103ebd836646941721bc3c5610b804a83f583ff7ed916fdb7785
+252,3836,Alicia Castrillon,Castrillon,Alicia,Mendoza ,1,Mendoza  1,Ventas,Vendedor,32000.0,1,9ac0b12a14a20c8856e60c98806ff4acee438808db1a4596fde3daafabca9de3
+253,3561,Carlos Lopez,Lopez,Carlos,Mendoza ,1,Mendoza  1,Ventas,Tecnico,28000.0,1,fa3cdab31003dabdeb7ef866d9017493bc6fb4e40397c3d45a7328ce256b8fd5
+254,3212,Mauricio Mota,Mota,Mauricio,Mendoza ,1,Mendoza  1,Administracion,Administrativo,25600.0,1,ccddaca100ad36da8c9e1672dc1155a49264f5dd4cc5afe9beeac7dc6d913494
+255,3773,Adriana Perez,Perez,Adriana,Mendoza ,2,Mendoza  2,Administracion,Administrativo,24000.0,1,5543760b36a4c7836274f31064b5785b066e86028878923096e7e2e80418419c
+256,3864,Miguel Posada,Posada,Miguel,Mendoza ,2,Mendoza  2,Administracion,Auxiliar Administrativo,13500.0,1,458dc67cb731d12eda54c6a01c0f5658983449bf9482d46d5b0e798a7432d3d5
+257,4237,Natalia Arango,Arango,Natalia,Mendoza ,2,Mendoza  2,Administracion,Vendedor,14600.0,1,f6554caab59499365f6c23c05efe7c5cae2c175f66c7a1a0fb5accb0837dc65a
+258,3600,Camila Hoyos,Hoyos,Camila,Mendoza ,2,Mendoza  2,Administracion,Vendedor,13500.0,1,6853b3ffb7c5f73aac77dd916e11726e2767edd3f3d276e5c1d073c2b70adcb7
+259,3429,Susana Suarez,Suarez,Susana,Mendoza ,2,Mendoza  2,Administracion,Vendedor,13500.0,1,91dba7a8afe5e2be2dbf2518bdf8b89e7665613d981fddf8f9089903e07f23b6
+260,3734,Catalina Aristizabal,Aristizabal,Catalina,Mendoza ,2,Mendoza  2,Administracion,Vendedor,15000.0,1,79b6820335fcee7d9b255fb701597f1146b2a651637eea1548f0b9e56861d32a
+261,3249,Catalina Dominguez,Dominguez,Catalina,Mendoza ,2,Mendoza  2,Administracion,Vendedor,13500.0,1,6630327fb66a635deb7ec6c39552e58de4e87657fe856187b1b0490f349dd18e
+262,3613,Mariana Ruiz,Ruiz,Mariana,Bariloche,1,Bariloche 1,Administracion,Vendedor,13500.0,1,4812abe992e43d62c3e07515df3ce2c6d6edd002c2f72727cb4c55d892ca4394
+263,3043,Jacobo Higuita,Higuita,Jacobo,Bariloche,1,Bariloche 1,Administracion,Vendedor,13500.0,1,895d8e1df1eedff25e605f456fb9a3703fe0c9b79ba4ddf1a6c5a8c6604fd6a8
+264,3205,Gabriel Osorio,Osorio,Gabriel,Bariloche,1,Bariloche 1,Administracion,Vendedor,12800.0,1,bddeed98f3a88bcd50099dfa5689d01e5fa983cd922f4f5b40853338c42bf61f
+265,3545,Sandra Gomez,Gomez,Sandra,Bariloche,1,Bariloche 1,Administracion,Tecnico,13500.0,1,edf144ec6e3ed6c32f2d76e8f1d49599d8f529c0b9e1303053f1044d0b1eb73d
+266,8295,Evelyn Bustos,Bustos,Evelyn,Bariloche,1,Bariloche 1,Administracion,Auxiliar Administrativo,13500.0,1,ca524bad0eda58ee1a03fb761a3fa2def004a01e5a827122a4357fd18c2f1ada
+267,6273,Juan Rodas,Rodas,Juan,Bariloche,1,Bariloche 1,Administracion,Administrativo,56000.0,1,ca474e395146e019f0420207689395ee77c8d96cc1076e27a1beaef7036ee65e

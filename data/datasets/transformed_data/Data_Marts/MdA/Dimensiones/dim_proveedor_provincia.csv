@@ -1,0 +1,15 @@
+ProveedorSk,ProveedorNk,Nombre,Tipo_Sociedad,Provincia,Distancia_Km,HashVal
+1,1,Desconocido,Desconocido,Buenos Aires,-1,87f0518e6cbf79635ce1c21b1f499682c5ffee999d67d72ec93644646d96bf87
+2,2,San Cirano,Desconocido,Buenos Aires,-1,deb80e9b107cb999d333d708e7c7333f0f6dc4547a7ec40bcc5defd084bf4937
+3,3,Bell S.A.,SA,Buenos Aires,-1,21fc7d8dd28eedac652bf82cb88b756109571b1c2728b533800446869e66aec2
+4,4,Rivero Insumos,Desconocido,Buenos Aires,-1,f4a5b3b4d107f6282a89b7a5098a1802fb49bcb2489759aa8110b854f8d31068
+5,5,Laprida Computacion,Desconocido,Buenos Aires,-1,5d841bde5552064be5e1f1c9cffbcfdffedb435a0f4bef6926a9c2c7fc7691e5
+6,6,Importadora Mann Kloss,Desconocido,Buenos Aires,-1,a20879d528c7d69b329a4328a9ff66c447dc280c7c3fbcd8d7b128421cc4632c
+7,7,Fletes Y Logistica,Desconocido,Cordoba,-1,8fe13520583f126b9bc0738b63ea2940c0eb3127cb9a38ed348a081bae585a5e
+8,8,Desconocido,Desconocido,Cordoba,-1,eb6b83d6b5c1d6aa3c9987b14c91ef93b1f2c330ab48a57316033b9c95a1ad1b
+9,9,Via Chile Containers,Desconocido,Mendoza,-1,fee5645cdfb17e932bc4d02aa5a1ba1e3c4189812597911589366ef064739685
+10,10,Full Toner,Desconocido,Mendoza,-1,b8340a2cd50a54843f639abc262a745bf9927782d01caa2c0059411198688287
+11,11,Via Chile Containers,Desconocido,Rio Negro,-1,8b01f1746604c5395708c0538dcd197dd4d59253035be687ed86fed3053036ff
+12,12,Central Rosario Srl,SRL,Santa Fe,-1,fa2ccad86e0d923581497cc8398db3521a1f8f2d57bc51c58e25fe431dcff65d
+13,13,Maria Rivarola,Desconocido,Tucuman,-1,c86aad623f9bf058d9843bb3a3c606f95891449a4536513e9223bcc1a09f0ac4
+14,14,Rio Full Net,Desconocido,Tucuman,-1,a889ac447b907d9d73103fc2e628957d76cd3ea0ebd62385367795e867c6ff97

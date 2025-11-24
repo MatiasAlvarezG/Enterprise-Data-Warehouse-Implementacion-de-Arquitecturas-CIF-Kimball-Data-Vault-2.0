@@ -1,0 +1,7 @@
+ProductoSk,ProductoNk,TipoLectora,Es_Externo,Estandar,Velocidad_X,Lee_CD,Graba_CD,Lee_DVD,Graba_DVD,Lee_BR,Graba_BR
+58,42810,+RW,0,SATA,12,1,1,1,1,1,0
+59,42811,+RW,1,2.0,8,1,1,1,1,1,0
+60,42812,+RW,0,SATA,24,1,1,1,1,0,0
+61,42813,+RW,0,SATA,24,1,1,1,1,0,0
+62,42814,+RW,0,SATA,24,1,1,1,1,0,0
+63,42815,+RW,1,2.0,8,1,1,1,1,0,0

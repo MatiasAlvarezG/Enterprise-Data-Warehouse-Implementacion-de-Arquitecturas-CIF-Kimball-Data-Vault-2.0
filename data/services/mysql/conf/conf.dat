@@ -1,0 +1,13 @@
+##################################
+# Archivo de configuración MySQL #
+##################################
+
+[[GENERAL]]
+ARCHIVOS_CARGADOS=0
+
+[[RUTAS]]
+RUTA_SCRIPTS=/home/scripts/bash
+RUTA_DATASET=/var/lib/mysql-files/
+
+[[FILES]]
+SCRIPT_CARGA_DATASET=cargar_dataset_a_sistema_fuente.sh

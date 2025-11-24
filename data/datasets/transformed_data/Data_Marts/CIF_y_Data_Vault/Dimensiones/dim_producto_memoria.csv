@@ -1,0 +1,17 @@
+ProductoSk,ProductoNk,TipoMemoria,Estandar,Capacidad,Velocidad,Unidad_Velocidad
+37,42789,USB,3.1,16GB,-1,Desconocido
+36,42788,USB,3.0,32GB,-1,Desconocido
+34,42786,USB,3.1,64GB,-1,Desconocido
+38,42790,USB,3.1,64GB,-1,Desconocido
+46,42798,RAM,DDR3,8GB,1600,Mhz
+47,42799,RAM,DDR3,8GB,1600,Mhz
+48,42800,RAM,DDR3,8GB,1600,Mhz
+35,42787,RAM,DDR4,4GB,2133,Mhz
+49,42801,RAM,DDR4,8GB,2400,Mhz
+45,42797,RAM,DDR4,16GB,2400,Mhz
+39,42791,Micro SD,Clase 10,16GB,-1,Desconocido
+42,42794,Micro SD,Clase 10,16GB,-1,Desconocido
+40,42792,Micro SD,Clase 10,32GB,-1,Desconocido
+43,42795,Micro SD,Clase 10,32GB,-1,Desconocido
+44,42796,Micro SD,Clase 10,32GB,-1,Desconocido
+41,42793,Micro SD,Clase 10,64GB,-1,Desconocido

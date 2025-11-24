@@ -1,0 +1,529 @@
+IdPartido,IdProvincia,Partido
+1,1,Desconocido
+2,6,NO_TIENE_PARTIDO
+6651,6,Puan
+6638,6,Pilar
+6644,6,Pinamar
+6648,6,Presidente Peron
+6655,6,Punta Indio
+6658,6,Quilmes
+6630,6,Pila
+6623,6,Pergamino
+6714,6,Salto
+6693,6,Roque Perez
+6700,6,Saavedra
+6707,6,Saladillo
+6721,6,Salliquelo
+6728,6,San Andres De Giles
+6679,6,Rivadavia
+6665,6,Ramallo
+6672,6,Rauch
+6616,6,Pellegrini
+6686,6,Rojas
+6547,6,Monte
+6518,6,Mar Chiquita
+6525,6,Marcos Paz
+6532,6,Mercedes
+6539,6,Merlo
+6553,6,Monte Hermoso
+6560,6,Moreno
+6568,6,Moron
+6515,6,Malvinas Argentinas
+6497,6,Lujan
+6505,6,Magdalena
+6511,6,Maipu
+6602,6,Patagones
+6595,6,Olavarria
+6063,6,Balcarce
+6609,6,Pehuajo
+6588,6,9 De Julio
+6574,6,Navarro
+6581,6,Necochea
+6735,6,San Antonio De Areco
+6007,6,Adolfo Alsina
+6035,6,Avellaneda
+2007,6,Comuna 1
+2014,6,Comuna 2
+6014,6,Adolfo Gonzales Chaves
+1,6,Desconocido
+2028,6,Comuna 4
+2035,6,Comuna 5
+2042,6,Comuna 6
+2049,6,Comuna 7
+6882,6,Zarate
+6861,6,Vicente Lopez
+6868,6,Villa Gesell
+6875,6,Villarino
+6028,6,Almirante Brown
+6077,6,Arrecifes
+6042,6,Ayacucho
+2105,6,Comuna 15
+6070,6,Baradero
+6021,6,Alberti
+6084,6,Benito Juarez
+6091,6,Berazategui
+6364,6,General Rodriguez
+2077,6,Comuna 11
+2056,6,Comuna 8
+2063,6,Comuna 9
+2070,6,Comuna 10
+2084,6,Comuna 12
+2091,6,Comuna 13
+2021,6,Comuna 3
+6791,6,Tandil
+6770,6,San Pedro
+6778,6,San Vicente
+6784,6,Suipacha
+6798,6,Tapalque
+6805,6,Tigre
+6812,6,Tordillo
+6760,6,San Miguel
+6742,6,San Cayetano
+6749,6,San Fernando
+6756,6,San Isidro
+6819,6,Tornquist
+6763,6,San Nicolas
+6854,6,25 De Mayo
+6840,6,Tres De Febrero
+6847,6,Tres Lomas
+6833,6,Tres Arroyos
+6826,6,Trenque Lauquen
+6217,6,Chascomus
+6203,6,Coronel Suarez
+6210,6,Chacabuco
+6224,6,Chivilcoy
+6231,6,Daireaux
+6189,6,Coronel Dorrego
+6168,6,Castelli
+6175,6,Colon
+6182,6,Coronel De Marina Leonardo Rosales
+6196,6,Coronel Pringles
+6274,6,Florencio Varela
+6270,6,Jose M. Ezeiza
+6277,6,Florentino Ameghino
+6280,6,General Alvarado
+6287,6,General Alvear
+6294,6,General Arenales
+6252,6,Escobar
+6238,6,Dolores
+6245,6,Ensenada
+6260,6,Esteban Echeverria
+6266,6,Exaltacion De La Cruz
+6098,6,Berisso
+6105,6,Bolivar
+6049,6,Azul
+2098,6,Comuna 14
+6112,6,Bragado
+6056,6,Bahia Blanca
+6147,6,Carlos Casares
+6134,6,Cañuelas
+6140,6,Capitan Sarmiento
+6154,6,Carlos Tejedor
+6161,6,Carmen De Areco
+6119,6,Brandsen
+6126,6,Campana
+6441,6,La Plata
+6434,6,Lanus
+6427,6,La Matanza
+6413,6,Junin
+6420,6,La Costa
+6490,6,Lomas De Zamora
+6476,6,Loberia
+6483,6,Lobos
+6469,6,Lincoln
+6462,6,Leandro N. Alem
+6448,6,Laprida
+6455,6,Las Flores
+6371,6,Ciudad Libertador San Martin
+6392,6,General Villegas
+6399,6,Guamini
+6385,6,General Viamonte
+6322,6,General La Madrid
+6343,6,General Paz
+6336,6,General Lavalle
+6329,6,General Las Heras
+6351,6,General Pinto
+6315,6,General Juan Madariaga
+6308,6,General Guido
+6301,6,General Belgrano
+6357,6,General Pueyrredon
+6406,6,Hipolito Yrigoyen
+6408,6,Hurlingham
+6410,6,Ituzaingo
+6412,6,Jose C. Paz
+10042,10,Capayan
+10035,10,Belen
+10112,10,Valle Viejo
+10056,10,El Alto
+10063,10,Fray Mamerto Esquiu
+10049,10,Capital
+10007,10,Ambato
+10021,10,Andalgala
+10014,10,Ancasti
+10028,10,Antofagasta De La Sierra
+10084,10,Poman
+10077,10,Paclin
+10091,10,Santa Maria
+10070,10,La Paz
+10105,10,Tinogasta
+10098,10,Santa Rosa
+14007,14,Calamuchita
+14035,14,General Roca
+14028,14,Cruz Del Eje
+14042,14,General San Martin
+14049,14,Ischilin
+14056,14,Juarez Celman
+14063,14,Marcos Juarez
+14070,14,Minas
+14077,14,Pocho
+14084,14,Presidente Roque Saenz Pena
+14091,14,Punilla
+14098,14,Rio Cuarto
+14105,14,Rio Primero
+14112,14,Rio Seco
+14119,14,Rio Segundo
+14126,14,San Alberto
+14133,14,San Javier
+14140,14,San Justo
+14147,14,Santa Maria
+14154,14,Sobremonte
+14161,14,Tercero Arriba
+14168,14,Totoral
+14175,14,Tulumba
+14182,14,Union
+14021,14,Colon
+14014,14,Capital
+18168,18,Santo Tome
+18175,18,Sauce
+18126,18,Saladas
+18077,18,Itati
+18070,18,Goya
+18133,18,San Cosme
+18084,18,Ituzaingo
+18112,18,Monte Caseros
+18028,18,Concepcion
+18091,18,Lavalle
+18154,18,San Miguel
+18105,18,Mercedes
+18098,18,Mburucuya
+18119,18,Paso De Los Libres
+18161,18,San Roque
+18140,18,San Luis Del Palmar
+18147,18,San Martin
+18063,18,General Paz
+18056,18,General Alvear
+18049,18,Esquina
+18042,18,Empedrado
+18035,18,Curuzu Cuatia
+18007,18,Bella Vista
+18021,18,Capital
+18014,18,Beron De Astrada
+22007,22,Almirante Brown
+22056,22,General Donovan
+22154,22,Sargento Cabral
+22147,22,San Lorenzo
+22063,22,General Guemes
+22119,22,Presidencia De La Plaza
+22112,22,O'Higgins
+22161,22,Tapenaga
+22084,22,Libertador General San Martin
+22077,22,Libertad
+22043,22,Fray Justo Santa Maria De Oro
+22049,22,General Belgrano
+22126,22,1Deg De Mayo
+22168,22,25 De Mayo
+22039,22,2 De Abril
+22105,22,9 De Julio
+22091,22,Maipu
+22098,22,Mayor Luis J. Fontana
+22014,22,Bermejo
+22133,22,Quitilipi
+22140,22,San Fernando
+22021,22,Comandante Fernandez
+22070,22,Independencia
+22028,22,Chacabuco
+22036,22,12 De Octubre
+26063,26,Martires
+26105,26,Telsen
+26098,26,Tehuelches
+26091,26,Sarmiento
+26077,26,Rawson
+26070,26,Paso De Indios
+26049,26,Gastre
+26042,26,Gaiman
+26035,26,Futaleufu
+26084,26,Rio Senguer
+26021,26,Escalante
+26056,26,Languineo
+26028,26,Florentino Ameghino
+26014,26,Cushamen
+26007,26,Biedma
+30084,30,Parana
+30056,30,Gualeguaychu
+30077,30,Nogoya
+30070,30,La Paz
+30063,30,Islas Del Ibicuy
+30091,30,Tala
+30098,30,Uruguay
+30113,30,Villaguay
+30088,30,San Salvador
+30105,30,Victoria
+30035,30,Federal
+30028,30,Federacion
+30021,30,Diamante
+30049,30,Gualeguay
+30042,30,Feliciano
+30015,30,Concordia
+30008,30,Colon
+34035,34,Patino
+34007,34,Bermejo
+34028,34,Matacos
+34021,34,Laishi
+34049,34,Pilcomayo
+34014,34,Formosa
+34042,34,Pilagas
+34056,34,Pirane
+34063,34,Ramon Lista
+38056,38,San Antonio
+38007,38,Cochinoca
+38028,38,Humahuaca
+38035,38,Ledesma
+38014,38,El Carmen
+38042,38,Palpala
+38049,38,Rinconada
+38021,38,Dr. Manuel Belgrano
+38063,38,San Pedro
+38070,38,Santa Barbara
+38094,38,Tilcara
+38112,38,Yavi
+38077,38,Santa Catalina
+38105,38,Valle Grande
+38098,38,Tumbaya
+38084,38,Susques
+42154,42,Utracan
+42119,42,Quemu Quemu
+42147,42,Trenel
+42140,42,Toay
+42133,42,Realico
+42056,42,Chapaleufu
+42112,42,Puelen
+42126,42,Rancul
+42084,42,Lihuel Calel
+42063,42,Chical Co
+42070,42,Guatrache
+42077,42,Hucal
+42021,42,Capital
+42091,42,Limay Mahuida
+42098,42,Loventue
+42105,42,Maraco
+42028,42,Catrilo
+42035,42,Conhelo
+42007,42,Atreuco
+42014,42,Caleu Caleu
+42042,42,Curaco
+42049,42,Chalileo
+46049,46,Famatina
+46021,46,Castro Barros
+46042,46,Chilecito
+46007,46,Arauco
+46028,46,Coronel Felipe Varela
+46014,46,Capital
+46119,46,San Blas De Los Sauces
+46126,46,Sanagasta
+46070,46,General Juan F. Quiroga
+46063,46,General Belgrano
+46056,46,General Angel V. Penaloza
+46112,46,Rosario Vera Penaloza
+46105,46,Independencia
+46098,46,Vinchina
+46091,46,General San Martin
+46084,46,General Ocampo
+46077,46,General Lamadrid
+46035,46,Chamical
+50063,50,Lujan De Cuyo
+50049,50,Las Heras
+50070,50,Maipu
+50056,50,Lavalle
+50084,50,Rivadavia
+50077,50,Malargue
+50098,50,San Martin
+50091,50,San Carlos
+50105,50,San Rafael
+50119,50,Tunuyan
+50112,50,Santa Rosa
+50126,50,Tupungato
+50028,50,Guaymallen
+50021,50,Godoy Cruz
+50035,50,Junin
+50007,50,Capital
+50042,50,La Paz
+50014,50,General Alvear
+54070,54,Leandro N. Alem
+54077,54,Libertador General San Martin
+54042,54,Eldorado
+54084,54,Montecarlo
+54091,54,Obera
+54098,54,San Ignacio
+54105,54,San Javier
+54112,54,San Pedro
+54119,54,25 De Mayo
+54007,54,Apostoles
+54049,54,General Manuel Belgrano
+54035,54,Concepcion
+54014,54,Cainguas
+54063,54,Iguazu
+54028,54,Capital
+54056,54,Guarani
+54021,54,Candelaria
+58105,58,Picunches
+58098,58,Picun Leufu
+58035,58,Confluencia
+58084,58,Norquin
+58091,58,Pehuenches
+58070,58,Los Lagos
+58077,58,Minas
+58007,58,Alumine
+58042,58,Chos Malal
+58063,58,Loncopue
+58056,58,Lacar
+58049,58,Huiliches
+58028,58,Collon Cura
+58021,58,Catan Lil
+58014,58,Anelo
+58112,58,Zapala
+62035,62,El Cuy
+62042,62,General Roca
+62049,62,9 De Julio
+62070,62,Pilcaniyeu
+62063,62,Pichi Mahuida
+62056,62,Norquinco
+62021,62,Bariloche
+62077,62,San Antonio
+62084,62,Valcheta
+62007,62,Adolfo Alsina
+62028,62,Conesa
+62014,62,Avellaneda
+62091,62,25 De Mayo
+66007,66,Anta
+66063,66,Guachipas
+66056,66,General Jose De San Martin
+66098,66,La Vina
+66091,66,La Poma
+66084,66,La Candelaria
+66112,66,Metan
+66105,66,Los Andes
+66133,66,Rivadavia
+66126,66,Oran
+66161,66,Santa Victoria
+66154,66,San Carlos
+66147,66,Rosario De Lerma
+66140,66,Rosario De La Frontera
+66119,66,Molinos
+66028,66,Capital
+66049,66,General Guemes
+66042,66,Chicoana
+66035,66,Cerrillos
+66077,66,La Caldera
+66070,66,Iruya
+66021,66,Cafayate
+66014,66,Cachi
+70091,70,San Martin
+70084,70,Rivadavia
+70070,70,Pocito
+70049,70,Iglesia
+70056,70,Jachal
+70021,70,Calingasta
+70028,70,Capital
+70035,70,Caucete
+70042,70,Chimbas
+70007,70,Albardon
+70014,70,Angaco
+70098,70,Santa Lucia
+70105,70,Sarmiento
+70063,70,9 De Julio
+70133,70,Zonda
+70112,70,Ullum
+70126,70,25 De Mayo
+70119,70,Valle Fertil
+70077,70,Rawson
+74056,74,Juan Martin De Pueyrredon
+74063,74,Libertador General San Martin
+74049,74,Junin
+74035,74,General Pedernera
+74042,74,Gobernador Dupuy
+74028,74,Chacabuco
+74007,74,Ayacucho
+74014,74,Belgrano
+74021,74,Coronel Pringles
+78007,78,Corpen Aike
+78014,78,Deseado
+78049,78,Rio Chico
+78042,78,Magallanes
+78035,78,Lago Buenos Aires
+78028,78,Lago Argentino
+78021,78,Guer Aike
+82014,82,Caseros
+82007,82,Belgrano
+82028,82,Villa Constitucion
+82021,82,Castellanos
+82042,82,General Lopez
+82049,82,General Obligado
+82056,82,Iriondo
+82063,82,La Capital
+82070,82,Las Colonias
+82077,82,9 De Julio
+82084,82,Rosario
+82091,82,San Cristobal
+82098,82,San Javier
+82105,82,San Jeronimo
+82112,82,San Justo
+82119,82,San Lorenzo
+82126,82,San Martin
+82133,82,Vera
+82035,82,Garay
+86049,86,Capital
+86042,86,Belgrano
+86014,86,Alberdi
+86007,86,Aguirre
+86035,86,Banda
+86063,86,Choya
+86056,86,Copo
+86070,86,Figueroa
+86028,86,Avellaneda
+86091,86,Jimenez
+86084,86,Guasayan
+86077,86,General Taboada
+86119,86,Moreno
+86112,86,Mitre
+86105,86,Loreto
+86098,86,Juan F. Ibarra
+86140,86,Quebrachos
+86133,86,Pellegrini
+86126,86,Ojo De Agua
+86147,86,Rio Hondo
+86175,86,San Martin
+86161,86,Robles
+86154,86,Rivadavia
+86189,86,Silipica
+86182,86,Sarmiento
+86168,86,Salavina
+86021,86,Atamisqui
+90112,90,Trancas
+90119,90,Yerba Buena
+90105,90,Tafi Viejo
+90035,90,Graneros
+90042,90,Juan Bautista Alberdi
+90049,90,La Cocha
+90014,90,Cruz Alta
+90056,90,Leales
+90063,90,Lules
+90021,90,Chicligasta
+90070,90,Monteros
+90028,90,Famailla
+90077,90,Rio Chico
+90091,90,Simoca
+90098,90,Tafi Del Valle
+90007,90,Burruyacu
+90084,90,Capital
+94015,94,Ushuaia
+94008,94,Rio Grande

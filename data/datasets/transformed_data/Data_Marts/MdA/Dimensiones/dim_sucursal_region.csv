@@ -1,0 +1,32 @@
+SucursalSk,Sucursal,Tipo_Sucursal,Region,Provincia,Partido,Municipio,MunicipioIndec,Localidad,Latitud,Longitud,HashVal
+1,Cabildo 1,Urbana,Centro,Buenos Aires,Comuna 1,Capital Federal,Retiro,Ciudad Autonoma De Buenos Aires,-34.567806,-58.449572,83897515cf5a6dc82ea6a71901c85c130071cd5d4367281db626b3d12a07b30c
+2,Palermo 1,Urbana,Centro,Buenos Aires,Comuna 1,Capital Federal,San Nicolas,Ciudad Autonoma De Buenos Aires,-34.579035,-58.433566,743a9dd868a24348f266efe97898badd08fd597a85c7da453a217f89b1cd120f
+3,Palermo 2,Urbana,Centro,Buenos Aires,Comuna 1,Capital Federal,San Telmo,Ciudad Autonoma De Buenos Aires,-34.595966,-58.40515,812bbfda6f544bc7b0697091913f5dffbe14d2cbd2a25d13e7cf0760176a0263
+4,Corrientes 1,Urbana,Centro,Buenos Aires,Comuna 2,Capital Federal,Recoleta,Ciudad Autonoma De Buenos Aires,-34.604685,-58.398764,e4feae0c288956940033b9bbe4a056cc1e36334785726a81e59c11cb29e7992e
+5,Almagro 1,Urbana,Centro,Buenos Aires,NO_TIENE_PARTIDO,Capital Federal,Ciudad De Buenos Aires,Ciudad Autonoma De Buenos Aires,-34.617308,-58.416179,18a23fb8692478e8b4f148c26e06edaa991c6e3af4032a6cce2d775889490489
+6,Caballito 1,Urbana,Centro,Buenos Aires,Comuna 4,Capital Federal,Boca,Ciudad Autonoma De Buenos Aires,-34.616303,-58.431849,b8f6a12b71d0047812e914722f3cf9af4bbf43cf4671f3d7437a55c00f190dcb
+7,Flores 1,Urbana,Centro,Buenos Aires,Comuna 4,Capital Federal,Nueva Pompeya,Ciudad Autonoma De Buenos Aires,-34.622868,-58.446449,630694f33b1644986c0b347477eeae8ee13f5544e70d572185954ba9ae8f3773
+8,Alberdi 1,Urbana,Centro,Buenos Aires,Comuna 4,Capital Federal,Parque Patricios,Ciudad Autonoma De Buenos Aires,-34.627306,-58.451498,366485f509b873da8c29c4aed817d18f94c07bddad33e12d3248dbbd620fab07
+9,Deposito 1,Urbana,Centro,Buenos Aires,Comuna 5,Capital Federal,Almagro,Ciudad Autonoma De Buenos Aires,-34.635134,-58.461513,9b24ef5fa7c10f5526b652c88808942d6be108dcd64a90fdcaef494879fda4bd
+10,Velez 1,Urbana,Centro,Buenos Aires,Comuna 5,Capital Federal,Boedo,Ciudad Autonoma De Buenos Aires,-34.631257,-58.498063,a11293e78f716fd37318d99e9e2cd5d53d5889fd57b3d9d868a6cf03b7734ad6
+11,Vicente Lopez 1,Urbana,Centro,Buenos Aires,Comuna 6,Capital Federal,Caballito,Ciudad Autonoma De Buenos Aires,-34.530103,-58.480066,30e1f11fa4ee514864d9db4ac71a762cd61895ae234e124401bea5aa8f4399f8
+12,San Isidro 1,Urbana,Centro,Buenos Aires,Comuna 7,Capital Federal,Flores,Ciudad Autonoma De Buenos Aires,-34.494402,-58.497951,93de297a00e70d27b5325225b6b649b4a60bd44c8a9228bda1c2ea9f3aec7b75
+13,Caseros 1,Urbana,Centro,Buenos Aires,Comuna 7,Capital Federal,Parque Chacabuco,Ciudad Autonoma De Buenos Aires,-34.605948,-58.563319,7bb29a824f2835b500d0e3904d43bd9581104238ab9604640a888600e17e7371
+14,Moron 1,Urbana,Centro,Buenos Aires,Comuna 15,Capital Federal,Villa Crespo,Ciudad Autonoma De Buenos Aires,-34.645896,-58.621149,d406c2080ee9962a8eeb040a7f1f20d8de3adddcfb9c6fb1717e984aeb590667
+15,Castelar 1,Urbana,Centro,Buenos Aires,Comuna 15,Capital Federal,Paternal,Ciudad Autonoma De Buenos Aires,-34.639304,-58.655671,10f01657eb3878993c38a7cfd86e35b93cd1e604f6179644b425565ad96d4e09
+16,San Justo 1,Urbana,Centro,Buenos Aires,Comuna 11,Capital Federal,Villa General Mitre,Ciudad Autonoma De Buenos Aires,-34.681389,-58.556919,0b652a2ff755a0adbfe9e26f021a67b6e7dcf99665d9ec64941b50133eab1cc6
+17,Lanus 1,Urbana,Centro,Buenos Aires,Comuna 8,Capital Federal,Villa Lugano,Ciudad Autonoma De Buenos Aires,-34.669805,-58.411312,d7f45b75e1c9f0668b937fe10999e6574c84960b5108f4e3500ae99596e123ee
+18,Avellaneda 1,Urbana,Centro,Buenos Aires,Comuna 8,Capital Federal,Villa Riachuelo,Ciudad Autonoma De Buenos Aires,-34.66106,-58.366515,87d97ed9108c3882b1d46be14324b892be2bed82b0d8c87101dce764e0f40d9e
+19,Quilmes 1,Urbana,Centro,Buenos Aires,Comuna 8,Capital Federal,Villa Soldati,Ciudad Autonoma De Buenos Aires,-34.722253,-58.257576,d3c645e99648448bb4166375d8445347fc393c6046da3e750b58a5e1c510ff3d
+20,La Plata 1,Urbana,Centro,Buenos Aires,Comuna 9,Capital Federal,Liniers,Ciudad Autonoma De Buenos Aires,-34.920777,-57.958889,359667770f4a39e27bf04306056e57ee963183a44f50d997b9cbe8df2ee00c1e
+21,Mar Del Plata 1,Urbana,Centro,Buenos Aires,Comuna 9,Capital Federal,Mataderos,Ciudad Autonoma De Buenos Aires,-37.999691,-57.54639,3793fe5650d921f38e5482ea0f69826b4f74c502f072f252f581d359f655c8e6
+22,Mar Del Plata 2,Urbana,Centro,Buenos Aires,Comuna 1,Capital Federal,Constitucion,Ciudad Autonoma De Buenos Aires,-37.999763,-57.550577,1df96931358e8a3bdf73a8ced388e2b43819263aa5af4dcb07183c56ee30de5f
+23,Rosario 1,Urbana,Centro,Buenos Aires,Comuna 1,Capital Federal,Monserrat,Ciudad Autonoma De Buenos Aires,-32.95703,-60.641354,7f6359637a7d3e0a33fec0abced2bf0aacf8a4b4257a4137427c8319c3b4ccc1
+24,Rosario 2,Urbana,Centro,Buenos Aires,Comuna 1,Capital Federal,Puerto Madero,Ciudad Autonoma De Buenos Aires,-32.962748,-60.707629,47d74f8303e11e40d45b9fdae548f97415db9541947d4cbbbca1c45640b5354d
+25,Cordoba Centro 1,Urbana,Centro,Buenos Aires,Comuna 10,Capital Federal,Velez Sarsfield,Ciudad Autonoma De Buenos Aires,-31.412747,-64.186458,a0b777895bee48de60a03b4e7fcff13b03349f94bf723b741372fdb42dd5f872
+26,Cordoba Quiroz 1,Urbana,Centro,Buenos Aires,Comuna 10,Capital Federal,Versalles,Ciudad Autonoma De Buenos Aires,-31.407538,-64.221738,36f701fc7519941b63d02aec2fd7cdd100beabcc0150ad1c5bcff416005985e3
+27,Cerro De Las Rosas 1,Urbana,Centro,Buenos Aires,Comuna 10,Capital Federal,Villa Luro,Ciudad Autonoma De Buenos Aires,-31.361254,-64.237817,e9c45317cfd121c215eaaef2e5b249980abdd2c971c9b548894d0b2b89c6d76f
+28,Tucuman 1,Urbana,Centro,Buenos Aires,Comuna 10,Capital Federal,Villa Real,Ciudad Autonoma De Buenos Aires,-26.818045,-65.204071,27dcba9da67ff07b9972420e2591b52ddb77e9d3e6367016da43c982e4765306
+29,Mendoza 1,Urbana,Centro,Buenos Aires,Comuna 11,Capital Federal,Villa Del Parque,Ciudad Autonoma De Buenos Aires,-32.887531,-68.843308,e1aa1ee3c2c1f3d4c55506590ef035cacf029ffd4fcdf5ac336b7e3ed14a3d22
+30,Mendoza 2,Urbana,Centro,Buenos Aires,Comuna 11,Capital Federal,Villa Devoto,Ciudad Autonoma De Buenos Aires,-32.894292,-68.843802,481dbe1b916c280ee63fa1290233c58501e1f8e847cb14656c50a5ebb9d6d30c
+31,Bariloche 1,Urbana,Centro,Buenos Aires,Comuna 11,Capital Federal,Villa Santa Rita,Ciudad Autonoma De Buenos Aires,-41.133828,-71.306365,5d7778adf31afbdf5c11c906ed6959a332802485d941386e62d6de74feb9145f
